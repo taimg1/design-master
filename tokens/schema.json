@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "design-master/tokens.schema.json",
+  "title": "Product design tokens",
+  "description": "The only values a product's prototype may use. design-lint checks color, fontFamily, fontSize, fontWeight, space, radius, shadow and gradient; the rest guides the Designer and the Critic.",
+  "type": "object",
+  "required": ["name", "source", "color", "fontFamily", "fontSize", "lineHeight", "fontWeight", "space", "radius"],
+  "additionalProperties": false,
+  "properties": {
+    "name": { "type": "string", "description": "Style name, e.g. carshare/style-b" },
+    "source": { "type": "string", "description": "Where the values come from: style proposal file and the references it was built from" },
+    "status": { "enum": ["proposed", "provisional", "approved"], "description": "approved only after the owner picks the style" },
+    "color": {
+      "type": "object",
+      "description": "Semantic roles. Values in any CSS color syntax.",
+      "required": ["bg", "surface", "surface-alt", "text", "text-muted", "border", "accent", "accent-hover", "on-accent", "focus", "danger", "success"],
+      "additionalProperties": { "type": "string" }
+    },
+    "fontFamily": {
+      "type": "object",
+      "required": ["heading", "body"],
+      "properties": { "heading": { "type": "string" }, "body": { "type": "string" }, "mono": { "type": "string" } },
+      "additionalProperties": false
+    },
+    "fontSize": { "type": "object", "minProperties": 5, "maxProperties": 9, "additionalProperties": { "type": "number" }, "description": "Type scale in px, named steps (xs, sm, base, lg, xl, 2xl, 3xl...)" },
+    "lineHeight": { "type": "object", "additionalProperties": { "type": "number" }, "description": "Unitless line height per fontSize step, same keys" },
+    "fontWeight": { "type": "object", "minProperties": 2, "maxProperties": 4, "additionalProperties": { "type": "integer" } },
+    "letterSpacing": { "type": "object", "additionalProperties": { "type": "string" } },
+    "space": { "type": "array", "items": { "type": "number" }, "minItems": 6, "maxItems": 14, "description": "Spacing scale in px; 0 is always allowed" },
+    "radius": { "type": "object", "additionalProperties": { "type": ["number", "string"] }, "description": "px values or \"full\"" },
+    "shadow": { "type": "object", "additionalProperties": { "type": "string" }, "description": "Exact computed box-shadow strings" },
+    "gradient": { "type": "array", "items": { "type": "string" }, "description": "Allowed gradient fragments; empty means no gradients" },
+    "motion": {
+      "type": "object",
+      "properties": { "duration": { "type": "object", "additionalProperties": { "type": "string" } }, "easing": { "type": "object", "additionalProperties": { "type": "string" } } }
+    },
+    "breakpoint": { "type": "object", "additionalProperties": { "type": "number" } },
+    "container": { "type": "object", "additionalProperties": { "type": "number" }, "description": "Max content widths in px" },
+    "icon": { "type": "object", "properties": { "set": { "type": "string" }, "stroke": { "type": "number" } } }
+  }
+}
