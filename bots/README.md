@@ -21,3 +21,20 @@ PRs, pushing to `main`, history rewrites, creating bots, secrets. The critic add
 
 Bots are created by the owner in Orca (Bots → + → New bot). Models are set with
 `orca bot set --bot <name> --model <id> --effort <level>`.
+
+## Critic on Antigravity
+
+Antigravity does not read `.claude/settings.json`, and it does not load `hooks.json` from the bot folder. The critic's
+limits are enforced by `bots/critic/agy-guard.py`, registered once in `~/.gemini/config/hooks.json`:
+
+```json
+"design-critic-guard": {
+  "PreToolUse": [{ "matcher": "*", "hooks": [{ "type": "command",
+    "command": "/usr/bin/python3 -I /Users/<you>/.orca/bots/critic/agy-guard.py", "timeout": 10 }] }]
+}
+```
+
+It acts only when the session's cwd is `~/.orca/bots/critic`; elsewhere it answers `ask`, which keeps agy's default
+behaviour. It denies edits outside `/tmp` and Orca's chat scratch, merging/closing PRs, approving or requesting changes,
+`gh api`, commits and pushes, bot and automation changes, servers, secrets and personal memory servers. Decisions are
+logged to `~/.orca/bots/critic/memory/guard.log`. If the script fails, agy lets the call through (fail open).

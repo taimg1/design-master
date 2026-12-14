@@ -21,5 +21,7 @@ for name in librarian designer implementer critic; do
   ln -sfn "$REPO/bots/$name/.claude/settings.json" "$home/.claude/settings.json"
   mkdir -p "$home/skills"
   for s in $(skills_for "$name"); do ln -sfn "$REPO/skills/$s" "$home/skills/$s"; done
+  # Antigravity ignores .claude/settings.json; the critic's guard is registered in ~/.gemini/config/hooks.json.
+  [ -f "$REPO/bots/$name/agy-guard.py" ] && ln -sfn "$REPO/bots/$name/agy-guard.py" "$home/agy-guard.py"
   echo "linked $name: SOUL.md, .claude/settings.json, skills: $(skills_for "$name")"
 done
