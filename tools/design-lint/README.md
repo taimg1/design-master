@@ -63,3 +63,14 @@ is linted when it has `products/<name>/tokens.json` and `products/<name>/prototy
 - Contrast over gradients and images is only flagged for review, not measured.
 - Line height, letter spacing, shadows without a `shadow` token, and motion are not checked yet.
 - Pseudo-elements (`::before`, `::after`) and SVG fills are not measured.
+
+## Measuring references (`src/measure.mjs`)
+
+For the library: marks blocks of any page by CSS selector (or `--auto`) and records the values each block uses, with
+frequencies and screenshots.
+
+```bash
+node src/measure.mjs <url> --section "hero=header .hero" --section "pricing=#pricing" --out <dir> [--auto] [--viewports desktop,mobile]
+```
+
+Writes `measurements.json`, `measurements.md` and one screenshot per block.

@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__obsidian__*",
+      "mcp__agent-memory__*",
+      "mcp__hindsight__*",
+      "mcp__vocab-hoard__*",
+      "mcp__tokeneconomizer__*",
+      "Agent(shipkit-deploy)",
+      "Agent(orca-coordinator)",
+      "Bash(ssh:*)",
+      "Bash(scp:*)",
+      "Bash(rsync:*)",
+      "Bash(kamal:*)",
+      "Bash(shipkit:*)",
+      "Bash(dagger:*)",
+      "Bash(gh pr merge:*)",
+      "Bash(gh repo delete:*)",
+      "Bash(gh api:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push origin main:*)",
+      "Bash(git push origin master:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(git branch -D:*)",
+      "Bash(git clean:*)",
+      "Bash(git rebase:*)",
+      "Bash(orca bot create:*)",
+      "Bash(orca bot set:*)",
+      "Bash(orca automations:*)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "mcp__plugin_figma_figma__*"
+    ]
+  }
+}
