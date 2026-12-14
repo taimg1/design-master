@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+*.log
+# local lint/screenshot output; committed evidence goes under library/ or the PR
+tools/design-lint/out/
