@@ -30,8 +30,8 @@
       "Bash(orca automations:*)",
       "Read(~/.ssh/**)",
       "Read(~/.aws/**)",
-      "Read(**/.env)",
-      "Read(**/.env.*)"
+      "Read(//**/.env)",
+      "Read(//**/.env.*)"
     ]
   }
 }
