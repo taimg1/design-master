@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>clean fixture</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: system-ui; color: #0f172a; background: #ffffff; font-size: 16px; font-weight: 400; }
+  section { padding: 64px 24px; }
+  h1 { font-size: 48px; font-weight: 700; margin-bottom: 16px; }
+  h2 { font-size: 32px; font-weight: 700; margin-bottom: 24px; }
+  h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  p { font-size: 16px; color: #334155; }
+  .row { display: flex; flex-wrap: wrap; gap: 24px; }
+  .card { padding: 24px; border: 1px solid #e2e8f0; border-radius: 12px; background: #ffffff; flex: 1 1 240px; }
+  .btn { display: inline-block; margin-top: 32px; padding: 12px 24px; border-radius: 8px; background: oklch(0.5 0.1 190); color: #ffffff; text-decoration: none; font-weight: 600; }
+  .price { font-size: 24px; font-weight: 700; color: #0f172a; margin-top: 12px; }
+  .muted { font-size: 14px; color: #475569; }
+  .alt { background: #f8fafc; }
+  .pill { display: inline-block; padding: 4px 12px; border-radius: 9999px; background: #f8fafc; border: 1px solid #e2e8f0; font-size: 14px; color: #334155; margin-bottom: 16px; }
+</style>
+</head>
+<body>
+  <section data-section="hero">
+    <span class="pill" data-component="badge">Львів · Тернопіль · Ужгород</span>
+    <h1>Авто від сусіда на вихідні</h1>
+    <p>Беріть машину в людей поруч, без прокату й черг.</p>
+    <a class="btn" data-component="button" href="#cars">Знайти авто</a>
+  </section>
+  <section data-section="features" class="alt">
+    <h2>Як це працює</h2>
+    <div class="row">
+      <div class="card" data-component="card"><h3>Оберіть авто</h3><p>Фото, ціна за добу і відгуки власника.</p></div>
+      <div class="card" data-component="card"><h3>Домовтеся</h3><p>Чат з власником і страховка на час поїздки.</p></div>
+    </div>
+  </section>
+  <section data-section="pricing">
+    <div class="card" data-component="card"><h3>Skoda Octavia, 2019</h3><p class="muted">Івано-Франківськ</p><p class="price">900 грн / доба</p></div>
+  </section>
+  <section data-section="footer" class="alt"><p class="muted">© 2026 Демо для перевірки дизайн-системи</p></section>
+</body>
+</html>
