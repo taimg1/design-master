@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "note": "Closed catalog of section types. Add a type only in its own change, with a rubric. design-lint reports any other data-section value as unknown-type.",
+  "sections": [
+    {
+      "type": "nav",
+      "purpose": "Top navigation: brand, primary links, one primary action.",
+      "mustHave": ["logo links home", "at most 5-6 primary links", "one primary action at most", "mobile menu with a visible trigger and focus trap", "current page indicated"],
+      "judge": ["brand and action balance the bar", "height and padding match the space scale", "sticky only if the page is long, and then compact"],
+      "slop": ["three equal-weight buttons on the right", "glassmorphism blur bar over busy content", "hamburger on desktop"]
+    },
+    {
+      "type": "hero",
+      "purpose": "First screen: what it is, for whom, the main action.",
+      "mustHave": ["one headline that names the offer concretely", "one primary action; a secondary action is visibly weaker", "real product context (photo, screenshot or working input), not decoration", "fits the first viewport on desktop and mobile"],
+      "judge": ["headline is the single strongest element", "line length of the subheadline 45-75 characters", "visual weight is not centred on an abstract illustration"],
+      "slop": ["purple-to-pink gradient background", "abstract 3D blobs or glowing orbs", "generic headline like 'Unlock your potential'", "two buttons of equal weight", "centred everything with no anchor"]
+    },
+    {
+      "type": "search",
+      "purpose": "A search or booking form as a block of its own (where, when, what).",
+      "mustHave": ["labels or accessible names for every field", "sensible defaults (location, dates)", "one submit action", "errors shown next to the field", "keyboard path through all fields"],
+      "judge": ["fields read as one unit", "touch targets at least 44px on mobile", "mobile stacks fields without losing the action"],
+      "slop": ["placeholder used as the only label", "giant pill input with a gradient button"]
+    },
+    {
+      "type": "logo-cloud",
+      "purpose": "Social proof through partner, press or client logos.",
+      "mustHave": ["logos in one tone, equal optical size", "a short label saying what the logos mean"],
+      "judge": ["does not compete with the hero", "row count stays at one or two"],
+      "slop": ["mixed full-colour logos", "fake or placeholder company names"]
+    },
+    {
+      "type": "features",
+      "purpose": "What the product does, as a small set of concrete capabilities.",
+      "mustHave": ["3-6 items", "each item: short title plus one sentence of concrete benefit", "consistent item structure"],
+      "judge": ["icons, if any, share one style and size", "grid aligns to the container", "the most important item is visually first"],
+      "slop": ["identical cards with an emoji-like icon and vague copy", "nine or more equal tiles", "every card with its own colour"]
+    },
+    {
+      "type": "how-it-works",
+      "purpose": "The process in ordered steps.",
+      "mustHave": ["3-5 numbered or clearly ordered steps", "each step names an action of the user", "order is readable on mobile"],
+      "judge": ["connectors or numbers make the order obvious without arrows clutter", "step titles parallel in grammar"],
+      "slop": ["decorative dashed arrows across the whole width", "steps that are features in disguise"]
+    },
+    {
+      "type": "catalog-grid",
+      "purpose": "A browsable set of items (products, cars, listings) with filters or sorting.",
+      "mustHave": ["consistent item cards", "key decision data on the card (price, location, rating)", "image ratio fixed across cards", "an empty state and a loading state", "filters or sort when there are more than ~8 items"],
+      "judge": ["scan path: image, title, price, action", "density suits the decision (not too airy, not cramped)", "price format consistent with the locale"],
+      "slop": ["cards of different heights in one row", "price hidden behind hover", "heart icon on every card without function"]
+    },
+    {
+      "type": "showcase",
+      "purpose": "A large visual of the product or result with short explanation.",
+      "mustHave": ["one dominant visual", "caption or text that explains what is shown"],
+      "judge": ["image quality and crop", "text does not sit on a busy area of the image"],
+      "slop": ["device mockup floating at an angle with glow"]
+    },
+    {
+      "type": "trust",
+      "purpose": "Why it is safe: guarantees, insurance, verification, support.",
+      "mustHave": ["concrete guarantees with specifics (amounts, terms, who verifies)", "link to details or policy"],
+      "judge": ["reads as reassurance, not a features list", "tone calm, no alarm colours"],
+      "slop": ["shield icons with 'Secure. Fast. Reliable.'", "badges without meaning"]
+    },
+    {
+      "type": "audience-split",
+      "purpose": "Two audiences side by side (e.g. renters and owners), each with its own action.",
+      "mustHave": ["two clearly labelled sides", "one action per side", "parallel structure"],
+      "judge": ["the side the page is mainly for is visually primary", "stacks cleanly on mobile"],
+      "slop": ["two identical gradient cards"]
+    },
+    {
+      "type": "locations",
+      "purpose": "Where the service works: cities, regions, map.",
+      "mustHave": ["names of places as real text, not only on a map image", "a way to act per place (link or filter)"],
+      "judge": ["map, if used, is legible and not decorative only", "list order has a logic (size, alphabet, distance)"],
+      "slop": ["glowing dots on a dark world map"]
+    },
+    {
+      "type": "stats",
+      "purpose": "A few numbers that prove scale or results.",
+      "mustHave": ["2-4 numbers with units and a one-line label", "numbers are believable and sourced if public"],
+      "judge": ["number is the strongest element, label secondary", "alignment on a shared baseline"],
+      "slop": ["counting-up animations", "'10x faster' without a baseline"]
+    },
+    {
+      "type": "testimonials",
+      "purpose": "Quotes from real users.",
+      "mustHave": ["quote, name, context (city, role, what they did)", "1-3 visible at once"],
+      "judge": ["quotes are specific, not generic praise", "avatar treatment consistent"],
+      "slop": ["five stars on every card", "carousel with auto-play", "stock-photo faces"]
+    },
+    {
+      "type": "pricing",
+      "purpose": "Prices, plans or rates and what they include.",
+      "mustHave": ["price with currency and period", "what is included", "one recommended option at most", "action per option"],
+      "judge": ["comparison is possible at a glance", "fees and deposits are not hidden"],
+      "slop": ["three plans with the middle one glowing", "strikethrough fake discounts"]
+    },
+    {
+      "type": "comparison",
+      "purpose": "A table comparing options or competitors.",
+      "mustHave": ["row and column headers", "consistent marks (yes/no/value)", "readable on mobile (scroll or stacked)"],
+      "judge": ["the recommended column is clear without shouting"],
+      "slop": ["green ticks everywhere for us, red crosses for them"]
+    },
+    {
+      "type": "faq",
+      "purpose": "Answers to the questions that block the decision.",
+      "mustHave": ["5-10 real questions", "accordion or list with accessible expand/collapse", "answers short and concrete"],
+      "judge": ["questions ordered by importance", "first answer visible or easy to open"],
+      "slop": ["questions nobody asks", "all items open by default with long text"]
+    },
+    {
+      "type": "cta",
+      "purpose": "A closing call to action.",
+      "mustHave": ["one sentence of value", "one primary action"],
+      "judge": ["contrast with neighbouring sections without breaking the palette"],
+      "slop": ["full-width gradient banner", "'Ready to get started?' as the only line"]
+    },
+    {
+      "type": "newsletter",
+      "purpose": "Email capture.",
+      "mustHave": ["label, input, submit", "what the user gets and how often", "error and success states"],
+      "judge": ["does not interrupt the main flow"],
+      "slop": ["popup on load"]
+    },
+    {
+      "type": "contact",
+      "purpose": "Ways to reach a person: form, phone, messenger, address.",
+      "mustHave": ["labelled fields", "response time or hours", "success and error states"],
+      "judge": ["channels relevant to the locale are offered"],
+      "slop": ["a form with ten required fields"]
+    },
+    {
+      "type": "content",
+      "purpose": "Long-form text: article, policy, about.",
+      "mustHave": ["line length 60-75 characters", "clear heading hierarchy", "readable body size (16px or more)"],
+      "judge": ["vertical rhythm consistent", "links distinguishable without colour alone"],
+      "slop": ["centred long paragraphs"]
+    },
+    {
+      "type": "banner",
+      "purpose": "A short notice across the page (announcement, status).",
+      "mustHave": ["one line of text", "dismiss control if not critical"],
+      "judge": ["does not push the hero below the fold"],
+      "slop": ["marquee scrolling text"]
+    },
+    {
+      "type": "empty-state",
+      "purpose": "What the user sees when there is nothing yet.",
+      "mustHave": ["what is empty and why", "the next action"],
+      "judge": ["illustration, if any, is small and quiet"],
+      "slop": ["large sad-face illustration with no action"]
+    },
+    {
+      "type": "data-table",
+      "purpose": "Rows of records in an app screen.",
+      "mustHave": ["column headers", "number alignment right, text left", "sorting or filtering when useful", "empty, loading and error states", "row actions reachable by keyboard"],
+      "judge": ["density fits the task", "zebra or dividers, not both"],
+      "slop": ["every column centred"]
+    },
+    {
+      "type": "form",
+      "purpose": "A task form in an app screen (sign up, booking, settings).",
+      "mustHave": ["visible labels", "grouping of related fields", "inline validation messages", "one primary action, secondary actions weaker", "disabled and loading states for submit"],
+      "judge": ["field widths reflect expected input length", "error colour is not the only signal"],
+      "slop": ["placeholder-only labels", "all fields full width regardless of content"]
+    },
+    {
+      "type": "footer",
+      "purpose": "Closing navigation, legal, contacts.",
+      "mustHave": ["grouped links", "legal and contact", "readable contrast"],
+      "judge": ["quieter than the content above", "mobile collapses columns sensibly"],
+      "slop": ["giant logo watermark", "social icons in brand colours"]
+    }
+  ]
+}

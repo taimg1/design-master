@@ -26,6 +26,8 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - name: Self-test (clean fixture passes, slop fixture trips every check)
         run: npm test
+      - name: Validate tokens against tokens/schema.json
+        run: node scripts/check-tokens.mjs ../..
       - name: Lint product prototypes
         run: node scripts/lint-products.mjs ../.. out
       - name: Upload reports and screenshots
