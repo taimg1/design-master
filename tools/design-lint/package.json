@@ -1,0 +1,17 @@
+{
+  "name": "design-lint",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Model-free measurement of a rendered page per data-section: off-token values, contrast, rendered fonts, markers.",
+  "type": "module",
+  "bin": { "design-lint": "src/cli.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "lint": "node src/cli.mjs",
+    "test": "node test/selftest.mjs"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "playwright": "1.66.0"
+  }
+}
