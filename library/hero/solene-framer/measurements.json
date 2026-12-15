@@ -1,0 +1,238 @@
+{
+ "url": "https://solene-booking.framer.website/",
+ "measuredAt": "2026-12-15T16:50:18.900Z",
+ "section": "hero",
+ "measuredAs": "hero",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Inter",
+    "Cormorant Garamond"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 541
+     },
+     {
+      "value": "24",
+      "count": 10
+     },
+     {
+      "value": "10",
+      "count": 8
+     },
+     {
+      "value": "40",
+      "count": 5
+     },
+     {
+      "value": "72",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "224",
+      "count": 1
+     },
+     {
+      "value": "34",
+      "count": 1
+     },
+     {
+      "value": "216",
+      "count": 1
+     },
+     {
+      "value": "71",
+      "count": 1
+     },
+     {
+      "value": "4",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "8",
+      "count": 1
+     },
+     {
+      "value": "22",
+      "count": 1
+     },
+     {
+      "value": "21",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 276
+     }
+    ],
+    "color": [
+     {
+      "value": "#f6f3ee",
+      "count": 11
+     },
+     {
+      "value": "#68655f",
+      "count": 4
+     },
+     {
+      "value": "#1a1a1a",
+      "count": 1
+     },
+     {
+      "value": "#1a1a18",
+      "count": 1
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(26, 26, 24, 0.6) 0%, rgba(26, 26, 24, 0.4) 55%, rgba(26, 26, 24, 0) 100%)",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "10",
+      "count": 8
+     },
+     {
+      "value": "164",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "28",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 14
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Inter",
+    "Cormorant Garamond"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 489
+     },
+     {
+      "value": "14",
+      "count": 8
+     },
+     {
+      "value": "6",
+      "count": 8
+     },
+     {
+      "value": "20",
+      "count": 7
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     },
+     {
+      "value": "140",
+      "count": 1
+     },
+     {
+      "value": "34",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 248
+     }
+    ],
+    "color": [
+     {
+      "value": "#f6f3ee",
+      "count": 9
+     },
+     {
+      "value": "#68655f",
+      "count": 4
+     },
+     {
+      "value": "#1a1a1a",
+      "count": 1
+     },
+     {
+      "value": "#1a1a18",
+      "count": 1
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(26, 26, 24, 0.6) 0%, rgba(26, 26, 24, 0.4) 55%, rgba(26, 26, 24, 0) 100%)",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "10",
+      "count": 7
+     },
+     {
+      "value": "64",
+      "count": 3
+     },
+     {
+      "value": "15",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 12
+     }
+    ]
+   }
+  }
+ ]
+}

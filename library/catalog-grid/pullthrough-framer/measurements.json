@@ -1,0 +1,264 @@
+{
+ "url": "https://pullthrough.framer.website/",
+ "measuredAt": "2026-12-15T16:50:02.224Z",
+ "section": "catalog-grid",
+ "measuredAs": "catalog-grid",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "JetBrains Mono",
+    "Fraunces Variable",
+    "Inter Variable"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 826
+     },
+     {
+      "value": "6",
+      "count": 34
+     },
+     {
+      "value": "10",
+      "count": 22
+     },
+     {
+      "value": "24",
+      "count": 11
+     },
+     {
+      "value": "14",
+      "count": 6
+     },
+     {
+      "value": "26",
+      "count": 3
+     },
+     {
+      "value": "128",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 2
+     },
+     {
+      "value": "18",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 372
+     },
+     {
+      "value": "full",
+      "count": 44
+     },
+     {
+      "value": "20",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#1f2420",
+      "count": 18
+     },
+     {
+      "value": "#1f2320",
+      "count": 10
+     },
+     {
+      "value": "#fbf7ef",
+      "count": 3
+     },
+     {
+      "value": "#6f7f63",
+      "count": 3
+     },
+     {
+      "value": "#1c2323",
+      "count": 3
+     },
+     {
+      "value": "#c4552d",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "12",
+      "count": 18
+     },
+     {
+      "value": "28",
+      "count": 6
+     },
+     {
+      "value": "16",
+      "count": 6
+     },
+     {
+      "value": "56",
+      "count": 1
+     },
+     {
+      "value": "19",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 18
+     },
+     {
+      "value": "400",
+      "count": 14
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "JetBrains Mono",
+    "Fraunces Variable",
+    "Inter Variable"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 826
+     },
+     {
+      "value": "6",
+      "count": 34
+     },
+     {
+      "value": "10",
+      "count": 22
+     },
+     {
+      "value": "24",
+      "count": 9
+     },
+     {
+      "value": "14",
+      "count": 6
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "18",
+      "count": 4
+     },
+     {
+      "value": "26",
+      "count": 3
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "36",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 372
+     },
+     {
+      "value": "full",
+      "count": 44
+     },
+     {
+      "value": "20",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#1f2420",
+      "count": 18
+     },
+     {
+      "value": "#1f2320",
+      "count": 10
+     },
+     {
+      "value": "#fbf7ef",
+      "count": 3
+     },
+     {
+      "value": "#6f7f63",
+      "count": 3
+     },
+     {
+      "value": "#1c2323",
+      "count": 3
+     },
+     {
+      "value": "#c4552d",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "11",
+      "count": 18
+     },
+     {
+      "value": "24",
+      "count": 6
+     },
+     {
+      "value": "15",
+      "count": 6
+     },
+     {
+      "value": "38",
+      "count": 1
+     },
+     {
+      "value": "17",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 18
+     },
+     {
+      "value": "400",
+      "count": 14
+     }
+    ]
+   }
+  }
+ ]
+}

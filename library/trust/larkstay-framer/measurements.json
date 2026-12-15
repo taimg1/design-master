@@ -1,0 +1,154 @@
+{
+ "url": "https://nutty-mango-199605.framer.app/",
+ "measuredAt": "2026-12-15T16:51:15.736Z",
+ "section": "trust",
+ "measuredAs": "trust",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Fraunces",
+    "DM Sans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 182
+     },
+     {
+      "value": "6",
+      "count": 8
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "48",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 1
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 92
+     }
+    ],
+    "color": [
+     {
+      "value": "#1e2a26",
+      "count": 4
+     },
+     {
+      "value": "#5f5b52",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "48",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 8
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Fraunces",
+    "DM Sans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 182
+     },
+     {
+      "value": "6",
+      "count": 8
+     },
+     {
+      "value": "48",
+      "count": 3
+     },
+     {
+      "value": "20",
+      "count": 3
+     },
+     {
+      "value": "8",
+      "count": 1
+     },
+     {
+      "value": "28",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 92
+     }
+    ],
+    "color": [
+     {
+      "value": "#1e2a26",
+      "count": 4
+     },
+     {
+      "value": "#5f5b52",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "32",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 8
+     }
+    ]
+   }
+  }
+ ]
+}
