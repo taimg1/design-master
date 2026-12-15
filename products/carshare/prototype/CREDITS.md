@@ -8,7 +8,7 @@ Each photo page was checked on 2026-12-15 and reads "Free to use under the Unspl
 
 | File | Shows | Photographer | Source |
 |---|---|---|---|
-| `src/assets/photos/hero-lviv-polo.webp`, `hero-lviv-polo-960.webp` | red Volkswagen Polo on an autumn street in Lviv | Mykyta Kravčenko | https://unsplash.com/photos/a-red-car-parked-on-the-side-of-a-street-Xf1WMOtrtzA |
+| `src/assets/photos/hero-lviv-polo.webp`, `hero-lviv-polo-band.webp` (phone crop) | red Volkswagen Polo on an autumn street in Lviv | Mykyta Kravčenko | https://unsplash.com/photos/a-red-car-parked-on-the-side-of-a-street-Xf1WMOtrtzA |
 | `src/assets/photos/car-octavia.webp` | Škoda Octavia with BC (Lviv) plates, evening street in Lviv | Pavlo | https://unsplash.com/photos/gray-sedan-on-street-during-nighttime-TBN8xrBOgs4 |
 | `src/assets/photos/car-golf-variant.webp` | red Volkswagen Golf Variant, BC plates, Kalush billboard behind | Liubomyr Vovchak | https://unsplash.com/photos/a-red-car-on-a-road-yTgUWBNBWMI |
 | `src/assets/photos/car-audi-a3.webp` | white Audi A3 Sportback, AT (Ivano-Frankivsk) plates | Liubomyr Vovchak | https://unsplash.com/photos/a-car-parked-on-a-street-iyi0_iUxMJM |

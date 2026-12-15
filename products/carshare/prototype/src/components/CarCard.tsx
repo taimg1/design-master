@@ -90,27 +90,31 @@ export function CarCard({ car, days, state = 'default', forceState }: {
   );
 }
 
-/** Loading skeleton with the card's exact geometry, so the grid does not jump when results arrive. */
+/**
+ * Loading skeleton with the card's geometry, so the grid does not jump when results arrive. Each bar is placeholder
+ * text in the card's own type styles, painted over and made transparent: line heights and wrapping match the card.
+ */
 export function CarCardSkeleton() {
+  const bar = 'rounded-sm bg-surface-alt text-transparent box-decoration-clone';
   return (
-    <div data-component="item-card" data-state="loading" aria-hidden="true" className="flex flex-col overflow-hidden rounded-lg border border-border bg-surface">
+    <div data-component="item-card" data-state="loading" aria-hidden="true" className="flex select-none flex-col overflow-hidden rounded-lg border border-border bg-surface">
       <div data-component="image" className="aspect-4/3 bg-surface-alt" />
       <div className="flex flex-1 flex-col justify-between gap-16 p-24">
         <div className="flex flex-col gap-12">
-        <div className="flex items-center justify-between gap-12">
-          <span className="h-24 w-2/3 rounded-sm bg-surface-alt" />
-          <span className="h-16 w-1/6 rounded-sm bg-surface-alt" />
+          <div className="flex items-baseline justify-between gap-12">
+            <p className="text-xl"><span className={bar}>Volkswagen Golf Variant, 2020</span></p>
+            <span className="shrink-0 text-sm"><span className={bar}>4,9 (00)</span></span>
+          </div>
+          <p className="text-sm"><span className={bar}>Івано-Франківськ · Андрій</span></p>
+          <div className="flex flex-wrap gap-8">
+            {['Автомат', 'Дизель', '5 місць'].map(t => (
+              <span key={t} className="rounded-full bg-surface-alt px-12 py-4 text-xs text-transparent">{t}</span>
+            ))}
+          </div>
         </div>
-        <span className="h-16 w-1/2 rounded-sm bg-surface-alt" />
-        <div className="flex gap-8">
-          <span className="h-24 w-1/5 rounded-full bg-surface-alt" />
-          <span className="h-24 w-1/5 rounded-full bg-surface-alt" />
-          <span className="h-24 w-1/5 rounded-full bg-surface-alt" />
-        </div>
-        </div>
-        <div className="flex justify-between gap-12 border-t border-border pt-16">
-          <span className="h-24 w-1/3 rounded-sm bg-surface-alt" />
-          <span className="h-16 w-1/4 rounded-sm bg-surface-alt" />
+        <div className="flex flex-wrap items-baseline justify-between gap-x-12 gap-y-4 border-t border-border pt-16">
+          <p className="text-base"><span className={bar}><span className="font-mono text-lg">1 100</span> грн / доба</span></p>
+          <p className="text-sm"><span className={bar}>2 200 грн за 2 доби</span></p>
         </div>
       </div>
     </div>
