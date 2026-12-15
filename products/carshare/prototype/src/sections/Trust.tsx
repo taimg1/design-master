@@ -29,7 +29,7 @@ export function Trust() {
     <section id="trust" data-section="trust" className="px-24 py-64 tablet:px-40 tablet:py-96">
       <div className="mx-auto grid max-w-page grid-cols-1 gap-40 rounded-lg bg-surface-alt p-24 tablet:p-64 desktop:grid-cols-12 desktop:gap-64">
         <div className="flex flex-col items-start gap-16 desktop:col-span-5">
-          <h2 className="text-2xl tablet:text-3xl">Поїздка застрахована, люди перевірені</h2>
+          <h2 className="tracking-display text-2xl tablet:text-3xl">Поїздка застрахована, люди перевірені</h2>
           <p className="text-text-muted tablet:text-lg">
             Ви берете авто в людини, а не в компанії. Тому все, що зазвичай гарантує прокат, ми беремо на себе.
           </p>

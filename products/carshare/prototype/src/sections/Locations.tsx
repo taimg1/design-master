@@ -54,7 +54,7 @@ export function Locations({ onPick }: { onPick: (cityId: string) => void }) {
       <div className="mx-auto flex max-w-page flex-col gap-40">
         <header className="flex flex-col gap-24 tablet:flex-row tablet:items-end tablet:justify-between">
           <div className="flex max-w-text flex-col gap-12">
-            <h2 className="text-2xl tablet:text-3xl">Сім міст заходу — {TOTAL_CARS} авто</h2>
+            <h2 className="tracking-display text-2xl tablet:text-3xl">Сім міст заходу — {TOTAL_CARS} авто</h2>
             <p className="text-text-muted tablet:text-lg">
               Міста — від найбільшого вибору до найменшого. Забрати авто можна в місті або домовитися з власником про доставку до 30 км.
             </p>

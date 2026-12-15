@@ -31,7 +31,7 @@ function Sheet({ section, title, note, tone = 'light', children }: {
     >
       <div className="mx-auto flex max-w-page flex-col gap-40">
         <header className="flex max-w-text flex-col gap-8">
-          <h2 className="text-2xl">{title}</h2>
+          <h2 className="tracking-display text-2xl">{title}</h2>
           {note && <p className={tone === 'dark' ? 'text-text-inverse' : 'text-text-muted'}>{note}</p>}
         </header>
         {children}
@@ -67,7 +67,7 @@ export function StatesPage() {
         label="Навігація: над фото"
         force={{ logo: 'focus-visible', cars: 'current', owners: 'hover', cta: 'hover', menu: 'hover' }}
         caption={<>
-          <h1 className="text-2xl">Стани компонентів</h1>
+          <h1 className="tracking-display text-2xl">Стани компонентів</h1>
           <p className="max-w-text pt-8">Кожен інтерактивний компонент лендінгу в усіх станах. Першою — навігація: над фото, компактна після hero, меню нижче desktop.</p>
           <p className="pt-24 font-mono text-xs">over-photo · logo focus-visible · «Авто» current · «Власникам» hover · CTA hover · «Меню» hover</p>
         </>}

@@ -19,7 +19,7 @@ export function Faq() {
     <section id="faq" data-section="faq" className="px-24 py-64 tablet:px-40 tablet:py-96">
       <div className="mx-auto grid max-w-page grid-cols-1 gap-40 desktop:grid-cols-12 desktop:gap-64">
         <div className="flex flex-col items-start gap-16 desktop:col-span-4">
-          <h2 className="text-2xl tablet:text-3xl">Питання перед поїздкою</h2>
+          <h2 className="tracking-display text-2xl tablet:text-3xl">Питання перед поїздкою</h2>
           <p className="text-text-muted">Не знайшли відповідь? Напишіть нам — відповідаємо в середньому за 4 хвилини.</p>
           <a href="#contacts" data-component="link" className="inline-flex items-center gap-8 rounded-sm py-12 font-semibold underline underline-offset-4 hover:text-accent-hover active:text-text-muted">
             Написати в підтримку <Icon as={ArrowRight} size={18} />

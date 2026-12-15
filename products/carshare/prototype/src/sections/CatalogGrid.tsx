@@ -67,7 +67,7 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
       <div className="mx-auto flex max-w-page flex-col gap-40">
         <header className="flex flex-col gap-24 tablet:flex-row tablet:items-end tablet:justify-between">
           <div className="flex max-w-text flex-col gap-12">
-            <h2 className="text-2xl tablet:text-3xl">Авто поруч на <span className="whitespace-nowrap">{dates}</span></h2>
+            <h2 className="tracking-display text-2xl tablet:text-3xl">Авто поруч на <span className="whitespace-nowrap">{dates}</span></h2>
             <p className="text-text-muted" aria-live="polite">
               {status === 'loading' && `Шукаємо вільні авто ${city.locative}…`}
               {status === 'ready' && `Найближчі до міста ${city.name} — від перевірених власників, з фото справжньої машини й відгуками. Ціна за ${pluralDays(days)} вже зі страховкою.`}
