@@ -1,8 +1,12 @@
 import { useRef, useState } from 'react';
 import type { SearchValue } from './components/SearchBar';
 import { CatalogGrid, type CatalogStatus } from './sections/CatalogGrid';
+import { AudienceSplit } from './sections/AudienceSplit';
 import { Hero } from './sections/Hero';
+import { HowItWorks } from './sections/HowItWorks';
+import { Locations } from './sections/Locations';
 import { Nav } from './sections/Nav';
+import { Trust } from './sections/Trust';
 
 // Default trip: the coming weekend, Saturday to Monday morning.
 const INITIAL = { city: 'lviv', range: { from: new Date(2026, 11, 19), to: new Date(2026, 11, 21) } };
@@ -26,7 +30,8 @@ export default function App() {
     <>
       <Nav />
       <main>
-        <Hero initial={INITIAL} onSearch={run} submitting={status === 'loading'} />
+        <Hero initial={{ city: search.city, range: { from: search.from, to: search.to } }} onSearch={run} submitting={status === 'loading'} />
+        <HowItWorks />
         <CatalogGrid
           status={status}
           cityId={search.city}
@@ -35,6 +40,9 @@ export default function App() {
           onShowNeighbour={city => run({ ...search, city })}
           onChangeDates={() => document.getElementById('top')?.scrollIntoView({ behavior: 'smooth' })}
         />
+        <Trust />
+        <AudienceSplit />
+        <Locations onPick={city => run({ ...search, city })} />
       </main>
     </>
   );
