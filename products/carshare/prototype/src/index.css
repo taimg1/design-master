@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "./theme-reset.css";
+@import "./tokens.css";
+@import "./fonts.css";
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body {
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text);
+    background: var(--color-bg);
+  }
+  h1, h2, h3 { font-family: var(--font-heading); font-weight: var(--font-weight-medium); }
+  :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+  }
+}

@@ -1,0 +1,41 @@
+import { useRef, useState } from 'react';
+import type { SearchValue } from './components/SearchBar';
+import { CatalogGrid, type CatalogStatus } from './sections/CatalogGrid';
+import { Hero } from './sections/Hero';
+import { Nav } from './sections/Nav';
+
+// Default trip: the coming weekend, Saturday to Monday morning.
+const INITIAL = { city: 'lviv', range: { from: new Date(2026, 11, 19), to: new Date(2026, 11, 21) } };
+// Demo rule for the empty state: every car in Rivne is booked on the default weekend.
+const FULLY_BOOKED = new Set(['rivne']);
+
+export default function App() {
+  const [search, setSearch] = useState<SearchValue>({ city: INITIAL.city, from: INITIAL.range.from, to: INITIAL.range.to });
+  const [status, setStatus] = useState<CatalogStatus>('ready');
+  const timer = useRef<number | undefined>(undefined);
+
+  const run = (next: SearchValue) => {
+    setSearch(next);
+    setStatus('loading');
+    document.getElementById('cars')?.scrollIntoView({ behavior: 'smooth' });
+    window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => setStatus(FULLY_BOOKED.has(next.city) ? 'empty' : 'ready'), 900);
+  };
+
+  return (
+    <>
+      <Nav />
+      <main>
+        <Hero initial={INITIAL} onSearch={run} submitting={status === 'loading'} />
+        <CatalogGrid
+          status={status}
+          cityId={search.city}
+          from={search.from}
+          to={search.to}
+          onShowNeighbour={city => run({ ...search, city })}
+          onChangeDates={() => document.getElementById('top')?.scrollIntoView({ behavior: 'smooth' })}
+        />
+      </main>
+    </>
+  );
+}
