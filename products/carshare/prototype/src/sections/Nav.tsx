@@ -28,50 +28,27 @@ function useCurrentSection(ids: string[]) {
 }
 
 /**
- * After the hero the bar becomes compact and solid. It stays out of the way while reading down the page and slides
- * in when the visitor signals they want to go back up: wheel or swipe upwards, or PageUp / ArrowUp / Home.
- * Programmatic scrolling (anchor jumps, screenshot tools) does not reveal it.
+ * Becomes a compact solid bar once the hero has scrolled away. The top inset (96 px) is larger than the page's
+ * scroll-padding-top (80 px), so an anchor jump or a search that scrolls to a block lands past the boundary.
  */
-function useCompactBar() {
-  const [pastHero, setPastHero] = useState(false);
-  const [revealed, setRevealed] = useState(false);
+function usePastHero() {
+  const [past, setPast] = useState(false);
   useEffect(() => {
     const hero = document.querySelector('[data-section="hero"]');
     if (!hero) return;
-    const io = new IntersectionObserver(([e]) => setPastHero(!e.isIntersecting), { rootMargin: '-80px 0px 0px 0px' });
+    const io = new IntersectionObserver(([e]) => setPast(!e.isIntersecting), { rootMargin: '-96px 0px 0px 0px' });
     io.observe(hero);
-    let touchY = 0;
-    const onWheel = (e: WheelEvent) => { if (Math.abs(e.deltaY) > 4) setRevealed(e.deltaY < 0); };
-    const onTouchStart = (e: TouchEvent) => { touchY = e.touches[0].clientY; };
-    const onTouchMove = (e: TouchEvent) => {
-      const dy = e.touches[0].clientY - touchY;
-      if (Math.abs(dy) > 8) { setRevealed(dy > 0); touchY = e.touches[0].clientY; }
-    };
-    const onKey = (e: KeyboardEvent) => {
-      if (['PageUp', 'ArrowUp', 'Home'].includes(e.key)) setRevealed(true);
-      if (['PageDown', 'ArrowDown', 'End', ' '].includes(e.key)) setRevealed(false);
-    };
-    window.addEventListener('wheel', onWheel, { passive: true });
-    window.addEventListener('touchstart', onTouchStart, { passive: true });
-    window.addEventListener('touchmove', onTouchMove, { passive: true });
-    window.addEventListener('keydown', onKey);
-    return () => {
-      io.disconnect();
-      window.removeEventListener('wheel', onWheel);
-      window.removeEventListener('touchstart', onTouchStart);
-      window.removeEventListener('touchmove', onTouchMove);
-      window.removeEventListener('keydown', onKey);
-    };
+    return () => io.disconnect();
   }, []);
-  return { pastHero, revealed };
+  return past;
 }
 
+// 'top' (the hero) is observed too, so no link is current while the first screen is in view.
 const ids = ['top', ...NAV_LINKS.map(l => l.id)];
 
 export function Nav({ forceCompact, forceMenuOpen }: { forceCompact?: boolean; forceMenuOpen?: boolean } = {}) {
-  const { pastHero, revealed } = useCompactBar();
+  const pastHero = usePastHero();
   const compact = forceCompact ?? pastHero;
-  const hidden = !forceCompact && compact && !revealed;
   const current = useCurrentSection(ids);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -81,16 +58,14 @@ export function Nav({ forceCompact, forceMenuOpen }: { forceCompact?: boolean; f
     <section
       data-section="nav"
       data-state={compact ? 'compact' : 'over-photo'}
-      aria-hidden={hidden || undefined}
-      inert={hidden || undefined}
       className={cx(
+        // No colour transition on the over-photo → compact switch: the solid bar paints on its first fixed frame.
         'inset-x-0 top-0 z-30',
-        compact ? 'fixed border-b border-border bg-surface transition-transform duration-(--duration-base) ease-out' : 'absolute',
-        hidden && 'invisible -translate-y-full',
+        compact ? 'fixed border-b border-border bg-surface' : 'absolute',
       )}
     >
-      <nav aria-label="Головна навігація" className={cx('mx-auto flex max-w-page items-center justify-between gap-24 px-24 tablet:px-40', compact ? 'py-12' : 'py-24')}>
-        <a href="#top" data-component="logo" aria-label="Поруч — на головну" className={cx('rounded-sm font-heading text-xl font-medium', linkTone)}>
+      <nav aria-label="Головна навігація" className={cx('mx-auto flex max-w-page items-center justify-between gap-24 px-24 tablet:px-40', compact ? 'py-8' : 'py-16')}>
+        <a href="#top" data-component="logo" aria-label="Поруч — на головну" className={cx('inline-flex items-center rounded-sm py-8 font-heading text-xl font-medium', linkTone)}>
           Поруч
         </a>
 
@@ -113,17 +88,20 @@ export function Nav({ forceCompact, forceMenuOpen }: { forceCompact?: boolean; f
         </ul>
 
         <div className="flex items-center gap-16">
-          <a href="#signin" data-component="link" className={cx('hidden rounded-sm text-sm underline-offset-8 hover:underline tablet:inline', linkTone)}>
+          {/* Below desktop the bar holds the logo and «Меню» only; sign-in and the CTA live in the menu. */}
+          <a href="#signin" data-component="link" className={cx('hidden rounded-sm text-sm underline-offset-8 hover:underline desktop:inline', linkTone)}>
             Увійти
           </a>
-          <span className="hidden tablet:contents">
-            <ButtonLink href="#cars" size="sm" variant={compact ? 'primary' : 'on-photo'}>
+          <span className="hidden desktop:contents">
+            {/* Keyed by the bar state, so the variant flip repaints at once instead of fading through transparent. */}
+            <ButtonLink key={compact ? 'compact' : 'over-photo'} href="#cars" size="sm" variant={compact ? 'primary' : 'on-photo'}>
               Знайти авто
             </ButtonLink>
           </span>
 
           <Dialog.Root open={forceMenuOpen ?? menuOpen} onOpenChange={setMenuOpen}>
             <Dialog.Trigger
+              key={compact ? 'compact' : 'over-photo'}
               data-component="button"
               data-variant={compact ? 'secondary' : 'on-photo'}
               className={cx(
@@ -131,7 +109,8 @@ export function Nav({ forceCompact, forceMenuOpen }: { forceCompact?: boolean; f
                 'transition-colors duration-(--duration-base) ease-out',
                 compact
                   ? 'border-border bg-surface text-text hover:border-text-muted active:bg-surface-alt'
-                  : 'border-text-inverse text-text-inverse hover:bg-text-inverse hover:text-text focus-visible:outline-text-inverse',
+                  // Filled with the inverse surface: the label keeps AA contrast wherever the photo is bright behind it.
+                  : 'border-text-inverse bg-surface-inverse text-text-inverse hover:bg-text-inverse hover:text-text focus-visible:outline-text-inverse',
               )}
             >
               <Icon as={Menu} size={18} /> Меню
@@ -139,7 +118,7 @@ export function Nav({ forceCompact, forceMenuOpen }: { forceCompact?: boolean; f
             <Dialog.Portal>
               <Dialog.Content
                 data-section="nav"
-                                aria-describedby={undefined}
+                aria-describedby={undefined}
                 className="fixed inset-0 z-50 flex flex-col justify-between gap-32 overflow-y-auto bg-surface px-24 py-16 text-text"
               >
                 <div className="flex flex-col gap-32">
