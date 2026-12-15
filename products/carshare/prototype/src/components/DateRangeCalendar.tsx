@@ -36,12 +36,12 @@ export function DateRangeCalendar({ value, onChange }: { value: Range; onChange:
     <div className="flex flex-col gap-12">
       <div className="flex items-center justify-between gap-12">
         <button type="button" onClick={() => shift(-1)} disabled={atFirstMonth} aria-label="Попередній місяць"
-          className="flex size-40 items-center justify-center rounded-full text-text hover:bg-surface-alt active:bg-border disabled:text-border disabled:hover:bg-transparent">
+          className="flex items-center justify-center rounded-full p-12 text-text hover:bg-surface-alt active:bg-border disabled:text-border disabled:hover:bg-transparent">
           <Icon as={ChevronLeft} />
         </button>
         <p className="font-heading text-lg font-medium" aria-live="polite">{MONTHS[view.m]} {view.y}</p>
         <button type="button" onClick={() => shift(1)} aria-label="Наступний місяць"
-          className="flex size-40 items-center justify-center rounded-full text-text hover:bg-surface-alt active:bg-border">
+          className="flex items-center justify-center rounded-full p-12 text-text hover:bg-surface-alt active:bg-border">
           <Icon as={ChevronRight} />
         </button>
       </div>
@@ -62,7 +62,8 @@ export function DateRangeCalendar({ value, onChange }: { value: Range; onChange:
                 aria-label={`${day.getDate()} ${MONTHS[day.getMonth()].toLowerCase()}${sameDay(day, TODAY) ? ', сьогодні' : ''}`}
                 onClick={() => pick(day)}
                 className={cx(
-                  'flex size-40 items-center justify-center rounded-full text-sm transition-colors duration-(--duration-fast) ease-out',
+                  // 44 px tall (py-12 + 20 px line) and as wide as the column: a touch target on a 390 px phone.
+                  'flex w-full items-center justify-center rounded-full px-12 py-12 text-sm transition-colors duration-(--duration-fast) ease-out',
                   isFrom || isTo ? 'bg-accent font-semibold text-on-accent hover:bg-accent-hover' : 'text-text hover:bg-border active:bg-border',
                   sameDay(day, TODAY) && !(isFrom || isTo) && 'border border-text',
                   past && 'text-text-muted line-through hover:bg-transparent',

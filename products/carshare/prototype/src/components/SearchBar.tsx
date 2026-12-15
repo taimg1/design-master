@@ -1,6 +1,7 @@
 import * as Popover from '@radix-ui/react-popover';
 import { CalendarDays, ChevronDown, Search } from 'lucide-react';
 import { useId, useState, type FormEvent } from 'react';
+import type React from 'react';
 import { CITIES } from '../data/cities';
 import { TODAY, daysBetween, formatRange, pluralDays, sameDay } from '../lib/format';
 import { Button } from './Button';
@@ -21,14 +22,37 @@ export function validateRange(r: Range): string | null {
  * Hero search: city, dates, one primary action. A pill on tablet and up, a stacked card on phones.
  * States: empty (no dates), filled, error (missing or past dates), date picker open, submitting.
  */
-export function SearchBar({ initial, onSearch, submitting, forceOpen, forceError, idPrefix }: {
+/** Calendar plus its footer: the content of the date picker, in a popover on the page and inline on states.html. */
+export function DatePickerPanel({ range, onChange, days, footerAction }: {
+  range: Range;
+  onChange: (r: Range) => void;
+  days: number;
+  footerAction: React.ReactNode;
+}) {
+  return (
+    <>
+      <DateRangeCalendar value={range} onChange={onChange} />
+      <div className="flex items-center justify-between gap-16 border-t border-border pt-12">
+        <p className="text-sm text-text-muted" aria-live="polite">
+          {days > 0 ? `${pluralDays(days)} · повернення до 10:00` : range.from ? 'Тепер оберіть дату повернення' : 'Оберіть дату, коли заберете авто'}
+        </p>
+        {footerAction}
+      </div>
+    </>
+  );
+}
+
+const PANEL = 'z-40 flex w-max flex-col gap-16 rounded-md border border-border bg-surface p-16 text-text';
+
+export function SearchBar({ initial, onSearch, submitting, staticOpen, forceError, idPrefix, force }: {
   initial: { city: string; range: Range };
   onSearch: (v: SearchValue) => void;
   submitting?: boolean;
-  /** states.html only. */
-  forceOpen?: boolean;
+  /** states.html only: the date panel rendered inline (no portal), a forced error, forced pseudo-states. */
+  staticOpen?: boolean;
   forceError?: string;
   idPrefix?: string;
+  force?: { select?: string; dates?: string; submit?: string };
 }) {
   const uid = useId();
   const id = idPrefix ?? uid;
@@ -57,28 +81,32 @@ export function SearchBar({ initial, onSearch, submitting, forceOpen, forceError
         onSubmit={submit}
         className="flex flex-col gap-12 rounded-lg bg-surface p-16 text-text tablet:flex-row tablet:items-center tablet:gap-16 tablet:rounded-full tablet:py-8 tablet:pr-8 tablet:pl-32"
       >
-        <label className="relative flex flex-1 flex-col py-4">
-          <span className="text-xs text-text-muted">Місто</span>
+        <label className="relative flex flex-1 flex-col">
+          {/* The label sits inside the select's top padding, so the whole field (53 px tall) is the tap target. */}
+          <span className="pointer-events-none absolute top-4 left-0 text-xs text-text-muted">Місто</span>
           <select
             data-component="select"
+            data-force={force?.select}
             value={city}
             onChange={e => setCity(e.target.value)}
-            className="w-full cursor-pointer appearance-none rounded-sm bg-transparent pr-24 text-base text-text focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+            className="w-full cursor-pointer appearance-none rounded-sm bg-transparent pt-24 pr-24 pb-4 text-base text-text hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
           >
             {CITIES.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
           </select>
           <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-0 bottom-8 text-text-muted" />
         </label>
 
-        <Popover.Root open={forceOpen ?? open} onOpenChange={setOpen}>
+        <Popover.Root open={staticOpen ? false : open} onOpenChange={setOpen}>
           <Popover.Trigger asChild>
             <button
               type="button"
               data-component="date-picker"
+              data-force={force?.dates}
+              aria-expanded={staticOpen || open}
               aria-invalid={Boolean(shownError) || undefined}
               aria-describedby={shownError ? `${id}-dates-error` : undefined}
               className={cx(
-                'flex flex-1 cursor-pointer flex-col items-start rounded-sm border-t border-border pt-12 pb-4 text-left',
+                'flex flex-1 cursor-pointer flex-col items-start rounded-sm border-t border-border pt-12 pb-4 text-left hover:text-accent-hover',
                 'tablet:border-t-0 tablet:border-l tablet:pt-4 tablet:pl-16',
                 'focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus',
               )}
@@ -92,32 +120,28 @@ export function SearchBar({ initial, onSearch, submitting, forceOpen, forceError
             </button>
           </Popover.Trigger>
           <Popover.Portal>
-            <Popover.Content
-              side="bottom"
-              align="start"
-              sideOffset={12}
-              collisionPadding={16}
-              data-component="date-picker"
-              className="z-40 flex w-max flex-col gap-16 rounded-md border border-border bg-surface p-16 text-text"
-            >
-              <DateRangeCalendar value={range} onChange={r => { setRange(r); setError(null); }} />
-              <div className="flex items-center justify-between gap-16 border-t border-border pt-12">
-                <p className="text-sm text-text-muted" aria-live="polite">
-                  {days > 0 ? `${pluralDays(days)} · повернення до 10:00` : range.from ? 'Тепер оберіть дату повернення' : 'Оберіть дату, коли заберете авто'}
-                </p>
-                <Popover.Close asChild>
-                  <Button variant="secondary" size="sm" type="button">Готово</Button>
-                </Popover.Close>
-              </div>
+            <Popover.Content side="bottom" align="start" sideOffset={12} collisionPadding={16} data-component="date-picker" className={PANEL}>
+              <DatePickerPanel
+                range={range}
+                days={days}
+                onChange={r => { setRange(r); setError(null); }}
+                footerAction={<Popover.Close asChild><Button variant="secondary" size="sm" type="button">Готово</Button></Popover.Close>}
+              />
             </Popover.Content>
           </Popover.Portal>
         </Popover.Root>
 
-        <Button type="submit" loading={submitting} className="w-full tablet:w-auto">
+        <Button type="submit" loading={submitting} data-force={force?.submit} className="w-full tablet:w-auto">
           <Icon as={Search} size={18} />
           {submitting ? 'Шукаємо…' : 'Знайти'}
         </Button>
       </form>
+      {staticOpen && (
+        <div data-component="date-picker" data-state="open" className={PANEL}>
+          <DatePickerPanel range={range} days={days} onChange={setRange}
+            footerAction={<Button variant="secondary" size="sm" type="button">Готово</Button>} />
+        </div>
+      )}
       {shownError && (
         <p id={`${id}-dates-error`} role="alert" className="self-start rounded-sm bg-surface px-12 py-8 text-sm text-danger">
           {shownError}
