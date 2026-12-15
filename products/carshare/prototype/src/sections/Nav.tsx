@@ -1,7 +1,6 @@
 import * as Dialog from '@radix-ui/react-dialog';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import type React from 'react';
 import { ButtonLink } from '../components/Button';
 import { cx } from '../components/cx';
 import { Icon } from '../components/Icon';
@@ -44,8 +43,46 @@ function usePastHero() {
   return past;
 }
 
-function MaybePortal({ inline, children }: { inline?: boolean; children: React.ReactNode }) {
-  return inline ? <>{children}</> : <Dialog.Portal>{children}</Dialog.Portal>;
+const MENU_PANEL = 'flex flex-col justify-between gap-32 overflow-y-auto bg-surface px-24 py-16 text-text';
+
+/** The full-screen menu below desktop: logo and close, the section links, then both actions. */
+function MenuBody({ current, close }: { current: string | null; close: () => void }) {
+  return (
+    <>
+                <div className="flex flex-col gap-32">
+                <div className="flex items-center justify-between gap-24">
+                  <Dialog.Title className="font-heading text-xl font-medium">Поруч</Dialog.Title>
+                  <Dialog.Close
+                    data-component="button"
+                    data-variant="secondary"
+                    aria-label="Закрити меню"
+                    className="inline-flex items-center gap-8 rounded-full border border-border px-16 py-12 text-sm font-semibold hover:border-text-muted active:bg-surface-alt"
+                  >
+                    <Icon as={X} size={18} /> Закрити
+                  </Dialog.Close>
+                </div>
+                <ul className="flex flex-col border-t border-border">
+                  {NAV_LINKS.map(l => (
+                    <li key={l.id} className="border-b border-border">
+                      <a
+                        href={`#${l.id}`}
+                        data-component="nav-link"
+                        aria-current={current === l.id ? 'true' : undefined}
+                        onClick={close}
+                        className="flex py-16 font-heading text-2xl underline-offset-8 hover:underline aria-[current=true]:underline"
+                      >
+                        {l.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                </div>
+                <div className="flex flex-col gap-12">
+                  <ButtonLink href="#cars" onClick={close}>Знайти авто</ButtonLink>
+                  <ButtonLink href="#signin" variant="secondary" onClick={close}>Увійти</ButtonLink>
+                </div>
+    </>
+  );
 }
 
 // 'top' (the hero) is observed too, so no link is current while the first screen is in view.
@@ -64,6 +101,27 @@ export function Nav({ forceCompact, staticMenu, inlineBar, force }: {
   const compact = forceCompact ?? pastHero;
   const current = useCurrentSection(ids);
   const [menuOpen, setMenuOpen] = useState(false);
+
+  if (staticMenu) {
+    // states.html: the open menu rendered in place (no portal, no scroll lock), as it looks on a phone.
+    const forcedCurrent = Object.keys(force ?? {}).find(k => force?.[k] === 'current') ?? null;
+    return (
+      <section data-section="nav" className="relative">
+        <Dialog.Root open modal={false}>
+          <Dialog.Content
+            data-component="menu"
+            aria-describedby={undefined}
+            onInteractOutside={e => e.preventDefault()}
+            onEscapeKeyDown={e => e.preventDefault()}
+            onOpenAutoFocus={e => e.preventDefault()}
+            className={`relative min-h-svh rounded-md border border-border ${MENU_PANEL}`}
+          >
+            <MenuBody current={forcedCurrent} close={() => {}} />
+          </Dialog.Content>
+        </Dialog.Root>
+      </section>
+    );
+  }
 
   const linkTone = compact ? 'text-text' : 'text-text-inverse focus-visible:outline-text-inverse';
 
@@ -114,7 +172,7 @@ export function Nav({ forceCompact, staticMenu, inlineBar, force }: {
             </ButtonLink>
           </span>
 
-          <Dialog.Root open={staticMenu || menuOpen} onOpenChange={setMenuOpen} modal={!staticMenu}>
+          <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
             <Dialog.Trigger
               key={compact ? 'compact' : 'over-photo'}
               data-force={force?.menu}
@@ -131,51 +189,11 @@ export function Nav({ forceCompact, staticMenu, inlineBar, force }: {
             >
               <Icon as={Menu} size={18} /> Меню
             </Dialog.Trigger>
-            <MaybePortal inline={staticMenu}>
-              <Dialog.Content
-                data-section={staticMenu ? undefined : 'nav'}
-                data-component="menu"
-                aria-describedby={undefined}
-                onInteractOutside={staticMenu ? e => e.preventDefault() : undefined}
-                className={cx(
-                  'flex flex-col justify-between gap-32 overflow-y-auto bg-surface px-24 py-16 text-text',
-                  staticMenu ? 'relative min-h-svh border border-border' : 'fixed inset-0 z-50',
-                )}
-              >
-                <div className="flex flex-col gap-32">
-                <div className="flex items-center justify-between gap-24">
-                  <Dialog.Title className="font-heading text-xl font-medium">Поруч</Dialog.Title>
-                  <Dialog.Close
-                    data-component="button"
-                    data-variant="secondary"
-                    aria-label="Закрити меню"
-                    className="inline-flex items-center gap-8 rounded-full border border-border px-16 py-12 text-sm font-semibold hover:border-text-muted active:bg-surface-alt"
-                  >
-                    <Icon as={X} size={18} /> Закрити
-                  </Dialog.Close>
-                </div>
-                <ul className="flex flex-col border-t border-border">
-                  {NAV_LINKS.map(l => (
-                    <li key={l.id} className="border-b border-border">
-                      <a
-                        href={`#${l.id}`}
-                        data-component="nav-link"
-                        aria-current={current === l.id ? 'true' : undefined}
-                        onClick={() => setMenuOpen(false)}
-                        className="flex py-16 font-heading text-2xl underline-offset-8 hover:underline aria-[current=true]:underline"
-                      >
-                        {l.label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-                </div>
-                <div className="flex flex-col gap-12">
-                  <ButtonLink href="#cars" onClick={() => setMenuOpen(false)}>Знайти авто</ButtonLink>
-                  <ButtonLink href="#signin" variant="secondary" onClick={() => setMenuOpen(false)}>Увійти</ButtonLink>
-                </div>
+            <Dialog.Portal>
+              <Dialog.Content data-section="nav" data-component="menu" aria-describedby={undefined} className={`fixed inset-0 z-50 ${MENU_PANEL}`}>
+                <MenuBody current={current} close={() => setMenuOpen(false)} />
               </Dialog.Content>
-            </MaybePortal>
+            </Dialog.Portal>
           </Dialog.Root>
         </div>
       </nav>

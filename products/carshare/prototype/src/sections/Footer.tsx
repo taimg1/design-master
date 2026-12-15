@@ -6,7 +6,8 @@ const GROUPS = [
   { title: 'Поруч', links: ['Про нас', 'Вакансії', 'Блог', 'Для преси'] },
 ];
 
-const linkClass = 'inline-flex rounded-sm py-12 text-sm underline-offset-4 hover:underline active:text-text-muted tablet:py-4';
+// Phones: each link is a full-width row of the column, at least 44 px each way.
+const linkClass = 'flex rounded-sm py-12 tablet:inline-flex text-sm underline-offset-4 hover:underline active:text-text-muted tablet:py-4';
 
 export function Footer() {
   return (

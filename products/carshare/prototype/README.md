@@ -16,3 +16,6 @@ npm run build    # dist/, base './'
 - The prototype's "today" is fixed at 15 December 2026 (`src/lib/format.ts`) so screenshots are reproducible.
 - Demo rule: a search for Рівне returns the empty state (all cars booked).
 - Photos and fonts are stored locally; sources in `CREDITS.md`.
+- `states.html` (`src/StatesPage.tsx`) shows every interactive component in each state side by side. Pseudo-states
+  are forced with `data-force="hover|focus-visible|active"`: `src/force-states.css` redefines Tailwind's `hover:`,
+  `focus-visible:` and `active:` variants to also match that attribute. Both pages are listed in `../pages.json`.
