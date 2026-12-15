@@ -63,7 +63,7 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
   ), [sort]);
 
   return (
-    <section id="cars" data-section="catalog-grid" className="px-24 py-64 tablet:px-40 tablet:py-96">
+    <section id="cars" data-section="catalog-grid" className="bg-surface-alt px-24 py-64 tablet:px-40 tablet:py-96">
       <div className="mx-auto flex max-w-page flex-col gap-40">
         <header className="flex flex-col gap-24 tablet:flex-row tablet:items-end tablet:justify-between">
           <div className="flex max-w-text flex-col gap-12">
@@ -78,7 +78,7 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
         </header>
 
         {status === 'empty' ? (
-          <div data-component="card" data-state="empty" className="flex flex-col items-start gap-16 rounded-lg border border-border bg-surface-alt p-24 tablet:p-40">
+          <div data-component="card" data-state="empty" className="flex flex-col items-start gap-16 rounded-lg border border-border bg-surface p-24 tablet:p-40">
             <Icon as={CarFront} size={32} className="text-text-muted" />
             <h3 className="text-xl">Немає авто на ці дати {city.locative}</h3>
             <p className="max-w-text text-text-muted">
@@ -90,11 +90,18 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
             </div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 gap-24 tablet:grid-cols-2 desktop:grid-cols-3" aria-busy={status === 'loading'}>
-            {status === 'loading'
-              ? cars.map(c => <CarCardSkeleton key={c.id} />)
-              : cars.map(c => <CarCard key={c.id} car={c} days={days} />)}
-          </div>
+          /* Mobile: a swipe row with the next card peeking (after Wrenfold); tablet and up: the grid. */
+          <ul
+            aria-label="Авто на ці дати"
+            aria-busy={status === 'loading'}
+            className="-mx-24 flex snap-x snap-mandatory scroll-px-24 gap-16 overflow-x-auto px-24 pb-8 tablet:mx-0 tablet:grid tablet:grid-cols-2 tablet:gap-24 tablet:overflow-visible tablet:p-0 desktop:grid-cols-3"
+          >
+            {cars.map(c => (
+              <li key={c.id} className="w-4/5 shrink-0 snap-start tablet:w-auto">
+                {status === 'loading' ? <CarCardSkeleton /> : <CarCard car={c} days={days} />}
+              </li>
+            ))}
+          </ul>
         )}
 
         <div className="flex justify-center">
