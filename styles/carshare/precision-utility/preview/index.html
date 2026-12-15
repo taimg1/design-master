@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поруч — carshare/precision-utility preview</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..600&family=Geist+Mono:wght@400..500&display=swap">
+<style>
+
+:root{--bg:oklch(0.979 0 0);--surface:oklch(1.000 0 0);--surface-alt:oklch(0.949 0.003 84.6);--surface-inverse:oklch(0.146 0.006 69.2);--text:oklch(0.146 0.006 69.2);--text-muted:oklch(0.500 0 0);--text-inverse:oklch(0.979 0 0);--border:oklch(0.887 0.006 75.4);--accent:oklch(0.920 0.201 114.0);--accent-hover:oklch(0.873 0.194 114.3);--on-accent:oklch(0.146 0.006 69.2);--focus:oklch(0.146 0.006 69.2);--danger:oklch(0.539 0.194 29.9);--success:oklch(0.535 0.155 148.1);--f-xs:12px;--f-sm:14px;--f-base:16px;--f-lg:20px;--f-xl:24px;--f-2xl:36px;--f-3xl:52px;--f-4xl:64px;--lh-xs:1.35;--lh-sm:1.4;--lh-base:1.5;--lh-lg:1.4;--lh-xl:1.25;--lh-2xl:1.1;--lh-3xl:1.0;--lh-4xl:0.98;--w-regular:400;--w-medium:500;--w-semibold:600;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:40px;--s8:64px;--s9:96px;--r-sm:4px;--r-md:8px;--r-lg:12px;--r-full:9999px;--font-heading:'Onest', serif;--font-body:'Onest', sans-serif;--font-mono:'Geist Mono', monospace;--track-display:-0.03em;--dur:160ms;--ease:cubic-bezier(0.2, 0, 0, 1);}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);font-size:var(--f-base);line-height:var(--lh-base);font-weight:var(--w-regular);color:var(--text);background:var(--bg)}
+button,input,select{font:inherit;color:inherit;background:transparent;border:0}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:minmax(0,1240px);justify-content:center}
+
+h1,h2,h3{font-family:var(--font-heading);font-weight:var(--w-semibold);letter-spacing:var(--track-display)}
+.mono{font-family:var(--font-mono);font-weight:var(--w-medium)}
+.muted{color:var(--text-muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:var(--s3) var(--s5);border-radius:var(--r-md);background:var(--accent);color:var(--on-accent);font-weight:var(--w-medium);transition:background var(--dur) var(--ease)}
+.btn:hover{background:var(--accent-hover)}
+.btn.ghost{background:var(--surface);border:1px solid var(--border)}
+.nav{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:var(--s5);padding:var(--s3) var(--s6);background:var(--bg);border-bottom:1px solid var(--border);font-size:var(--f-sm)}
+.logo{font-weight:var(--w-semibold);font-size:var(--f-lg);letter-spacing:var(--track-display)}
+.navsearch{flex:1;max-width:520px;display:flex;align-items:center;border:1px solid var(--border);border-radius:var(--r-full);background:var(--surface);padding:var(--s1) var(--s1) var(--s1) var(--s4)}
+.navsearch span{padding:0 var(--s3);border-right:1px solid var(--border)} .navsearch span:first-child{padding-left:0}
+.navsearch span:nth-child(3){border-right:0}
+.navsearch{justify-content:space-between} .navsearch .btn{padding:var(--s2) var(--s4);border-radius:var(--r-full)}
+.links{display:flex;gap:var(--s5)}
+.links a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+.nav .owner{padding:var(--s2) var(--s4);border:1px solid var(--text);border-radius:var(--r-full)}
+.nav .menu{display:none}
+.hero{position:relative;height:420px;color:var(--text-inverse);overflow:hidden}
+.hero img{position:absolute;inset:0}
+.hero .scrim{position:absolute;inset:0;background:var(--surface-inverse);opacity:.62}
+.hero-inner{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:var(--s4);padding:var(--s7) var(--s6)}
+.hero h1{font-size:var(--f-4xl);line-height:var(--lh-4xl);max-width:900px}
+.hero h1 .soft{color:var(--text-inverse);opacity:.78}
+.hero .stats{display:flex;gap:var(--s6);font-size:var(--f-sm)}
+.catalog{padding:var(--s7) var(--s6) var(--s8)}
+.catalog .head{display:flex;justify-content:space-between;align-items:center;gap:var(--s4);padding-bottom:var(--s4);border-bottom:1px solid var(--border);margin-bottom:var(--s5)}
+.catalog h2{font-size:var(--f-xl);line-height:var(--lh-xl)}
+.chips{display:flex;gap:var(--s2);flex-wrap:wrap}
+.chips button{font-size:var(--f-sm);padding:var(--s1) var(--s3);border:1px solid var(--border);border-radius:var(--r-full);background:var(--surface)}
+.chips button[aria-pressed=true]{background:var(--text);color:var(--text-inverse);border-color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s5)}
+.car-img{position:relative;aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden}
+.tag{position:absolute;left:var(--s3);top:var(--s3);font-size:var(--f-xs);padding:var(--s1) var(--s3);border-radius:var(--r-full);background:var(--surface);color:var(--text)}
+.car-body{padding-top:var(--s3);display:flex;flex-direction:column;gap:var(--s1);font-size:var(--f-sm)}
+.car-top{display:flex;justify-content:space-between;gap:var(--s3)}
+.car h3{font-size:var(--f-base);line-height:var(--lh-base);font-weight:var(--w-medium);letter-spacing:0}
+.price{font-size:var(--f-sm);color:var(--text-muted)} .price .mono{color:var(--text);font-size:var(--f-base)}
+.saving{color:var(--success);font-size:var(--f-sm)}
+@media (max-width:760px){
+ .nav{padding:var(--s3) var(--s4);gap:var(--s3)} .links,.nav .owner{display:none} .nav .menu{display:inline-flex;padding:var(--s2) var(--s3);border:1px solid var(--border);border-radius:var(--r-md)}
+ .navsearch span:nth-child(2),.navsearch span:nth-child(3){display:none} .navsearch span{border-right:0}
+ .hero{height:380px} .hero-inner{padding:var(--s6) var(--s4)} .hero h1{font-size:var(--f-2xl);line-height:var(--lh-2xl)} .hero .stats{flex-direction:column;gap:var(--s1)}
+ .catalog{padding:var(--s6) var(--s4)} .catalog .head{flex-direction:column;align-items:flex-start}
+ .grid{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+<body>
+<nav class="nav" data-section="nav" aria-label="Головна навігація">
+  <a class="logo" data-component="logo" href="#">Поруч</a>
+  <form class="navsearch" data-component="search-bar" role="search" onsubmit="return false"><span>Львів</span><span>20–22 груд.</span><span>Будь-яке авто</span><button class="btn" data-component="button" type="submit">Знайти авто</button></form>
+  <div class="links"><a data-component="nav-link" href="#how">Як це працює</a><a data-component="nav-link" href="#cars" aria-current="page">Авто</a><a data-component="nav-link" href="#owners">Власникам</a><a data-component="nav-link" href="#faq">Питання</a></div>
+  <a class="owner" data-component="button" href="#owners">Здати авто</a>
+  <button class="menu" data-component="button" aria-expanded="false">Меню</button>
+</nav>
+<header class="hero" data-section="hero">
+  <img src="https://images.unsplash.com/photo-1732310067314-0c0d406e7c6b?w=1600&q=75&fm=jpg&fit=crop" alt="Вулиця старого міста з припаркованими авто" data-component="image">
+  <div class="scrim"></div>
+  <div class="hero-inner">
+    <h1>Авто від людей поруч. <span class="soft">Ціна за добу — одразу з усім.</span></h1>
+    <div class="stats"><span><span class="mono">186</span> авто у 7 містах</span><span>Страховка до <span class="mono">500 000 грн</span></span><span>Без прихованих платежів</span></div>
+  </div>
+</header>
+<section class="catalog wrap" id="cars" data-section="catalog-grid">
+  <div class="head"><h2>Вільні на 20–22 грудня · Львів</h2>
+    <div class="chips"><button aria-pressed="true" data-component="tag">Дешевші спочатку</button><button data-component="tag">Автомат</button><button data-component="tag">Без застави</button><button data-component="tag">Можна за кордон</button></div></div>
+  <div class="grid"><article class="car" data-component="item-card">
+  <div class="car-img" data-component="image"><img src="https://images.unsplash.com/photo-1657494149352-c737ec902e44?w=800&q=75&fm=jpg&fit=crop" alt="Audi A3 Sportback, 2012, Івано-Франківськ" loading="lazy"><span class="tag" data-component="badge">Вільне 20–22 груд.</span></div>
+  <div class="car-body">
+    <div class="car-top"><h3>Audi A3 Sportback, 2012</h3><span class="rating" data-component="rating">★ 4,9</span></div>
+    <p class="muted">Івано-Франківськ · Автомат · Бензин · 5 місць</p>
+    <p class="price" data-component="price"><span class="mono">1 100 грн</span> / доба</p>
+    <p class="saving">Без застави · страховка включена</p>
+  </div>
+</article>
+<article class="car" data-component="item-card">
+  <div class="car-img" data-component="image"><img src="https://images.unsplash.com/photo-1669254383049-449218a87b2b?w=800&q=75&fm=jpg&fit=crop" alt="Acura Integra, 2023, Львів" loading="lazy"><span class="tag" data-component="badge">Вільне 20–22 груд.</span></div>
+  <div class="car-body">
+    <div class="car-top"><h3>Acura Integra, 2023</h3><span class="rating" data-component="rating">★ 5,0</span></div>
+    <p class="muted">Львів · Автомат · Бензин · 5 місць</p>
+    <p class="price" data-component="price"><span class="mono">1 900 грн</span> / доба</p>
+    <p class="saving">Без застави · страховка включена</p>
+  </div>
+</article>
+<article class="car" data-component="item-card">
+  <div class="car-img" data-component="image"><img src="https://images.unsplash.com/photo-1643307139771-7ae38b6f2b86?w=800&q=75&fm=jpg&fit=crop" alt="Kia Cerato, 2020, Тернопіль" loading="lazy"><span class="tag" data-component="badge">Вільне 20–22 груд.</span></div>
+  <div class="car-body">
+    <div class="car-top"><h3>Kia Cerato, 2020</h3><span class="rating" data-component="rating">★ 4,8</span></div>
+    <p class="muted">Тернопіль · Механіка · Бензин · 5 місць</p>
+    <p class="price" data-component="price"><span class="mono">950 грн</span> / доба</p>
+    <p class="saving">Без застави · страховка включена</p>
+  </div>
+</article></div>
+</section>
+</body>
+</html>
