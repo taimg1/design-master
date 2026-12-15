@@ -48,7 +48,7 @@ const PANEL =
  * An error is shown under the field it is about, marks that field, and moves focus to it.
  */
 
-export function SearchBar({ initial, onSearch, submitting, staticOpen, forceError, idPrefix, force }: {
+export function SearchBar({ initial, onSearch, submitting, staticOpen, forceError, idPrefix, force, label = 'Пошук авто' }: {
   initial: { city: string; range: Range };
   onSearch: (v: SearchValue) => void;
   submitting?: boolean;
@@ -57,6 +57,8 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
   forceError?: string;
   idPrefix?: string;
   force?: { select?: string; dates?: string; submit?: string };
+  /** Accessible name of the search landmark; states.html gives each specimen its own. */
+  label?: string;
 }) {
   const uid = useId();
   const id = idPrefix ?? uid;
@@ -81,7 +83,7 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
       <form
         data-component="search-bar"
         role="search"
-        aria-label="Пошук авто"
+        aria-label={label}
         noValidate
         onSubmit={submit}
         className="flex flex-col gap-12 rounded-lg bg-surface p-16 text-text tablet:flex-row tablet:items-center tablet:gap-16 tablet:rounded-full tablet:py-8 tablet:pr-8 tablet:pl-32"
@@ -113,10 +115,12 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
               aria-invalid={Boolean(shownError) || undefined}
               aria-describedby={shownError ? `${id}-dates-error` : undefined}
               className={cx(
-                'flex cursor-pointer flex-col items-start rounded-sm border-t border-border pt-12 pb-4 text-left hover:text-accent-hover',
-                'tablet:border-t-0 tablet:border-l tablet:pt-4 tablet:pl-16',
-                // Invalid: a danger outline around the field on top of the red label and icon.
-                'aria-invalid:outline-2 aria-invalid:outline-offset-4 aria-invalid:outline-danger',
+                'flex cursor-pointer flex-col items-start rounded-sm text-left hover:text-accent-hover',
+                // Invalid: the divider becomes a danger border around the field (on top of the red label and icon),
+                // so the focus outline stays free to show keyboard focus.
+                shownError
+                  ? 'rounded-md border border-danger px-12 py-8 tablet:px-16 tablet:py-4'
+                  : 'border-t border-border pt-12 pb-4 tablet:border-t-0 tablet:border-l tablet:pt-4 tablet:pl-16',
                 'focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus',
               )}
             >

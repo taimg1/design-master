@@ -1,0 +1,7 @@
+/*
+ * states.html renders interaction states without interaction: an element with data-force="hover" (or focus-visible,
+ * active) gets exactly the styles its hover:/focus-visible:/active: utilities give it. The real pseudo-classes still work.
+ */
+@custom-variant hover (&:hover, &[data-force~="hover"]);
+@custom-variant focus-visible (&:focus-visible, &[data-force~="focus-visible"]);
+@custom-variant active (&:active, &[data-force~="active"]);

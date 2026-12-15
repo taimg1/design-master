@@ -14,23 +14,28 @@ const sizes: Record<Size, string> = {
   sm: 'px-16 py-8 text-sm',
 };
 
-// Every variant designs hover, active, focus-visible and disabled; loading is aria-busy on top of disabled.
+// Every variant designs hover, active, focus-visible, disabled and loading. Loading is aria-busy on top of disabled and
+// shows the pressed fill, so it reads as "working", while disabled is flat and muted. Hover applies to anything not disabled (links included).
 const variants: Record<ButtonVariant, string> = {
   primary:
-    'bg-accent text-on-accent hover:bg-accent-hover active:bg-surface-inverse ' +
+    'bg-accent text-on-accent not-disabled:hover:bg-accent-hover active:bg-surface-inverse ' +
     'disabled:bg-border disabled:text-text-muted aria-busy:bg-accent-hover aria-busy:text-on-accent',
   secondary:
-    'border border-border bg-surface text-text hover:border-text-muted active:bg-surface-alt ' +
-    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted',
+    'border border-border bg-surface text-text not-disabled:hover:border-text-muted active:bg-surface-alt ' +
+    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted ' +
+    'aria-busy:border-text-muted aria-busy:bg-surface-alt aria-busy:text-text',
   ghost:
-    'text-text underline-offset-4 hover:underline active:text-text-muted disabled:text-text-muted disabled:no-underline',
+    'text-text underline-offset-4 not-disabled:hover:underline active:text-text-muted disabled:text-text-muted disabled:no-underline ' +
+    'aria-busy:text-text aria-busy:underline',
   // Light pill for dark (surface-inverse) chapters, where the pine accent would not stand out.
   inverse:
-    'bg-surface text-text hover:bg-surface-alt active:bg-border focus-visible:outline-text-inverse ' +
-    'disabled:bg-surface-alt disabled:text-text-muted',
+    'bg-surface text-text not-disabled:hover:bg-surface-alt active:bg-border focus-visible:outline-text-inverse ' +
+    'disabled:text-text-muted disabled:opacity-50 ' +
+    'aria-busy:bg-surface-alt aria-busy:text-text aria-busy:opacity-100',
   'on-photo':
-    'border border-text-inverse text-text-inverse hover:bg-text-inverse hover:text-text active:bg-surface-alt active:text-text ' +
-    'focus-visible:outline-text-inverse disabled:text-text-inverse',
+    'border border-text-inverse text-text-inverse not-disabled:hover:bg-text-inverse not-disabled:hover:text-text active:bg-surface-alt active:text-text ' +
+    'focus-visible:outline-text-inverse disabled:border-dashed disabled:opacity-50 ' +
+    'aria-busy:border-solid aria-busy:bg-text-inverse aria-busy:text-text aria-busy:opacity-100',
 };
 
 export const buttonClass = (variant: ButtonVariant = 'primary', size: Size = 'md', extra?: string) =>
