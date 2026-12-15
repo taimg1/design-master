@@ -24,7 +24,7 @@ Target `../../products/carshare/prototype/dist` · tokens `../../products/carsha
 - ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `a[href$="#owners"]`
 - ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `a[href$="#faq"]`
 - ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `.desktop\:inline`
-- ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `.active\:text-text`
+- ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `.enabled\:hover\:bg-text-inverse`
 
 **2. `hero`** · screenshot `desktop/02-hero.png`
 - ⚠️ **contrast-needs-review** `Element's background color could not be determined because it is overlapped by another element` — `h1`
@@ -70,14 +70,13 @@ Target `../../products/carshare/prototype/dist/states.html` · tokens `../../pro
 | 1 | `nav` | · | · |
 | 2 | `nav` | · | · |
 | 3 | `nav` | · | · |
-| 4 | `nav` | · | · |
-| 5 | `search` | · | · |
-| 6 | `form` | · | · |
-| 7 | `catalog-grid` | · | 9 |
-| 8 | `catalog-grid` | · | · |
-| 9 | `faq` | · | · |
+| 4 | `search` | · | · |
+| 5 | `form` | · | · |
+| 6 | `catalog-grid` | · | 9 |
+| 7 | `catalog-grid` | · | · |
+| 8 | `faq` | · | · |
 
-**7. `catalog-grid`** · screenshot `desktop/07-catalog-grid.png`
+**6. `catalog-grid`** · screenshot `desktop/06-catalog-grid.png`
 - ⚠️ **contrast-needs-review** `Element has a 1:1 contrast ratio with the background` — `.text-xl > .box-decoration-clone.text-transparent.bg-surface-alt`
 - ⚠️ **contrast-needs-review** `Element has a 1:1 contrast ratio with the background` — `.shrink-0.text-sm > .box-decoration-clone.text-transparent.bg-surface-alt`
 - ⚠️ **contrast-needs-review** `Element has a 1:1 contrast ratio with the background` — `.gap-12.flex-col > p > .box-decoration-clone.text-transparent.bg-surface-alt`
@@ -95,14 +94,13 @@ Target `../../products/carshare/prototype/dist/states.html` · tokens `../../pro
 | 1 | `nav` | · | · |
 | 2 | `nav` | · | · |
 | 3 | `nav` | · | · |
-| 4 | `nav` | · | · |
-| 5 | `search` | · | · |
-| 6 | `form` | · | · |
-| 7 | `catalog-grid` | · | 9 |
-| 8 | `catalog-grid` | · | · |
-| 9 | `faq` | · | · |
+| 4 | `search` | · | · |
+| 5 | `form` | · | · |
+| 6 | `catalog-grid` | · | 9 |
+| 7 | `catalog-grid` | · | · |
+| 8 | `faq` | · | · |
 
-**7. `catalog-grid`** · screenshot `mobile/07-catalog-grid.png`
+**6. `catalog-grid`** · screenshot `mobile/06-catalog-grid.png`
 - ⚠️ **contrast-needs-review** `Element has a 1:1 contrast ratio with the background` — `.text-xl > .box-decoration-clone.text-transparent.bg-surface-alt`
 - ⚠️ **contrast-needs-review** `Element has a 1:1 contrast ratio with the background` — `.shrink-0.text-sm > .box-decoration-clone.text-transparent.bg-surface-alt`
 - ⚠️ **contrast-needs-review** `Element has a 1:1 contrast ratio with the background` — `.gap-12.flex-col > p > .box-decoration-clone.text-transparent.bg-surface-alt`

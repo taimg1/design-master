@@ -8,13 +8,42 @@ import { TOTAL_CARS, cityById } from '../data/cities';
 import { formatRange, pluralDays } from '../lib/format';
 
 export type CatalogStatus = 'ready' | 'loading' | 'empty';
-type Sort = 'price-asc' | 'price-desc' | 'rating';
+export type Sort = 'price-asc' | 'price-desc' | 'rating';
 
 const SORTS: Array<{ id: Sort; label: string }> = [
   { id: 'price-asc', label: 'Спочатку дешевші' },
   { id: 'price-desc', label: 'Спочатку дорожчі' },
   { id: 'rating', label: 'За рейтингом' },
 ];
+
+/** Sort control of the catalog: leading sort icon, trailing chevron, the same affordance as every select. */
+export function SortSelect({ value, onChange, disabled, force, label = 'Сортування' }: {
+  value: Sort;
+  onChange: (s: Sort) => void;
+  disabled?: boolean;
+  /** states.html only: forced pseudo-state. */
+  force?: string;
+  label?: string;
+}) {
+  return (
+    <label className="relative flex shrink-0 items-center self-start tablet:self-auto">
+      <Icon as={ArrowUpDown} size={16} className="pointer-events-none absolute left-16 text-text-muted" />
+      <select
+        data-component="select"
+        data-force={force}
+        aria-label={label}
+        value={value}
+        disabled={disabled}
+        onChange={e => onChange(e.target.value as Sort)}
+        className="cursor-pointer appearance-none rounded-full border border-border bg-surface py-12 pr-40 pl-40 text-sm text-text transition-colors duration-(--duration-base) ease-out hover:border-text-muted disabled:cursor-not-allowed disabled:bg-surface-alt disabled:text-text-muted"
+      >
+        {SORTS.map(s => <option key={s.id} value={s.id}>{s.label}</option>)}
+      </select>
+      {/* The same trailing chevron as the search bar's select: one affordance for every select. */}
+      <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-16 text-text-muted" />
+    </label>
+  );
+}
 
 export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChangeDates }: {
   status: CatalogStatus;
@@ -45,21 +74,7 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
               {status === 'empty' && `${city.name}: усі авто на ці дати вже заброньовані.`}
             </p>
           </div>
-          <label className="relative flex shrink-0 items-center self-start tablet:self-auto">
-            <Icon as={ArrowUpDown} size={16} className="pointer-events-none absolute left-16 text-text-muted" />
-            <select
-              data-component="select"
-              aria-label="Сортування"
-              value={sort}
-              disabled={status !== 'ready'}
-              onChange={e => setSort(e.target.value as Sort)}
-              className="cursor-pointer appearance-none rounded-full border border-border bg-surface py-12 pr-40 pl-40 text-sm text-text transition-colors duration-(--duration-base) ease-out hover:border-text-muted disabled:cursor-not-allowed disabled:bg-surface-alt disabled:text-text-muted"
-            >
-              {SORTS.map(s => <option key={s.id} value={s.id}>{s.label}</option>)}
-            </select>
-            {/* The same trailing chevron as the search bar's select: one affordance for every select. */}
-            <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-16 text-text-muted" />
-          </label>
+          <SortSelect value={sort} onChange={setSort} disabled={status !== 'ready'} />
         </header>
 
         {status === 'empty' ? (

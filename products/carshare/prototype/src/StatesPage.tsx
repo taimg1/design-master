@@ -7,7 +7,7 @@ import { cx } from './components/cx';
 import { Icon } from './components/Icon';
 import { SearchBar } from './components/SearchBar';
 import { CARS } from './data/cars';
-import { CatalogGrid } from './sections/CatalogGrid';
+import { CatalogGrid, SortSelect } from './sections/CatalogGrid';
 import { FAQ } from './sections/Faq';
 import { Nav } from './sections/Nav';
 
@@ -60,30 +60,43 @@ const BUTTON_STATES = ['default', 'hover', 'focus-visible', 'active', 'disabled'
 
 export function StatesPage() {
   return (
-    <>
-      <Sheet section="nav" title="Навігація" note="Над фото, компактна після hero, меню на телефоні й планшеті відкрите." tone="dark">
-        <State label="over-photo · logo focus-visible · «Авто» current · «Власникам» hover · CTA hover · «Меню» hover">
-          <Nav inlineBar forceCompact={false} force={{ logo: 'focus-visible', cars: 'current', owners: 'hover', cta: 'hover', menu: 'hover' }} />
-        </State>
-        <State label="compact · «Як це працює» current · «Питання» focus-visible · «Увійти» hover · CTA focus-visible · «Меню» focus-visible">
-          <Nav inlineBar forceCompact force={{ how: 'current', faq: 'focus-visible', signin: 'hover', cta: 'focus-visible', menu: 'focus-visible' }} />
-        </State>
-        <State label="menu open below desktop · «Авто» current" className="max-w-text">
-          <Nav staticMenu force={{ cars: 'current' }} />
-        </State>
-      </Sheet>
+    <main>
+      <Nav
+        inlineBar
+        forceCompact={false}
+        label="Навігація: над фото"
+        force={{ logo: 'focus-visible', cars: 'current', owners: 'hover', cta: 'hover', menu: 'hover' }}
+        caption={<>
+          <h1 className="text-2xl">Стани компонентів</h1>
+          <p className="max-w-text pt-8">Кожен інтерактивний компонент лендінгу в усіх станах. Першою — навігація: над фото, компактна після hero, меню нижче desktop.</p>
+          <p className="pt-24 font-mono text-xs">over-photo · logo focus-visible · «Авто» current · «Власникам» hover · CTA hover · «Меню» hover</p>
+        </>}
+      />
+      <Nav
+        inlineBar
+        forceCompact
+        label="Навігація: компактна"
+        force={{ how: 'current', faq: 'focus-visible', signin: 'hover', cta: 'focus-visible', menu: 'focus-visible' }}
+        caption={<p className="font-mono text-xs">compact · «Як це працює» current · «Питання» focus-visible · «Увійти» hover · CTA focus-visible · «Меню» focus-visible</p>}
+      />
+      <Nav
+        staticMenu
+        label="Навігація: меню відкрите"
+        force={{ cars: 'current' }}
+        caption={<p className="font-mono text-xs">menu open below desktop · «Авто» current</p>}
+      />
 
       <Sheet section="search" title="Пошук" note="Порожній, заповнений, помилка (дата минула), пошук триває, відкритий вибір дат." tone="dark">
         <div className="grid grid-cols-1 gap-40">
           <State label="empty">
-            <SearchBar idPrefix="s-empty" initial={{ city: 'lviv', range: { from: null, to: null } }} onSearch={noop} />
+            <SearchBar label="Пошук авто: порожній" idPrefix="s-empty" initial={{ city: 'lviv', range: { from: null, to: null } }} onSearch={noop} />
           </State>
           <State label="filled · city select hover">
-            <SearchBar idPrefix="s-filled" initial={{ city: 'ivano-frankivsk', range: WEEKEND }} onSearch={noop} force={{ select: 'hover' }} />
+            <SearchBar label="Пошук авто: заповнений" idPrefix="s-filled" initial={{ city: 'ivano-frankivsk', range: WEEKEND }} onSearch={noop} force={{ select: 'hover' }} />
           </State>
           <State label="error: dates in the past · submit focus-visible">
             <SearchBar
-              idPrefix="s-error"
+              label="Пошук авто: помилка, дата минула" idPrefix="s-error"
               initial={{ city: 'lviv', range: { from: new Date(2026, 11, 10), to: new Date(2026, 11, 12) } }}
               onSearch={noop}
               forceError="Ця дата вже минула — оберіть сьогодні або пізніше"
@@ -92,7 +105,7 @@ export function StatesPage() {
           </State>
           <State label="error: return date missing · dates focus-visible" className="pt-24">
             <SearchBar
-              idPrefix="s-error-2"
+              label="Пошук авто: помилка, немає дати повернення" idPrefix="s-error-2"
               initial={{ city: 'uzhhorod', range: { from: new Date(2026, 11, 19), to: null } }}
               onSearch={noop}
               forceError="Оберіть дату повернення"
@@ -100,10 +113,10 @@ export function StatesPage() {
             />
           </State>
           <State label="submitting (loading)" className="pt-24">
-            <SearchBar idPrefix="s-loading" initial={{ city: 'lviv', range: WEEKEND }} onSearch={noop} submitting />
+            <SearchBar label="Пошук авто: пошук триває" idPrefix="s-loading" initial={{ city: 'lviv', range: WEEKEND }} onSearch={noop} submitting />
           </State>
           <State label="date picker open · dates hover">
-            <SearchBar idPrefix="s-open" initial={{ city: 'lviv', range: WEEKEND }} onSearch={noop} staticOpen force={{ dates: 'hover' }} />
+            <SearchBar label="Пошук авто: вибір дат відкритий" idPrefix="s-open" initial={{ city: 'lviv', range: WEEKEND }} onSearch={noop} staticOpen force={{ dates: 'hover' }} />
           </State>
         </div>
       </Sheet>
@@ -136,18 +149,15 @@ export function StatesPage() {
             <div className="flex flex-col gap-12 rounded-md bg-surface-alt p-24">
               <p className="font-mono text-xs">sort select: default · hover · focus-visible · disabled</p>
               <div className="flex flex-wrap gap-12">
-                {(['', 'hover', 'focus-visible', 'disabled'] as const).map(s => (
-                  <select
-                    key={s}
-                    data-component="select"
-                    aria-label={`Сортування, ${s || 'default'}`}
-                    data-force={s && s !== 'disabled' ? s : undefined}
-                    disabled={s === 'disabled'}
-                    defaultValue="price-asc"
-                    className="cursor-pointer appearance-none rounded-full border border-border bg-surface px-24 py-12 text-sm text-text hover:border-text-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:cursor-not-allowed disabled:bg-surface-alt disabled:text-text-muted"
-                  >
-                    <option value="price-asc">Спочатку дешевші</option>
-                  </select>
+                {(['', 'hover', 'focus-visible', 'disabled'] as const).map(st => (
+                  <SortSelect
+                    key={st}
+                    value="price-asc"
+                    onChange={noop}
+                    label={`Сортування: ${st || 'default'}`}
+                    force={st && st !== 'disabled' ? st : undefined}
+                    disabled={st === 'disabled'}
+                  />
                 ))}
               </div>
             </div>
@@ -196,6 +206,6 @@ export function StatesPage() {
           <p className="pt-12 font-mono text-xs">1 open · 2 closed · 3 hover · 4 focus-visible · 5 active</p>
         </div>
       </Sheet>
-    </>
+    </main>
   );
 }

@@ -1,6 +1,7 @@
 import * as Dialog from '@radix-ui/react-dialog';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import type React from 'react';
 import { ButtonLink } from '../components/Button';
 import { cx } from '../components/cx';
 import { Icon } from '../components/Icon';
@@ -88,7 +89,7 @@ function MenuBody({ current, close }: { current: string | null; close: () => voi
 // 'top' (the hero) is observed too, so no link is current while the first screen is in view.
 const ids = ['top', ...NAV_LINKS.map(l => l.id)];
 
-export function Nav({ forceCompact, staticMenu, inlineBar, force }: {
+export function Nav({ forceCompact, staticMenu, inlineBar, force, label = 'Головна навігація', caption }: {
   forceCompact?: boolean;
   /** states.html only: the mobile menu rendered open, inline (no portal, no scroll lock). */
   staticMenu?: boolean;
@@ -96,6 +97,9 @@ export function Nav({ forceCompact, staticMenu, inlineBar, force }: {
   inlineBar?: boolean;
   /** states.html only: forced pseudo-states per link id ('logo', 'how', …, 'signin', 'cta', 'menu'). */
   force?: Record<string, string>;
+  /** states.html only: a unique landmark name per specimen, and a caption shown inside the block above the bar. */
+  label?: string;
+  caption?: React.ReactNode;
 } = {}) {
   const pastHero = usePastHero();
   const compact = forceCompact ?? pastHero;
@@ -106,7 +110,9 @@ export function Nav({ forceCompact, staticMenu, inlineBar, force }: {
     // states.html: the open menu rendered in place (no portal, no scroll lock), as it looks on a phone.
     const forcedCurrent = Object.keys(force ?? {}).find(k => force?.[k] === 'current') ?? null;
     return (
-      <section data-section="nav" className="relative">
+      <section data-section="nav" className="relative px-24 py-40 tablet:px-40">
+        <div className="mx-auto flex max-w-page flex-col gap-24">
+        {caption}
         <Dialog.Root open modal={false}>
           <Dialog.Content
             data-component="menu"
@@ -114,11 +120,13 @@ export function Nav({ forceCompact, staticMenu, inlineBar, force }: {
             onInteractOutside={e => e.preventDefault()}
             onEscapeKeyDown={e => e.preventDefault()}
             onOpenAutoFocus={e => e.preventDefault()}
-            className={`relative min-h-svh rounded-md border border-border ${MENU_PANEL}`}
+            aria-label={label}
+            className={`relative min-h-svh max-w-text rounded-md border border-border ${MENU_PANEL}`}
           >
             <MenuBody current={forcedCurrent} close={() => {}} />
           </Dialog.Content>
         </Dialog.Root>
+        </div>
       </section>
     );
   }
@@ -136,7 +144,8 @@ export function Nav({ forceCompact, staticMenu, inlineBar, force }: {
         compact ? 'border-b border-border bg-surface' : inlineBar && 'bg-surface-inverse',
       )}
     >
-      <nav aria-label="Головна навігація" className={cx('mx-auto flex max-w-page items-center justify-between gap-24 px-24 tablet:px-40', compact ? 'py-8' : 'py-16')}>
+      {caption && <div className={cx('mx-auto max-w-page px-24 pt-40 tablet:px-40', compact ? 'text-text' : 'text-text-inverse')}>{caption}</div>}
+      <nav aria-label={label} className={cx('mx-auto flex max-w-page items-center justify-between gap-24 px-24 tablet:px-40', compact ? 'py-8' : 'py-16')}>
         <a href="#top" data-component="logo" data-force={force?.logo} aria-label="Поруч — на головну" className={cx('inline-flex items-center rounded-sm py-8 font-heading text-xl font-medium', linkTone)}>
           Поруч
         </a>
