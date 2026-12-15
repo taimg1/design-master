@@ -15,25 +15,25 @@ const sizes: Record<Size, string> = {
 };
 
 // Every variant designs hover, active, focus-visible, disabled and loading. Loading is aria-busy on top of disabled and
-// shows the pressed fill, so it reads as "working", while disabled is flat and muted. Hover applies to enabled buttons only.
+// shows the pressed fill, so it reads as "working", while disabled is flat and muted. Hover applies to anything not disabled (links included).
 const variants: Record<ButtonVariant, string> = {
   primary:
-    'bg-accent text-on-accent enabled:hover:bg-accent-hover active:bg-surface-inverse ' +
+    'bg-accent text-on-accent not-disabled:hover:bg-accent-hover active:bg-surface-inverse ' +
     'disabled:bg-border disabled:text-text-muted aria-busy:bg-accent-hover aria-busy:text-on-accent',
   secondary:
-    'border border-border bg-surface text-text enabled:hover:border-text-muted active:bg-surface-alt ' +
+    'border border-border bg-surface text-text not-disabled:hover:border-text-muted active:bg-surface-alt ' +
     'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted ' +
     'aria-busy:border-text-muted aria-busy:bg-surface-alt aria-busy:text-text',
   ghost:
-    'text-text underline-offset-4 enabled:hover:underline active:text-text-muted disabled:text-text-muted disabled:no-underline ' +
+    'text-text underline-offset-4 not-disabled:hover:underline active:text-text-muted disabled:text-text-muted disabled:no-underline ' +
     'aria-busy:text-text aria-busy:underline',
   // Light pill for dark (surface-inverse) chapters, where the pine accent would not stand out.
   inverse:
-    'bg-surface text-text enabled:hover:bg-surface-alt active:bg-border focus-visible:outline-text-inverse ' +
+    'bg-surface text-text not-disabled:hover:bg-surface-alt active:bg-border focus-visible:outline-text-inverse ' +
     'disabled:text-text-muted disabled:opacity-50 ' +
     'aria-busy:bg-surface-alt aria-busy:text-text aria-busy:opacity-100',
   'on-photo':
-    'border border-text-inverse text-text-inverse enabled:hover:bg-text-inverse enabled:hover:text-text active:bg-surface-alt active:text-text ' +
+    'border border-text-inverse text-text-inverse not-disabled:hover:bg-text-inverse not-disabled:hover:text-text active:bg-surface-alt active:text-text ' +
     'focus-visible:outline-text-inverse disabled:border-dashed disabled:opacity-50 ' +
     'aria-busy:border-solid aria-busy:bg-text-inverse aria-busy:text-text aria-busy:opacity-100',
 };

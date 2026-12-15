@@ -24,7 +24,7 @@ Target `../../products/carshare/prototype/dist` · tokens `../../products/carsha
 - ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `a[href$="#owners"]`
 - ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `a[href$="#faq"]`
 - ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `.desktop\:inline`
-- ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `.enabled\:hover\:bg-text-inverse`
+- ⚠️ **contrast-needs-review** `Element's background color could not be determined because element contains an image node` — `.not-disabled\:hover\:bg-text-inverse`
 
 **2. `hero`** · screenshot `desktop/02-hero.png`
 - ⚠️ **contrast-needs-review** `Element's background color could not be determined because it is overlapped by another element` — `h1`
