@@ -24,7 +24,7 @@ export function Testimonials() {
     <section data-section="testimonials" className="px-24 py-64 tablet:px-40 tablet:py-96">
       <div className="mx-auto flex max-w-page flex-col gap-40">
         <header className="flex flex-col gap-12">
-          <h2 className="max-w-text text-2xl tablet:text-3xl">Що кажуть після поїздок</h2>
+          <h2 className="max-w-text tracking-display text-2xl tablet:text-3xl">Що кажуть після поїздок</h2>
           <p className="text-text-muted">4,8 з 5 — середня оцінка за 2 140 відгуків, які лишають лише ті, хто справді їздив.</p>
         </header>
 

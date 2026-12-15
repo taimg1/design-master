@@ -104,13 +104,13 @@ export function AudienceSplit() {
   return (
     <section id="owners" data-section="audience-split" className="px-24 py-64 tablet:px-40 tablet:py-96">
       <div className="mx-auto flex max-w-page flex-col gap-40">
-        <h2 className="max-w-text text-2xl tablet:text-3xl">Беріть авто — або здавайте своє</h2>
+        <h2 className="max-w-text tracking-display text-2xl tablet:text-3xl">Беріть авто — або здавайте своє</h2>
 
         <div className="grid grid-cols-1 gap-24 desktop:grid-cols-12">
           <article data-component="card" className="flex flex-col justify-between gap-40 rounded-lg border border-border bg-surface p-24 tablet:p-40 desktop:col-span-7">
             <div className="flex flex-col gap-24">
               <p className="text-sm font-semibold text-accent">Орендарям</p>
-              <h3 className="max-w-text text-xl tablet:text-2xl">Авто на день, вихідні чи тиждень — у сусідів</h3>
+              <h3 className="max-w-text text-xl tablet:text-2xl tablet:tracking-display">Авто на день, вихідні чи тиждень — у сусідів</h3>
               <Facts items={[
                 'Від 700 грн за добу, страховка вже в ціні',
                 '186 авто в семи містах — без офісів прокату й черг',
@@ -127,7 +127,7 @@ export function AudienceSplit() {
           <article data-component="card" className="flex flex-col justify-between gap-40 rounded-lg bg-surface-inverse p-24 text-text-inverse tablet:p-40 desktop:col-span-5">
             <div className="flex flex-col gap-24">
               <p className="text-sm font-semibold">Власникам</p>
-              <h3 className="max-w-text text-xl tablet:text-2xl">Заробляйте, поки авто стоїть</h3>
+              <h3 className="max-w-text text-xl tablet:text-2xl tablet:tracking-display">Заробляйте, поки авто стоїть</h3>
               <Facts items={[
                 'Ви самі ставите ціну й вільні дні',
                 'Кожна поїздка застрахована до 500 000 грн',

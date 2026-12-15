@@ -25,7 +25,7 @@ export function HowItWorks() {
 
         <div className="flex flex-col gap-40 desktop:col-span-7 desktop:justify-center">
           <div className="flex max-w-text flex-col gap-12">
-            <h2 className="text-2xl tablet:text-3xl">Як це працює</h2>
+            <h2 className="tracking-display text-2xl tablet:text-3xl">Як це працює</h2>
             <p className="text-text-muted tablet:text-lg">Чотири кроки від пошуку до повернення ключів. Без офісу прокату й черг — лише ви, власник і застосунок.</p>
           </div>
 

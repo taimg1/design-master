@@ -1,6 +1,6 @@
 ## design-lint: ✅ no errors, 18 warning(s)
 
-Target `../../products/carshare/prototype/dist` · tokens `../../products/carshare/tokens.json` · catalog `../../catalog/sections.json`
+Target `../../products/carshare/prototype/dist/index.html` · tokens `../../products/carshare/tokens.json` · catalog `../../catalog/sections.json`
 
 ### desktop (1280×800)
 

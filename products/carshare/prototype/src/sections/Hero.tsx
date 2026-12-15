@@ -37,7 +37,7 @@ export function Hero({ initial, onSearch, submitting }: {
       <div aria-hidden="true" className="absolute inset-x-0 top-0 h-80 bg-surface-inverse opacity-70 tablet:-z-10 tablet:h-auto tablet:inset-y-0" />
 
       <div className="mx-auto flex w-full max-w-page flex-1 flex-col justify-end gap-16 px-24 pt-24 pb-24 tablet:gap-24 tablet:px-40 tablet:pt-96 tablet:pb-64">
-        <h1 className="max-w-text text-2xl tablet:text-4xl">Авто від сусідів — на вихідні в Карпатах</h1>
+        <h1 className="max-w-text tracking-display text-2xl tablet:text-4xl">Авто від сусідів — на вихідні в Карпатах</h1>
         <p className="max-w-text text-base tablet:text-lg">
           Беріть машину в людей поруч — у Львові, Франківську, Ужгороді й ще чотирьох містах. Страховка на поїздку вже в ціні.
         </p>
