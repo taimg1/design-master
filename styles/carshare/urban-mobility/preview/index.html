@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поруч — carshare/urban-mobility preview</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..600&family=IBM+Plex+Sans:wght@400..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+
+:root{--bg:oklch(0.952 0.007 88.6);--surface:oklch(1.000 0 0);--surface-alt:oklch(0.921 0.004 106.5);--surface-inverse:oklch(0.237 0.005 219.7);--text:oklch(0.237 0.005 219.7);--text-muted:oklch(0.507 0 0);--text-inverse:oklch(0.952 0.007 88.6);--text-inverse-muted:oklch(0.781 0.007 106.6);--border:oklch(0.855 0 0);--accent:oklch(0.670 0.222 37.4);--accent-hover:oklch(0.702 0.196 40.7);--on-accent:oklch(0.237 0.005 219.7);--focus:oklch(0.607 0.202 37.3);--danger:oklch(0.500 0.182 29.5);--success:oklch(0.493 0.105 159.0);--f-xs:12px;--f-sm:14px;--f-base:16px;--f-lg:18px;--f-xl:26px;--f-2xl:36px;--f-3xl:48px;--f-4xl:60px;--lh-xs:1.4;--lh-sm:1.45;--lh-base:1.5;--lh-lg:1.45;--lh-xl:1.2;--lh-2xl:1.12;--lh-3xl:1.05;--lh-4xl:1.0;--w-regular:400;--w-medium:500;--w-semibold:600;--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s7:32px;--s8:40px;--s9:60px;--s10:80px;--s11:100px;--r-sm:10px;--r-md:16px;--r-lg:30px;--r-full:9999px;--font-heading:'Unbounded', serif;--font-body:'IBM Plex Sans', sans-serif;--font-mono:'IBM Plex Mono', monospace;--track-display:-0.02em;--dur:200ms;--ease:cubic-bezier(0.2, 0, 0, 1);}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);font-size:var(--f-base);line-height:var(--lh-base);font-weight:var(--w-regular);color:var(--text);background:var(--bg)}
+button,input,select{font:inherit;color:inherit;background:transparent;border:0}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:minmax(0,1280px);justify-content:center}
+
+h1,h2,h3{font-family:var(--font-heading);font-weight:var(--w-medium);letter-spacing:var(--track-display)}
+.muted{color:var(--text-muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);padding:var(--s3) var(--s6);border-radius:var(--r-full);background:var(--accent);color:var(--on-accent);font-weight:var(--w-semibold);transition:background var(--dur) var(--ease)}
+.btn:hover{background:var(--accent-hover)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:var(--s6);padding:var(--s5) var(--s8);font-size:var(--f-base)}
+.logo{font-family:var(--font-heading);font-size:var(--f-xl);font-weight:var(--w-semibold);letter-spacing:var(--track-display)}
+.links{display:flex;gap:var(--s7)}
+.links a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+.nav .actions{display:flex;gap:var(--s4);align-items:center}
+.nav .signin{padding:var(--s2) var(--s5);border-radius:var(--r-full);background:var(--surface-inverse);color:var(--text-inverse)}
+.nav .menu{display:none}
+.hero{padding:0 var(--s8)}
+.hero-card{position:relative;height:560px;border-radius:var(--r-lg);overflow:hidden;color:var(--text-inverse)}
+.hero-card img{position:absolute;inset:0}
+.hero-card .scrim{position:absolute;inset:0;background:var(--surface-inverse);opacity:.5}
+.hero-copy{position:relative;padding:var(--s10) var(--s9);display:flex;flex-direction:column;gap:var(--s5);max-width:760px}
+.hero h1{font-size:var(--f-4xl);line-height:var(--lh-4xl)}
+.hero p.lead{font-size:var(--f-lg);line-height:var(--lh-lg);max-width:480px}
+.search-wrap{position:relative;display:grid;grid-template-columns:minmax(0,960px);justify-content:center;margin-top:calc(var(--s8) * -1)}
+.search{display:flex;gap:var(--s3);align-items:center;background:var(--surface);border-radius:var(--r-md);padding:var(--s3)}
+.search label{flex:1;display:flex;flex-direction:column;padding:var(--s2) var(--s4);border-radius:var(--r-sm);background:var(--bg);font-size:var(--f-xs);color:var(--text-muted)}
+.search input{font-size:var(--f-base);color:var(--text)}
+.catalog{margin:var(--s9) var(--s8) var(--s9);padding:var(--s9);border-radius:var(--r-lg);background:var(--surface-inverse);color:var(--text-inverse)}
+.catalog .head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--s5);margin-bottom:var(--s8)}
+.catalog h2{font-size:var(--f-3xl);line-height:var(--lh-3xl)}
+.catalog .head p{color:var(--text-inverse-muted);margin-top:var(--s3)}
+.seg{display:flex;padding:var(--s1);border-radius:var(--r-full);border:1px solid var(--text-inverse-muted);font-size:var(--f-sm)}
+.seg button{padding:var(--s2) var(--s4);border-radius:var(--r-full)} .seg button[aria-pressed=true]{background:var(--text-inverse);color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s5)}
+.car{background:var(--surface);color:var(--text);border-radius:var(--r-md);padding:var(--s6);display:flex;flex-direction:column;gap:var(--s3)}
+.car .price{font-size:var(--f-sm)} .car .price strong{font-size:var(--f-lg);font-weight:var(--w-semibold)}
+.car h3{font-size:var(--f-lg);line-height:var(--lh-lg);font-weight:var(--w-medium);letter-spacing:0}
+.car-img{aspect-ratio:16/10;border-radius:var(--r-sm);overflow:hidden}
+.car p.muted{font-size:var(--f-sm)}
+.specs{list-style:none;display:flex;flex-wrap:wrap;gap:var(--s2)}
+.specs li{font-family:var(--font-mono);font-size:var(--f-xs);padding:var(--s1) var(--s3);border:1px solid var(--border);border-radius:var(--r-full)}
+@media (max-width:760px){
+ .nav{padding:var(--s4) var(--s5)} .links,.nav .actions .signin{display:none} .nav .menu{display:inline-flex;padding:var(--s2) var(--s4);border-radius:var(--r-full);background:var(--surface-inverse);color:var(--text-inverse);font-size:var(--f-sm)}
+ .hero{padding:0 var(--s3)} .hero-card{height:520px;border-radius:var(--r-md)} .hero-copy{padding:var(--s8) var(--s5)} .hero h1{font-size:var(--f-2xl);line-height:var(--lh-2xl)} .hero p.lead{font-size:var(--f-base)}
+ .search-wrap{margin-top:calc(var(--s9) * -1);padding:0 var(--s5)} .search{flex-direction:column;align-items:stretch} .search label{flex:none}
+ .catalog{margin:var(--s8) var(--s3);padding:var(--s8) var(--s5);border-radius:var(--r-md)} .catalog .head{flex-direction:column;align-items:flex-start} .catalog h2{font-size:var(--f-2xl);line-height:var(--lh-2xl)}
+ .grid{grid-template-columns:1fr}
+}
+
+</style>
+</head>
+<body>
+<nav class="nav" data-section="nav" aria-label="Головна навігація">
+  <a class="logo" data-component="logo" href="#">поруч</a>
+  <div class="links"><a data-component="nav-link" href="#how">Як це працює</a><a data-component="nav-link" href="#cars" aria-current="page">Авто</a><a data-component="nav-link" href="#owners">Власникам</a><a data-component="nav-link" href="#faq">Питання</a></div>
+  <div class="actions"><a class="signin" data-component="button" href="#">Увійти</a><button class="menu" data-component="button" aria-expanded="false">Меню</button></div>
+</nav>
+<header class="hero" data-section="hero">
+  <div class="hero-card">
+    <img src="https://images.unsplash.com/photo-1657494149352-c737ec902e44?w=1600&q=75&fm=jpg&fit=crop" alt="Audi A3 з франківськими номерами на вечірньому паркінгу" data-component="image">
+    <div class="scrim"></div>
+    <div class="hero-copy">
+      <h1>Авто сусіда. Сьогодні.</h1>
+      <p class="lead">Машини від власників у семи містах заходу України. Фото справжнього авто, страховка в ціні.</p>
+    </div>
+  </div>
+  <div class="search-wrap"><form class="search" data-component="search-bar" role="search" onsubmit="return false">
+    <label>Місто<input data-component="input" value="Івано-Франківськ" aria-label="Місто"></label>
+    <label>Початок<input data-component="date-picker" value="20 грудня, 10:00" aria-label="Початок"></label>
+    <label>Кінець<input data-component="date-picker" value="22 грудня, 18:00" aria-label="Кінець"></label>
+    <button class="btn" data-component="button" type="submit">Знайти авто</button>
+  </form></div>
+</header>
+<section class="catalog" id="cars" data-section="catalog-grid">
+  <div class="head"><div><h2>Поруч із вами</h2><p>Ціни за добу, з КАСКО та підтримкою 24/7.</p></div>
+    <div class="seg" role="group" aria-label="Сортування"><button aria-pressed="true" data-component="toggle">Дешевші</button><button data-component="toggle">Найближчі</button><button data-component="toggle">Рейтинг</button></div></div>
+  <div class="grid"><article class="car" data-component="item-card">
+  <p class="price" data-component="price">від <strong>1 100 грн</strong> / доба</p>
+  <h3>Audi A3 Sportback, 2012</h3>
+  <div class="car-img" data-component="image"><img src="https://images.unsplash.com/photo-1657494149352-c737ec902e44?w=800&q=75&fm=jpg&fit=crop" alt="Audi A3 Sportback, 2012, Івано-Франківськ" loading="lazy"></div>
+  <p class="muted">Івано-Франківськ · ★ 4,9 (23)</p>
+  <ul class="specs"><li data-component="tag">+ Автомат</li><li data-component="tag">+ Бензин</li><li data-component="tag">+ 5 місць</li></ul>
+</article>
+<article class="car" data-component="item-card">
+  <p class="price" data-component="price">від <strong>1 900 грн</strong> / доба</p>
+  <h3>Acura Integra, 2023</h3>
+  <div class="car-img" data-component="image"><img src="https://images.unsplash.com/photo-1669254383049-449218a87b2b?w=800&q=75&fm=jpg&fit=crop" alt="Acura Integra, 2023, Львів" loading="lazy"></div>
+  <p class="muted">Львів · ★ 5,0 (11)</p>
+  <ul class="specs"><li data-component="tag">+ Автомат</li><li data-component="tag">+ Бензин</li><li data-component="tag">+ 5 місць</li></ul>
+</article>
+<article class="car" data-component="item-card">
+  <p class="price" data-component="price">від <strong>950 грн</strong> / доба</p>
+  <h3>Kia Cerato, 2020</h3>
+  <div class="car-img" data-component="image"><img src="https://images.unsplash.com/photo-1643307139771-7ae38b6f2b86?w=800&q=75&fm=jpg&fit=crop" alt="Kia Cerato, 2020, Тернопіль" loading="lazy"></div>
+  <p class="muted">Тернопіль · ★ 4,8 (37)</p>
+  <ul class="specs"><li data-component="tag">+ Механіка</li><li data-component="tag">+ Бензин</li><li data-component="tag">+ 5 місць</li></ul>
+</article></div>
+</section>
+</body>
+</html>
