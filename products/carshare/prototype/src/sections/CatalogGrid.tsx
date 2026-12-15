@@ -94,7 +94,7 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
           <ul
             aria-label="Авто на ці дати"
             aria-busy={status === 'loading'}
-            className="-mx-24 flex snap-x snap-mandatory scroll-px-24 gap-16 overflow-x-auto px-24 pb-8 tablet:mx-0 tablet:grid tablet:grid-cols-2 tablet:gap-24 tablet:overflow-visible tablet:p-0 desktop:grid-cols-3"
+            className="-mx-24 -my-8 flex snap-x snap-mandatory scroll-px-24 gap-16 overflow-x-auto px-24 py-8 tablet:m-0 tablet:grid tablet:grid-cols-2 tablet:gap-24 tablet:overflow-visible tablet:p-0 desktop:grid-cols-3"
           >
             {cars.map(c => (
               <li key={c.id} className="w-4/5 shrink-0 snap-start tablet:w-auto">
