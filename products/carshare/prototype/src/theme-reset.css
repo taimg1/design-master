@@ -1,0 +1,5 @@
+/* Tailwind keeps default breakpoints and container sizes unless reset; tokens.css then adds only the product's. */
+@theme {
+  --breakpoint-*: initial;
+  --container-*: initial;
+}
