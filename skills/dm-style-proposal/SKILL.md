@@ -9,12 +9,19 @@ The owner is not a designer: he picks between finished options by looking at the
 coherent and built from measured references, never invented.
 
 ## Build each proposal
+Starting points: the three directions in `research/2026-12-design-directions.md` section 8.2 (for carshare: warm
+editorial, precision utility, urban mobility). Treat their token values as hypotheses: derive the final ones from your
+measured references.
+
 1. Choose a direction and 3-6 references from `library/` that share it. Name them in `source`.
 2. Derive tokens from their measured values, not from taste:
    - palette: semantic roles (`tokens/schema.json`); accent chosen for the product's context; check text/background
      pairs reach WCAG AA (4.5:1 body, 3:1 large);
-   - type: one or two families that render in Cyrillic (Ukrainian products: check `ї є ґ`), a 5-9 step scale with
-     line heights; 2-4 weights;
+   - colour in OKLCH: tinted neutrals rather than pure black/white, one functional accent;
+   - type: one or two families with full Ukrainian Cyrillic — verify that the font file contains Є є І і Ї ї Ґ ґ
+     (U+0404 U+0454 U+0406 U+0456 U+0407 U+0457 U+0490 U+0491), not just a "cyrillic" tag; research section 4 lists
+     verified families (Fixel, Onest, Geologica, Manrope, Unbounded, Literata, Source Serif 4, ...); a 5-9 step scale
+     with line heights; 2-4 weights;
    - spacing: a scale of 6-14 steps from the references' dominant values, snapped to a 4px grid;
    - radii, shadows, motion: what the references actually use, kept short.
 3. Write `styles/<product>/<style-id>/tokens.json` (must pass `node tools/design-lint/scripts/check-tokens.mjs .`)
