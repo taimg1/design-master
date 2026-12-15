@@ -16,6 +16,12 @@ function monthGrid(year: number, month: number): Array<Date | null> {
   return cells;
 }
 
+function weeks<T>(cells: T[]): T[][] {
+  const out: T[][] = [];
+  for (let i = 0; i < cells.length; i += 7) out.push(cells.slice(i, i + 7));
+  return out;
+}
+
 /** One-month range calendar. Past days are disabled; the first click sets pick-up, the second sets return. */
 export function DateRangeCalendar({ value, onChange }: { value: Range; onChange: (r: Range) => void }) {
   const start = value.from ?? TODAY;
@@ -45,35 +51,42 @@ export function DateRangeCalendar({ value, onChange }: { value: Range; onChange:
           <Icon as={ChevronRight} />
         </button>
       </div>
-      <div role="grid" aria-label={`${MONTHS[view.m]} ${view.y}`} className="grid grid-cols-7 gap-y-4 text-center">
-        {WEEKDAYS.map(w => <span key={w} role="columnheader" className="pb-4 text-xs text-text-muted">{w}</span>)}
-        {monthGrid(view.y, view.m).map((day, i) => {
-          if (!day) return <span key={`e${i}`} />;
-          const past = day < TODAY && !sameDay(day, TODAY);
-          const isFrom = value.from && sameDay(day, value.from);
-          const isTo = value.to && sameDay(day, value.to);
-          const inRange = value.from && value.to && day > value.from && day < value.to;
-          return (
-            <span key={day.toISOString()} role="gridcell" className={cx('flex justify-center', inRange && 'bg-surface-alt', isFrom && value.to && 'rounded-l-full bg-surface-alt', isTo && 'rounded-r-full bg-surface-alt')}>
-              <button
-                type="button"
-                disabled={past}
-                aria-pressed={Boolean(isFrom || isTo)}
-                aria-label={`${day.getDate()} ${MONTHS[day.getMonth()].toLowerCase()}${sameDay(day, TODAY) ? ', сьогодні' : ''}`}
-                onClick={() => pick(day)}
-                className={cx(
-                  // 44 px tall (py-12 + 20 px line) and as wide as the column: a touch target on a 390 px phone.
-                  'flex w-full items-center justify-center rounded-full px-12 py-12 text-sm transition-colors duration-(--duration-fast) ease-out',
-                  isFrom || isTo ? 'bg-accent font-semibold text-on-accent hover:bg-accent-hover' : 'text-text hover:bg-border active:bg-border',
-                  sameDay(day, TODAY) && !(isFrom || isTo) && 'border border-text',
-                  past && 'text-text-muted line-through hover:bg-transparent',
-                )}
-              >
-                {day.getDate()}
-              </button>
-            </span>
-          );
-        })}
+      {/* grid → row → columnheader / gridcell, so assistive tech reads it as a calendar table. */}
+      <div role="grid" aria-label={`${MONTHS[view.m]} ${view.y}`} className="flex flex-col gap-4 text-center">
+        <div role="row" className="grid grid-cols-7">
+          {WEEKDAYS.map(w => <span key={w} role="columnheader" className="pb-4 text-xs text-text-muted">{w}</span>)}
+        </div>
+        {weeks(monthGrid(view.y, view.m)).map((week, wi) => (
+          <div key={wi} role="row" className="grid grid-cols-7">
+            {week.map((day, i) => {
+              if (!day) return <span key={`e${i}`} role="gridcell" />;
+              const past = day < TODAY && !sameDay(day, TODAY);
+              const isFrom = value.from && sameDay(day, value.from);
+              const isTo = value.to && sameDay(day, value.to);
+              const inRange = value.from && value.to && day > value.from && day < value.to;
+              return (
+                <span key={day.toISOString()} role="gridcell" className={cx('flex justify-center', inRange && 'bg-surface-alt', isFrom && value.to && 'rounded-l-full bg-surface-alt', isTo && 'rounded-r-full bg-surface-alt')}>
+                  <button
+                    type="button"
+                    disabled={past}
+                    aria-pressed={Boolean(isFrom || isTo)}
+                    aria-label={`${day.getDate()} ${MONTHS[day.getMonth()].toLowerCase()}${sameDay(day, TODAY) ? ', сьогодні' : ''}`}
+                    onClick={() => pick(day)}
+                    className={cx(
+                      // 44 px tall (py-12 + 20 px line) and as wide as the column: a touch target on a 390 px phone.
+                      'flex w-full items-center justify-center rounded-full px-12 py-12 text-sm tablet:px-16 transition-colors duration-(--duration-fast) ease-out',
+                      isFrom || isTo ? 'bg-accent font-semibold text-on-accent hover:bg-accent-hover' : 'text-text hover:bg-border active:bg-border',
+                      sameDay(day, TODAY) && !(isFrom || isTo) && 'border border-text',
+                      past && 'text-text-muted line-through hover:bg-transparent',
+                    )}
+                  >
+                    {day.getDate()}
+                  </button>
+                </span>
+              );
+            })}
+          </div>
+        ))}
       </div>
     </div>
   );

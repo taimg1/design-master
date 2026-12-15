@@ -1,4 +1,4 @@
-import { ArrowUpDown, CarFront } from 'lucide-react';
+import { ArrowUpDown, CarFront, ChevronDown } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Button, ButtonLink } from '../components/Button';
 import { CarCard, CarCardSkeleton } from '../components/CarCard';
@@ -45,7 +45,7 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
               {status === 'empty' && `${city.name}: усі авто на ці дати вже заброньовані.`}
             </p>
           </div>
-          <label className="relative flex shrink-0 items-center">
+          <label className="relative flex shrink-0 items-center self-start tablet:self-auto">
             <Icon as={ArrowUpDown} size={16} className="pointer-events-none absolute left-16 text-text-muted" />
             <select
               data-component="select"
@@ -53,10 +53,12 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
               value={sort}
               disabled={status !== 'ready'}
               onChange={e => setSort(e.target.value as Sort)}
-              className="cursor-pointer appearance-none rounded-full border border-border bg-surface py-12 pr-24 pl-40 text-sm text-text transition-colors duration-(--duration-base) ease-out hover:border-text-muted disabled:cursor-not-allowed disabled:bg-surface-alt disabled:text-text-muted"
+              className="cursor-pointer appearance-none rounded-full border border-border bg-surface py-12 pr-40 pl-40 text-sm text-text transition-colors duration-(--duration-base) ease-out hover:border-text-muted disabled:cursor-not-allowed disabled:bg-surface-alt disabled:text-text-muted"
             >
               {SORTS.map(s => <option key={s.id} value={s.id}>{s.label}</option>)}
             </select>
+            {/* The same trailing chevron as the search bar's select: one affordance for every select. */}
+            <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-16 text-text-muted" />
           </label>
         </header>
 

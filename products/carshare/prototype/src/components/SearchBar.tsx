@@ -1,6 +1,6 @@
 import * as Popover from '@radix-ui/react-popover';
-import { CalendarDays, ChevronDown, Search } from 'lucide-react';
-import { useId, useState, type FormEvent } from 'react';
+import { CalendarDays, ChevronDown, CircleAlert, Search } from 'lucide-react';
+import { useId, useRef, useState, type FormEvent } from 'react';
 import type React from 'react';
 import { CITIES } from '../data/cities';
 import { TODAY, daysBetween, formatRange, pluralDays, sameDay } from '../lib/format';
@@ -18,10 +18,6 @@ export function validateRange(r: Range): string | null {
   return null;
 }
 
-/**
- * Hero search: city, dates, one primary action. A pill on tablet and up, a stacked card on phones.
- * States: empty (no dates), filled, error (missing or past dates), date picker open, submitting.
- */
 /** Calendar plus its footer: the content of the date picker, in a popover on the page and inline on states.html. */
 export function DatePickerPanel({ range, onChange, days, footerAction }: {
   range: Range;
@@ -42,7 +38,15 @@ export function DatePickerPanel({ range, onChange, days, footerAction }: {
   );
 }
 
-const PANEL = 'z-40 flex w-max flex-col gap-16 rounded-md border border-border bg-surface p-16 text-text';
+// Phones: as wide as the viewport allows, so each day column is at least 44 px. Tablet and up: sized by its content.
+const PANEL =
+  'z-40 flex w-(--radix-popover-content-available-width) max-w-text flex-col gap-16 rounded-md border border-border bg-surface p-16 text-text tablet:w-max';
+
+/**
+ * Hero search: city, dates, one primary action. A pill on tablet and up, a stacked card on phones.
+ * States: empty (no dates), filled, error (missing or past dates), date picker open, submitting.
+ * An error is shown under the field it is about, marks that field, and moves focus to it.
+ */
 
 export function SearchBar({ initial, onSearch, submitting, staticOpen, forceError, idPrefix, force }: {
   initial: { city: string; range: Range };
@@ -60,6 +64,7 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
   const [range, setRange] = useState<Range>(initial.range);
   const [open, setOpen] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const datesRef = useRef<HTMLButtonElement>(null);
   const shownError = forceError ?? error;
   const days = range.from && range.to ? daysBetween(range.from, range.to) : 0;
 
@@ -67,7 +72,7 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
     e.preventDefault();
     const problem = validateRange(range);
     setError(problem);
-    if (problem) { setOpen(true); return; }
+    if (problem) { datesRef.current?.focus(); return; }
     onSearch({ city, from: range.from!, to: range.to! });
   };
 
@@ -96,9 +101,11 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
           <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-0 bottom-8 text-text-muted" />
         </label>
 
+        <div className="relative flex flex-1 flex-col gap-8">
         <Popover.Root open={staticOpen ? false : open} onOpenChange={setOpen}>
           <Popover.Trigger asChild>
             <button
+              ref={datesRef}
               type="button"
               data-component="date-picker"
               data-force={force?.dates}
@@ -106,13 +113,15 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
               aria-invalid={Boolean(shownError) || undefined}
               aria-describedby={shownError ? `${id}-dates-error` : undefined}
               className={cx(
-                'flex flex-1 cursor-pointer flex-col items-start rounded-sm border-t border-border pt-12 pb-4 text-left hover:text-accent-hover',
+                'flex cursor-pointer flex-col items-start rounded-sm border-t border-border pt-12 pb-4 text-left hover:text-accent-hover',
                 'tablet:border-t-0 tablet:border-l tablet:pt-4 tablet:pl-16',
+                // Invalid: a danger outline around the field on top of the red label and icon.
+                'aria-invalid:outline-2 aria-invalid:outline-offset-4 aria-invalid:outline-danger',
                 'focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus',
               )}
             >
               <span className={cx('flex items-center gap-4 text-xs', shownError ? 'text-danger' : 'text-text-muted')}>
-                <Icon as={CalendarDays} size={14} /> Дати
+                <Icon as={shownError ? CircleAlert : CalendarDays} size={14} /> Дати
               </span>
               <span className={cx('text-base', range.from ? 'text-text' : 'text-text-muted')}>
                 {range.from ? formatRange(range.from, range.to) : 'Коли забрати й повернути'}
@@ -120,16 +129,37 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
             </button>
           </Popover.Trigger>
           <Popover.Portal>
-            <Popover.Content side="bottom" align="start" sideOffset={12} collisionPadding={16} data-component="date-picker" className={PANEL}>
+            <Popover.Content
+              side="bottom"
+              align="start"
+              sideOffset={12}
+              collisionPadding={16}
+              data-section="hero"
+              data-component="date-picker"
+              aria-label="Вибір дат поїздки"
+              className={PANEL}
+            >
               <DatePickerPanel
                 range={range}
                 days={days}
                 onChange={r => { setRange(r); setError(null); }}
-                footerAction={<Popover.Close asChild><Button variant="secondary" size="sm" type="button">Готово</Button></Popover.Close>}
+                footerAction={<Popover.Close asChild><Button variant="secondary" type="button">Готово</Button></Popover.Close>}
               />
             </Popover.Content>
           </Popover.Portal>
         </Popover.Root>
+        {shownError && (
+          // Under the dates field: in the card's flow on phones, hanging below the pill on tablet and up.
+          <p
+            id={`${id}-dates-error`}
+            role="alert"
+            className="flex items-center gap-8 text-sm text-danger tablet:absolute tablet:top-full tablet:left-0 tablet:mt-16 tablet:rounded-sm tablet:bg-surface tablet:px-12 tablet:py-8 tablet:whitespace-nowrap"
+          >
+            <Icon as={CircleAlert} size={16} className="shrink-0" />
+            {shownError}
+          </p>
+        )}
+        </div>
 
         <Button type="submit" loading={submitting} data-force={force?.submit} className="w-full tablet:w-auto">
           <Icon as={Search} size={18} />
@@ -139,13 +169,8 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
       {staticOpen && (
         <div data-component="date-picker" data-state="open" className={PANEL}>
           <DatePickerPanel range={range} days={days} onChange={setRange}
-            footerAction={<Button variant="secondary" size="sm" type="button">Готово</Button>} />
+            footerAction={<Button variant="secondary" type="button">Готово</Button>} />
         </div>
-      )}
-      {shownError && (
-        <p id={`${id}-dates-error`} role="alert" className="self-start rounded-sm bg-surface px-12 py-8 text-sm text-danger">
-          {shownError}
-        </p>
       )}
     </div>
   );
