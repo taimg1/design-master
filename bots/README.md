@@ -34,7 +34,7 @@ limits are enforced by `bots/critic/agy-guard.py`, registered once in `~/.gemini
 }
 ```
 
-It acts only when the session's cwd is `~/.orca/bots/critic`; elsewhere it answers `ask`, which keeps agy's default
-behaviour. It denies edits outside `/tmp` and Orca's chat scratch, merging/closing PRs, approving or requesting changes,
+It acts only when the session's cwd is `~/.orca/bots/critic` and prints only denies; otherwise it prints nothing, which
+keeps agy's own permission flow (an `ask` answer would make headless agy refuse every tool). It denies edits outside `/tmp` and Orca's chat scratch, merging/closing PRs, approving or requesting changes,
 `gh api`, commits and pushes, bot and automation changes, servers, secrets and personal memory servers. Decisions are
 logged to `~/.orca/bots/critic/memory/guard.log`. If the script fails, agy lets the call through (fail open).
