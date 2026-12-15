@@ -22,6 +22,8 @@ for (const [k, v] of Object.entries(t.fontSize || {})) {
   if (t.letterSpacing?.[k] != null) L.push(`  --text-${k}--letter-spacing: ${t.letterSpacing[k]};`);
 }
 for (const [k, v] of Object.entries(t.fontWeight || {})) L.push(`  --font-weight-${k}: ${v};`);
+// Named letter spacings (e.g. display, caps) that are not tied to a font size become tracking-<name> utilities.
+for (const [k, v] of Object.entries(t.letterSpacing || {})) if (!(k in (t.fontSize || {}))) L.push(`  --tracking-${k}: ${v};`);
 L.push('  --spacing-0: 0px;');
 for (const v of t.space || []) L.push(`  --spacing-${v}: ${v}px;`);
 for (const [k, v] of Object.entries(t.radius || {})) L.push(`  --radius-${k}: ${v === 'full' ? '9999px' : px(v)};`);
