@@ -1,0 +1,268 @@
+{
+ "url": "https://stripe.com/",
+ "measuredAt": "2026-12-15T06:59:52.335Z",
+ "section": "footer",
+ "measuredAs": "footer",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "sohne-var"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#50617a",
+      "count": 87
+     },
+     {
+      "value": "#061b31",
+      "count": 9
+     },
+     {
+      "value": "#e5edf5",
+      "count": 7
+     },
+     {
+      "value": "#533afd",
+      "count": 5
+     },
+     {
+      "value": "#d4deea",
+      "count": 4
+     },
+     {
+      "value": "#64748d",
+      "count": 3
+     },
+     {
+      "value": "#f8fafd",
+      "count": 1
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1176
+     },
+     {
+      "value": "64",
+      "count": 16
+     },
+     {
+      "value": "16",
+      "count": 13
+     },
+     {
+      "value": "8",
+      "count": 13
+     },
+     {
+      "value": "24",
+      "count": 11
+     },
+     {
+      "value": "4",
+      "count": 9
+     },
+     {
+      "value": "32",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "15",
+      "count": 2
+     },
+     {
+      "value": "6",
+      "count": 1
+     },
+     {
+      "value": "15.5",
+      "count": 1
+     },
+     {
+      "value": "16.5",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 600
+     },
+     {
+      "value": "4",
+      "count": 12
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 100
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "14",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "300",
+      "count": 91
+     },
+     {
+      "value": "400",
+      "count": 13
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "sohne-var"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#50617a",
+      "count": 87
+     },
+     {
+      "value": "#061b31",
+      "count": 9
+     },
+     {
+      "value": "#533afd",
+      "count": 5
+     },
+     {
+      "value": "#d4deea",
+      "count": 4
+     },
+     {
+      "value": "#64748d",
+      "count": 3
+     },
+     {
+      "value": "#e5edf5",
+      "count": 2
+     },
+     {
+      "value": "#f8fafd",
+      "count": 1
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1181
+     },
+     {
+      "value": "8",
+      "count": 14
+     },
+     {
+      "value": "16",
+      "count": 11
+     },
+     {
+      "value": "24",
+      "count": 9
+     },
+     {
+      "value": "4",
+      "count": 9
+     },
+     {
+      "value": "40",
+      "count": 8
+     },
+     {
+      "value": "12",
+      "count": 6
+     },
+     {
+      "value": "64",
+      "count": 5
+     },
+     {
+      "value": "32",
+      "count": 3
+     },
+     {
+      "value": "6",
+      "count": 1
+     },
+     {
+      "value": "13.5",
+      "count": 1
+     },
+     {
+      "value": "14.5",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 600
+     },
+     {
+      "value": "4",
+      "count": 12
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 99
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "14",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "300",
+      "count": 91
+     },
+     {
+      "value": "400",
+      "count": 13
+     }
+    ]
+   }
+  }
+ ]
+}

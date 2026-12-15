@@ -1,0 +1,216 @@
+{
+ "url": "https://n26.com/en-eu",
+ "measuredAt": "2026-12-15T06:59:52.334Z",
+ "section": "footer",
+ "measuredAs": "footer",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "N26"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 1195
+     },
+     {
+      "value": "4",
+      "count": 80
+     },
+     {
+      "value": "8",
+      "count": 11
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "80",
+      "count": 4
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "48",
+      "count": 2
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 642
+     },
+     {
+      "value": "16",
+      "count": 2
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 29
+     },
+     {
+      "value": "#ffffff",
+      "count": 7
+     },
+     {
+      "value": "#2a2a2a",
+      "count": 3
+     },
+     {
+      "value": "#1b1b1b",
+      "count": 2
+     },
+     {
+      "value": "#ede7e0",
+      "count": 1
+     },
+     {
+      "value": "#003b39",
+      "count": 1
+     },
+     {
+      "value": "#e5e7eb",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 41
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 36
+     },
+     {
+      "value": "500",
+      "count": 5
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "N26"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 741
+     },
+     {
+      "value": "8",
+      "count": 30
+     },
+     {
+      "value": "4",
+      "count": 12
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "12",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 370
+     },
+     {
+      "value": "6",
+      "count": 20
+     },
+     {
+      "value": "16",
+      "count": 2
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 7
+     },
+     {
+      "value": "#000000",
+      "count": 5
+     },
+     {
+      "value": "#ede7e0",
+      "count": 1
+     },
+     {
+      "value": "#003b39",
+      "count": 1
+     },
+     {
+      "value": "#e5e7eb",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 7
+     },
+     {
+      "value": "18",
+      "count": 5
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 12
+     }
+    ]
+   }
+  }
+ ]
+}

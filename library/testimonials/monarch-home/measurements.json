@@ -1,0 +1,202 @@
+{
+ "url": "https://www.monarch.com/",
+ "measuredAt": "2026-12-15T06:57:19.374Z",
+ "section": "testimonials",
+ "measuredAs": "testimonials",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "ABC Otto",
+    "ABC Oracle"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 2241
+     },
+     {
+      "value": "24",
+      "count": 36
+     },
+     {
+      "value": "16",
+      "count": 24
+     },
+     {
+      "value": "4",
+      "count": 18
+     },
+     {
+      "value": "8",
+      "count": 9
+     },
+     {
+      "value": "12",
+      "count": 9
+     },
+     {
+      "value": "80",
+      "count": 1
+     },
+     {
+      "value": "64",
+      "count": 1
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "75.56",
+      "count": 1
+     },
+     {
+      "value": "125.94",
+      "count": 1
+     },
+     {
+      "value": "50.38",
+      "count": 1
+     },
+     {
+      "value": "25.19",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 1152
+     }
+    ],
+    "color": [
+     {
+      "value": "#22201d",
+      "count": 10
+     },
+     {
+      "value": "#ffffff",
+      "count": 9
+     },
+     {
+      "value": "#65625d",
+      "count": 9
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "18",
+      "count": 9
+     },
+     {
+      "value": "16",
+      "count": 9
+     },
+     {
+      "value": "48",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "350",
+      "count": 19
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "ABC Otto",
+    "ABC Oracle"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 1996
+     },
+     {
+      "value": "24",
+      "count": 32
+     },
+     {
+      "value": "16",
+      "count": 27
+     },
+     {
+      "value": "4",
+      "count": 16
+     },
+     {
+      "value": "8",
+      "count": 8
+     },
+     {
+      "value": "12",
+      "count": 8
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "80",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 1028
+     }
+    ],
+    "color": [
+     {
+      "value": "#22201d",
+      "count": 9
+     },
+     {
+      "value": "#ffffff",
+      "count": 8
+     },
+     {
+      "value": "#65625d",
+      "count": 8
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "18",
+      "count": 8
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "32",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "350",
+      "count": 17
+     }
+    ]
+   }
+  }
+ ]
+}

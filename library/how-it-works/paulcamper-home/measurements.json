@@ -1,0 +1,248 @@
+{
+ "url": "https://www.paulcamper.de/",
+ "measuredAt": "2026-12-15T07:03:11.360Z",
+ "section": "how-it-works",
+ "measuredAs": "how-it-works",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#3b4e45",
+      "count": 12
+     },
+     {
+      "value": "#394c44",
+      "count": 4
+     },
+     {
+      "value": "#ffffff",
+      "count": 4
+     },
+     {
+      "value": "#394b44",
+      "count": 3
+     },
+     {
+      "value": "#f6f5f1",
+      "count": 1
+     },
+     {
+      "value": "#000000",
+      "count": 1
+     },
+     {
+      "value": "#295641",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 195
+     },
+     {
+      "value": "40",
+      "count": 14
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "12",
+      "count": 5
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "60",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 96
+     },
+     {
+      "value": "24",
+      "count": 12
+     },
+     {
+      "value": "6",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "24",
+      "count": 3
+     },
+     {
+      "value": "14",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "48",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 5
+     },
+     {
+      "value": "600",
+      "count": 4
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.397713 -0.0267108 0.00602821 / 0.06) 0px 4px 6px 0px, oklab(0.397713 -0.0267108 0.00602821 / 0.06) 0px 2px 4px 0px",
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#3b4e45",
+      "count": 12
+     },
+     {
+      "value": "#394c44",
+      "count": 4
+     },
+     {
+      "value": "#ffffff",
+      "count": 4
+     },
+     {
+      "value": "#394b44",
+      "count": 3
+     },
+     {
+      "value": "#f6f5f1",
+      "count": 1
+     },
+     {
+      "value": "#000000",
+      "count": 1
+     },
+     {
+      "value": "#295641",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 195
+     },
+     {
+      "value": "40",
+      "count": 14
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "12",
+      "count": 5
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "60",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 96
+     },
+     {
+      "value": "24",
+      "count": 12
+     },
+     {
+      "value": "6",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "20",
+      "count": 3
+     },
+     {
+      "value": "14",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 5
+     },
+     {
+      "value": "600",
+      "count": 4
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.397713 -0.0267108 0.00602821 / 0.06) 0px 4px 6px 0px, oklab(0.397713 -0.0267108 0.00602821 / 0.06) 0px 2px 4px 0px",
+      "count": 3
+     }
+    ]
+   }
+  }
+ ]
+}

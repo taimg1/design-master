@@ -1,0 +1,300 @@
+{
+ "url": "https://www.rovetravel.com/",
+ "measuredAt": "2026-12-15T06:56:25.439Z",
+ "section": "catalog-grid",
+ "measuredAs": "locations",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Spezia",
+    "Geist"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 120
+     },
+     {
+      "value": "#f8f8f7",
+      "count": 110
+     },
+     {
+      "value": "#e9e8e6",
+      "count": 76
+     },
+     {
+      "value": "#737373",
+      "count": 44
+     },
+     {
+      "value": "#1d1919",
+      "count": 40
+     },
+     {
+      "value": "#e8e8e6",
+      "count": 24
+     },
+     {
+      "value": "#ddd8d5",
+      "count": 24
+     },
+     {
+      "value": "#f8f4f1",
+      "count": 22
+     },
+     {
+      "value": "#221811",
+      "count": 12
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 5995
+     },
+     {
+      "value": "10",
+      "count": 80
+     },
+     {
+      "value": "5",
+      "count": 80
+     },
+     {
+      "value": "12",
+      "count": 59
+     },
+     {
+      "value": "20",
+      "count": 58
+     },
+     {
+      "value": "4",
+      "count": 50
+     },
+     {
+      "value": "24",
+      "count": 22
+     },
+     {
+      "value": "8",
+      "count": 6
+     },
+     {
+      "value": "36",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "64",
+      "count": 1
+     },
+     {
+      "value": "96",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 2376
+     },
+     {
+      "value": "full",
+      "count": 652
+     },
+     {
+      "value": "8",
+      "count": 88
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "11",
+      "count": 62
+     },
+     {
+      "value": "13",
+      "count": 22
+     },
+     {
+      "value": "15",
+      "count": 10
+     },
+     {
+      "value": "24",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 51
+     },
+     {
+      "value": "500",
+      "count": 45
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Spezia",
+    "Geist"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 115
+     },
+     {
+      "value": "#f8f8f7",
+      "count": 110
+     },
+     {
+      "value": "#e9e8e6",
+      "count": 76
+     },
+     {
+      "value": "#737373",
+      "count": 44
+     },
+     {
+      "value": "#1d1919",
+      "count": 40
+     },
+     {
+      "value": "#e8e8e6",
+      "count": 24
+     },
+     {
+      "value": "#f8f4f1",
+      "count": 22
+     },
+     {
+      "value": "#221811",
+      "count": 12
+     },
+     {
+      "value": "#e9e7e5",
+      "count": 4
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 5843
+     },
+     {
+      "value": "10",
+      "count": 80
+     },
+     {
+      "value": "5",
+      "count": 80
+     },
+     {
+      "value": "12",
+      "count": 63
+     },
+     {
+      "value": "20",
+      "count": 62
+     },
+     {
+      "value": "4",
+      "count": 50
+     },
+     {
+      "value": "24",
+      "count": 20
+     },
+     {
+      "value": "-24",
+      "count": 6
+     },
+     {
+      "value": "16",
+      "count": 6
+     },
+     {
+      "value": "8",
+      "count": 3
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "44",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 2328
+     },
+     {
+      "value": "full",
+      "count": 632
+     },
+     {
+      "value": "8",
+      "count": 88
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "11",
+      "count": 62
+     },
+     {
+      "value": "13",
+      "count": 22
+     },
+     {
+      "value": "15",
+      "count": 10
+     },
+     {
+      "value": "22",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 51
+     },
+     {
+      "value": "500",
+      "count": 45
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(270deg, rgb(255, 255, 255), rgba(255, 255, 255, 0))",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

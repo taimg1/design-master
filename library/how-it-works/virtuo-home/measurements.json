@@ -1,0 +1,226 @@
+{
+ "url": "https://www.govirtuo.com/uk",
+ "measuredAt": "2026-12-15T07:05:54.061Z",
+ "section": "how-it-works",
+ "measuredAs": "how-it-works",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "__VirtuoESBuild_dcb605",
+    "__TTCommons_98f003"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#e5e5e2",
+      "count": 4
+     },
+     {
+      "value": "#1c1f20",
+      "count": 4
+     },
+     {
+      "value": "#000000",
+      "count": 3
+     },
+     {
+      "value": "#f1efea",
+      "count": 1
+     },
+     {
+      "value": "#c1c1c1",
+      "count": 1
+     },
+     {
+      "value": "#656565",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 422
+     },
+     {
+      "value": "40",
+      "count": 4
+     },
+     {
+      "value": "33",
+      "count": 4
+     },
+     {
+      "value": "21",
+      "count": 4
+     },
+     {
+      "value": "48",
+      "count": 1
+     },
+     {
+      "value": "120",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     },
+     {
+      "value": "10",
+      "count": 1
+     },
+     {
+      "value": "8",
+      "count": 1
+     },
+     {
+      "value": "30",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 208
+     },
+     {
+      "value": "full",
+      "count": 8
+     },
+     {
+      "value": "20",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "60",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 2
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "__VirtuoESBuild_dcb605",
+    "__TTCommons_98f003"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#e5e5e2",
+      "count": 4
+     },
+     {
+      "value": "#1c1f20",
+      "count": 4
+     },
+     {
+      "value": "#000000",
+      "count": 3
+     },
+     {
+      "value": "#f1efea",
+      "count": 1
+     },
+     {
+      "value": "#c1c1c1",
+      "count": 1
+     },
+     {
+      "value": "#656565",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 407
+     },
+     {
+      "value": "10",
+      "count": 9
+     },
+     {
+      "value": "22",
+      "count": 4
+     },
+     {
+      "value": "20",
+      "count": 3
+     },
+     {
+      "value": "8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 200
+     },
+     {
+      "value": "full",
+      "count": 8
+     },
+     {
+      "value": "13",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "30",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 2
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

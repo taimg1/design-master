@@ -1,0 +1,170 @@
+{
+ "url": "https://www.yescapa.co.uk/",
+ "measuredAt": "2026-12-15T06:56:25.440Z",
+ "section": "audience-split",
+ "measuredAs": "testimonials",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "lexend"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 395
+     },
+     {
+      "value": "8",
+      "count": 11
+     },
+     {
+      "value": "24",
+      "count": 10
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "48",
+      "count": 2
+     },
+     {
+      "value": "64",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 186
+     },
+     {
+      "value": "24",
+      "count": 18
+     },
+     {
+      "value": "full",
+      "count": 8
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.1) 0px 4px 6px -4px",
+      "count": 3
+     }
+    ],
+    "color": [
+     {
+      "value": "#222222",
+      "count": 7
+     },
+     {
+      "value": "#ffffff",
+      "count": 3
+     },
+     {
+      "value": "#d92465",
+      "count": 2
+     },
+     {
+      "value": "#fde68a",
+      "count": 1
+     },
+     {
+      "value": "#fce9f1",
+      "count": 1
+     },
+     {
+      "value": "#054d6c",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 7
+     },
+     {
+      "value": "24",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 7
+     },
+     {
+      "value": "300",
+      "count": 4
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "lexend"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 29
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 16
+     }
+    ],
+    "color": [
+     {
+      "value": "#d92465",
+      "count": 1
+     },
+     {
+      "value": "#222222",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 1
+     },
+     {
+      "value": "30",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 2
+     }
+    ]
+   }
+  }
+ ]
+}

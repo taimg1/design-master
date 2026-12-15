@@ -1,0 +1,266 @@
+{
+ "url": "https://www.hipcamp.com/en-US",
+ "measuredAt": "2026-12-15T06:59:52.335Z",
+ "section": "hero",
+ "measuredAs": "hero",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Calibre",
+    "Geist"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 304
+     },
+     {
+      "value": "16",
+      "count": 10
+     },
+     {
+      "value": "4",
+      "count": 6
+     },
+     {
+      "value": "12",
+      "count": 6
+     },
+     {
+      "value": "6",
+      "count": 5
+     },
+     {
+      "value": "8",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "124",
+      "count": 2
+     },
+     {
+      "value": "168",
+      "count": 1
+     },
+     {
+      "value": "2",
+      "count": 1
+     },
+     {
+      "value": "48",
+      "count": 1
+     },
+     {
+      "value": "28",
+      "count": 1
+     },
+     {
+      "value": "10",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 132
+     },
+     {
+      "value": "full",
+      "count": 36
+     }
+    ],
+    "color": [
+     {
+      "value": "#f3f1ea",
+      "count": 5
+     },
+     {
+      "value": "#ffffff",
+      "count": 3
+     },
+     {
+      "value": "#303027",
+      "count": 3
+     },
+     {
+      "value": "#333121",
+      "count": 2
+     },
+     {
+      "value": "#706e5f",
+      "count": 2
+     },
+     {
+      "value": "#2c2b1c",
+      "count": 1
+     },
+     {
+      "value": "#716f5f",
+      "count": 1
+     },
+     {
+      "value": "#ec5017",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 3
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "48",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 4
+     },
+     {
+      "value": "600",
+      "count": 2
+     },
+     {
+      "value": "700",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px",
+      "count": 1
+     },
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Calibre",
+    "Geist"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 128
+     },
+     {
+      "value": "8",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 1
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 60
+     },
+     {
+      "value": "full",
+      "count": 8
+     }
+    ],
+    "color": [
+     {
+      "value": "#f3f1ea",
+      "count": 4
+     },
+     {
+      "value": "#333121",
+      "count": 2
+     },
+     {
+      "value": "#ffffff",
+      "count": 2
+     },
+     {
+      "value": "#716f5f",
+      "count": 1
+     },
+     {
+      "value": "#ec5017",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "28",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 2
+     },
+     {
+      "value": "700",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

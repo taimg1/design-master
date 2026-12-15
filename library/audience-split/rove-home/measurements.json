@@ -1,0 +1,210 @@
+{
+ "url": "https://www.rovetravel.com/",
+ "measuredAt": "2026-12-15T06:56:25.439Z",
+ "section": "audience-split",
+ "measuredAs": "audience-split",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Spezia",
+    "Geist"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#1d1919",
+      "count": 8
+     },
+     {
+      "value": "#ffffff",
+      "count": 2
+     },
+     {
+      "value": "#737373",
+      "count": 1
+     },
+     {
+      "value": "#0a0a0a",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 260
+     },
+     {
+      "value": "12",
+      "count": 28
+     },
+     {
+      "value": "36",
+      "count": 4
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "120",
+      "count": 2
+     },
+     {
+      "value": "72",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 112
+     },
+     {
+      "value": "8",
+      "count": 24
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "15",
+      "count": 8
+     },
+     {
+      "value": "36",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 6
+     },
+     {
+      "value": "500",
+      "count": 3
+     },
+     {
+      "value": "300",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Spezia",
+    "Geist"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#1d1919",
+      "count": 8
+     },
+     {
+      "value": "#ffffff",
+      "count": 2
+     },
+     {
+      "value": "#737373",
+      "count": 1
+     },
+     {
+      "value": "#0a0a0a",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 258
+     },
+     {
+      "value": "12",
+      "count": 28
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "48",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "28",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 112
+     },
+     {
+      "value": "8",
+      "count": 24
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "15",
+      "count": 8
+     },
+     {
+      "value": "28",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 6
+     },
+     {
+      "value": "500",
+      "count": 3
+     },
+     {
+      "value": "300",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

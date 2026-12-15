@@ -1,0 +1,226 @@
+{
+ "url": "https://mercury.com/",
+ "measuredAt": "2026-12-15T07:03:11.359Z",
+ "section": "how-it-works",
+ "measuredAs": "how-it-works",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "arcadiaDisplay",
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 439
+     },
+     {
+      "value": "32",
+      "count": 16
+     },
+     {
+      "value": "12",
+      "count": 9
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "112",
+      "count": 1
+     },
+     {
+      "value": "-32",
+      "count": 1
+     },
+     {
+      "value": "1",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     },
+     {
+      "value": "8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 192
+     },
+     {
+      "value": "4",
+      "count": 16
+     },
+     {
+      "value": "full",
+      "count": 12
+     },
+     {
+      "value": "12",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#c3c3cc",
+      "count": 5
+     },
+     {
+      "value": "#ededf3",
+      "count": 4
+     },
+     {
+      "value": "#afb1cd",
+      "count": 2
+     },
+     {
+      "value": "#cdddff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 4
+     },
+     {
+      "value": "400",
+      "count": 4
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "arcadiaDisplay",
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 441
+     },
+     {
+      "value": "24",
+      "count": 14
+     },
+     {
+      "value": "12",
+      "count": 9
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "80",
+      "count": 1
+     },
+     {
+      "value": "-24",
+      "count": 1
+     },
+     {
+      "value": "1",
+      "count": 1
+     },
+     {
+      "value": "14",
+      "count": 1
+     },
+     {
+      "value": "8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 196
+     },
+     {
+      "value": "4",
+      "count": 16
+     },
+     {
+      "value": "full",
+      "count": 12
+     },
+     {
+      "value": "12",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#c3c3cc",
+      "count": 5
+     },
+     {
+      "value": "#ededf3",
+      "count": 4
+     },
+     {
+      "value": "#afb1cd",
+      "count": 2
+     },
+     {
+      "value": "#cdddff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 7
+     },
+     {
+      "value": "21.008",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 4
+     },
+     {
+      "value": "400",
+      "count": 4
+     }
+    ]
+   }
+  }
+ ]
+}

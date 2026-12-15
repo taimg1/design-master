@@ -1,0 +1,129 @@
+{
+ "url": "https://www.govirtuo.com/uk",
+ "measuredAt": "2026-12-15T07:05:54.061Z",
+ "section": "nav",
+ "measuredAs": "nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "__TTCommons_98f003",
+    "__VirtuoESBuild_dcb605"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 173
+     },
+     {
+      "value": "25",
+      "count": 4
+     },
+     {
+      "value": "10",
+      "count": 2
+     },
+     {
+      "value": "70",
+      "count": 2
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "4.8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 88
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#1c1f20",
+      "count": 5
+     },
+     {
+      "value": "#000000",
+      "count": 4
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "17",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 5
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 80
+     },
+     {
+      "value": "6",
+      "count": 4
+     },
+     {
+      "value": "25",
+      "count": 2
+     },
+     {
+      "value": "5",
+      "count": 1
+     },
+     {
+      "value": "4.8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 40
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ]
+   }
+  }
+ ]
+}

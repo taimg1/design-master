@@ -74,3 +74,7 @@ node src/measure.mjs <url> --section "hero=header .hero" --section "pricing=#pri
 ```
 
 Writes `measurements.json`, `measurements.md` and one screenshot per block.
+`--section type=heading:<text>` marks the block holding the first heading with that text (robust to hashed class
+names); `--probe` lists the page's large blocks and headings to choose from. Before measuring it accepts or removes
+consent banners, unlocks page scroll, scrolls through once so lazy content loads, bypasses the page's CSP, clears the
+site's own `data-section` attributes, and hides fixed or sticky overlays that are not part of the block being shot.
