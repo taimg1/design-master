@@ -1,7 +1,7 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from 'react';
 import { cx } from './cx';
 
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'on-photo';
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'on-photo' | 'inverse';
 type Size = 'md' | 'sm';
 
 const base =
@@ -24,6 +24,10 @@ const variants: Record<ButtonVariant, string> = {
     'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted',
   ghost:
     'text-text underline-offset-4 hover:underline active:text-text-muted disabled:text-text-muted disabled:no-underline',
+  // Light pill for dark (surface-inverse) chapters, where the pine accent would not stand out.
+  inverse:
+    'bg-surface text-text hover:bg-surface-alt active:bg-border focus-visible:outline-text-inverse ' +
+    'disabled:bg-surface-alt disabled:text-text-muted',
   'on-photo':
     'border border-text-inverse text-text-inverse hover:bg-text-inverse hover:text-text active:bg-surface-alt active:text-text ' +
     'focus-visible:outline-text-inverse disabled:text-text-inverse',

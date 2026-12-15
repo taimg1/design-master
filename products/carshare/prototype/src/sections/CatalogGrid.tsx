@@ -73,7 +73,7 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
             </div>
           </div>
         ) : (
-          <div className="grid gap-24 tablet:grid-cols-2 desktop:grid-cols-3" aria-busy={status === 'loading'}>
+          <div className="grid grid-cols-1 gap-24 tablet:grid-cols-2 desktop:grid-cols-3" aria-busy={status === 'loading'}>
             {status === 'loading'
               ? cars.map(c => <CarCardSkeleton key={c.id} />)
               : cars.map(c => <CarCard key={c.id} car={c} days={days} />)}

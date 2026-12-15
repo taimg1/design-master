@@ -38,7 +38,7 @@ export function Hero({ initial, onSearch, submitting }: {
         <p className="max-w-text text-base tablet:text-lg">
           Беріть машину в людей поруч — у Львові, Франківську, Ужгороді й ще чотирьох містах. Страховка на поїздку вже в ціні.
         </p>
-        <SearchBar initial={initial} onSearch={onSearch} submitting={submitting} />
+        <SearchBar key={initial.city} initial={initial} onSearch={onSearch} submitting={submitting} />
       </div>
 
       <div className="border-t border-text-inverse">

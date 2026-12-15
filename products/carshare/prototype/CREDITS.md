@@ -4,7 +4,7 @@ Everything below is stored in this folder; the build needs no network.
 
 ## Photos (Unsplash License — free use, no permission needed: https://unsplash.com/license)
 
-Each photo page was checked on 2026-12-15 and reads "Free to use under the Unsplash License" (none is Unsplash+). Downloaded from images.unsplash.com, resized and re-encoded as WebP; cards cropped to 4:3.
+Each photo page was checked on 2026-12-15 and reads "Free to use under the Unsplash License" (none is Unsplash+). Downloaded from images.unsplash.com, resized and re-encoded as WebP; cards and city tiles cropped to 4:3. The city photos show the city named on their Unsplash page.
 
 | File | Shows | Photographer | Source |
 |---|---|---|---|
@@ -15,6 +15,14 @@ Each photo page was checked on 2026-12-15 and reads "Free to use under the Unspl
 | `src/assets/photos/car-passat-variant.webp` | silver Volkswagen Passat Variant | Liubomyr Vovchak | https://unsplash.com/photos/a-silver-car-on-a-street-sBZt-80ePzc |
 | `src/assets/photos/car-touareg.webp` | Volkswagen Touareg at a city crossroads | Liubomyr Vovchak | https://unsplash.com/photos/a-car-parked-on-the-side-of-a-road-CTj-u-SwGs0 |
 | `src/assets/photos/car-bmw-3.webp` | BMW 3 Series sedan by an old townhouse | Dmytro Nazarko | https://unsplash.com/photos/a-car-parked-on-the-side-of-a-street-zZW6y63Vcug |
+| `src/assets/photos/road-carpathians.webp` | road through a misty conifer forest (tagged Carpathian Mountains, Ukraine; no location stated) | Roman | https://unsplash.com/photos/a-road-with-trees-on-the-side-4DRNH4HAH8E |
+| `src/assets/photos/city-lviv.webp` | old-town street in Lviv | Nastia Petruk | https://unsplash.com/photos/a-car-drives-down-a-cobblestone-street-lined-with-buildings-wLyFiEti95s |
+| `src/assets/photos/city-ivano-frankivsk.webp` | rooftops of Ivano-Frankivsk | Eugenia Pan'kiv | https://unsplash.com/photos/a-view-of-a-city-from-a-high-point-of-view-mjbpd0s3zoE |
+| `src/assets/photos/city-ternopil.webp` | embankment of the Ternopil pond | Yevhen Stienin | https://unsplash.com/photos/a-body-of-water-next-to-a-city-street-ekzYvvARkeY |
+| `src/assets/photos/city-uzhhorod.webp` | cobbled crossroads in Uzhhorod | Yulii Shtel | https://unsplash.com/photos/a-large-building-sitting-on-the-side-of-a-road-o-W2eTwmZ3k |
+| `src/assets/photos/city-lutsk.webp` | Lubart's Castle, Lutsk | Eugenia Pan'kiv | https://unsplash.com/photos/a-castle-like-building-with-a-walkway-leading-to-it-V5LTUjxE5Ho |
+| `src/assets/photos/city-rivne.webp` | corner townhouse in Rivne | Eugenia Pan'kiv | https://unsplash.com/photos/colorful-corner-building-with-ornate-balconies-aBryk5USMV8 |
+| `src/assets/photos/city-chernivtsi.webp` | corner building with a clock in Chernivtsi | Anastasiia Kot | https://unsplash.com/photos/a-large-building-with-a-clock-on-the-top-of-it-cXEz-63saJI |
 
 The car listings (owners, cities, prices, ratings) are demo data; the cities on the cards are not claims about where
 each photo was taken.

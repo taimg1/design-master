@@ -27,25 +27,51 @@ function useCurrentSection(ids: string[]) {
   return current;
 }
 
-/** Becomes a compact solid bar once the hero has scrolled away. */
-function usePastHero() {
-  const [past, setPast] = useState(false);
+/**
+ * After the hero the bar becomes compact and solid. It stays out of the way while reading down the page and slides
+ * in when the visitor signals they want to go back up: wheel or swipe upwards, or PageUp / ArrowUp / Home.
+ * Programmatic scrolling (anchor jumps, screenshot tools) does not reveal it.
+ */
+function useCompactBar() {
+  const [pastHero, setPastHero] = useState(false);
+  const [revealed, setRevealed] = useState(false);
   useEffect(() => {
     const hero = document.querySelector('[data-section="hero"]');
     if (!hero) return;
-    const io = new IntersectionObserver(([e]) => setPast(!e.isIntersecting), { rootMargin: '-80px 0px 0px 0px' });
+    const io = new IntersectionObserver(([e]) => setPastHero(!e.isIntersecting), { rootMargin: '-80px 0px 0px 0px' });
     io.observe(hero);
-    return () => io.disconnect();
+    let touchY = 0;
+    const onWheel = (e: WheelEvent) => { if (Math.abs(e.deltaY) > 4) setRevealed(e.deltaY < 0); };
+    const onTouchStart = (e: TouchEvent) => { touchY = e.touches[0].clientY; };
+    const onTouchMove = (e: TouchEvent) => {
+      const dy = e.touches[0].clientY - touchY;
+      if (Math.abs(dy) > 8) { setRevealed(dy > 0); touchY = e.touches[0].clientY; }
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (['PageUp', 'ArrowUp', 'Home'].includes(e.key)) setRevealed(true);
+      if (['PageDown', 'ArrowDown', 'End', ' '].includes(e.key)) setRevealed(false);
+    };
+    window.addEventListener('wheel', onWheel, { passive: true });
+    window.addEventListener('touchstart', onTouchStart, { passive: true });
+    window.addEventListener('touchmove', onTouchMove, { passive: true });
+    window.addEventListener('keydown', onKey);
+    return () => {
+      io.disconnect();
+      window.removeEventListener('wheel', onWheel);
+      window.removeEventListener('touchstart', onTouchStart);
+      window.removeEventListener('touchmove', onTouchMove);
+      window.removeEventListener('keydown', onKey);
+    };
   }, []);
-  return past;
+  return { pastHero, revealed };
 }
 
-// 'top' (the hero) is observed too, so no link is current while the first screen is in view.
 const ids = ['top', ...NAV_LINKS.map(l => l.id)];
 
 export function Nav({ forceCompact, forceMenuOpen }: { forceCompact?: boolean; forceMenuOpen?: boolean } = {}) {
-  const pastHero = usePastHero();
+  const { pastHero, revealed } = useCompactBar();
   const compact = forceCompact ?? pastHero;
+  const hidden = !forceCompact && compact && !revealed;
   const current = useCurrentSection(ids);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -55,9 +81,12 @@ export function Nav({ forceCompact, forceMenuOpen }: { forceCompact?: boolean; f
     <section
       data-section="nav"
       data-state={compact ? 'compact' : 'over-photo'}
+      aria-hidden={hidden || undefined}
+      inert={hidden || undefined}
       className={cx(
-        'inset-x-0 top-0 z-30 transition-colors duration-(--duration-base) ease-out',
-        compact ? 'fixed border-b border-border bg-surface' : 'absolute',
+        'inset-x-0 top-0 z-30',
+        compact ? 'fixed border-b border-border bg-surface transition-transform duration-(--duration-base) ease-out' : 'absolute',
+        hidden && 'invisible -translate-y-full',
       )}
     >
       <nav aria-label="Головна навігація" className={cx('mx-auto flex max-w-page items-center justify-between gap-24 px-24 tablet:px-40', compact ? 'py-12' : 'py-24')}>
