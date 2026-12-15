@@ -1,0 +1,225 @@
+{
+ "url": "https://www.govirtuo.com/uk",
+ "measuredAt": "2026-12-15T07:05:54.061Z",
+ "section": "hero",
+ "measuredAs": "hero",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "__VirtuoESBuild_dcb605"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#e5e5e2",
+      "count": 13
+     },
+     {
+      "value": "#1c1f20",
+      "count": 6
+     },
+     {
+      "value": "#f8f8f7",
+      "count": 3
+     },
+     {
+      "value": "#ffffff",
+      "count": 2
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 327
+     },
+     {
+      "value": "13.52",
+      "count": 6
+     },
+     {
+      "value": "10",
+      "count": 4
+     },
+     {
+      "value": "30",
+      "count": 4
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "12.8",
+      "count": 4
+     },
+     {
+      "value": "8",
+      "count": 3
+     },
+     {
+      "value": "45",
+      "count": 3
+     },
+     {
+      "value": "15",
+      "count": 2
+     },
+     {
+      "value": "60",
+      "count": 1
+     },
+     {
+      "value": "120",
+      "count": 1
+     },
+     {
+      "value": "-32",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 144
+     },
+     {
+      "value": "30",
+      "count": 16
+     },
+     {
+      "value": "10",
+      "count": 16
+     },
+     {
+      "value": "15",
+      "count": 4
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0))",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "60",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0.05) 0px 0px 50px 5px",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "__VirtuoESBuild_dcb605",
+    "__TTCommons_98f003"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#1c1f20",
+      "count": 7
+     },
+     {
+      "value": "#ffffff",
+      "count": 2
+     },
+     {
+      "value": "#e5e5e2",
+      "count": 1
+     },
+     {
+      "value": "#c1c1c1",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 137
+     },
+     {
+      "value": "10",
+      "count": 12
+     },
+     {
+      "value": "8",
+      "count": 2
+     },
+     {
+      "value": "60",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 52
+     },
+     {
+      "value": "15",
+      "count": 24
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0))",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "30",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 1
+     },
+     {
+      "value": "400",
+      "count": 1
+     },
+     {
+      "value": "700",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0.05) 0px 0px 50px 5px",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

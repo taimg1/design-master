@@ -1,0 +1,180 @@
+{
+ "url": "https://www.wander.com/",
+ "measuredAt": "2026-12-15T06:56:25.440Z",
+ "section": "footer",
+ "measuredAs": "footer",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "instrumentSans"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#636363",
+      "count": 20
+     },
+     {
+      "value": "#202020",
+      "count": 5
+     },
+     {
+      "value": "#000000",
+      "count": 3
+     },
+     {
+      "value": "#f7f7f7",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 629
+     },
+     {
+      "value": "6",
+      "count": 52
+     },
+     {
+      "value": "32",
+      "count": 10
+     },
+     {
+      "value": "16",
+      "count": 5
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "48",
+      "count": 4
+     },
+     {
+      "value": "10",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 336
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 25
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "450",
+      "count": 20
+     },
+     {
+      "value": "550",
+      "count": 5
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "instrumentSans"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#636363",
+      "count": 20
+     },
+     {
+      "value": "#202020",
+      "count": 5
+     },
+     {
+      "value": "#000000",
+      "count": 3
+     },
+     {
+      "value": "#f7f7f7",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 629
+     },
+     {
+      "value": "6",
+      "count": 52
+     },
+     {
+      "value": "24",
+      "count": 10
+     },
+     {
+      "value": "16",
+      "count": 6
+     },
+     {
+      "value": "32",
+      "count": 4
+     },
+     {
+      "value": "48",
+      "count": 4
+     },
+     {
+      "value": "10",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 336
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 25
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "450",
+      "count": 20
+     },
+     {
+      "value": "550",
+      "count": 5
+     }
+    ]
+   }
+  }
+ ]
+}

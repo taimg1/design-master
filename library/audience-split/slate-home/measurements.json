@@ -1,0 +1,192 @@
+{
+ "url": "https://www.slate.auto/en",
+ "measuredAt": "2026-12-15T06:57:19.372Z",
+ "section": "audience-split",
+ "measuredAs": "audience-split",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "__slateGeneralFont_636fef"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 6
+     },
+     {
+      "value": "#f9f9f9",
+      "count": 3
+     },
+     {
+      "value": "#cfcfcf",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 350
+     },
+     {
+      "value": "20",
+      "count": 8
+     },
+     {
+      "value": "32",
+      "count": 6
+     },
+     {
+      "value": "8",
+      "count": 6
+     },
+     {
+      "value": "4",
+      "count": 6
+     },
+     {
+      "value": "96",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 156
+     },
+     {
+      "value": "8",
+      "count": 24
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 100%)",
+      "count": 3
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 6
+     },
+     {
+      "value": "14",
+      "count": 3
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "900",
+      "count": 6
+     },
+     {
+      "value": "400",
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "__slateGeneralFont_636fef"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 6
+     },
+     {
+      "value": "#f9f9f9",
+      "count": 3
+     },
+     {
+      "value": "#cfcfcf",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 350
+     },
+     {
+      "value": "20",
+      "count": 8
+     },
+     {
+      "value": "32",
+      "count": 6
+     },
+     {
+      "value": "8",
+      "count": 6
+     },
+     {
+      "value": "4",
+      "count": 6
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 156
+     },
+     {
+      "value": "8",
+      "count": 24
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 100%)",
+      "count": 3
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 6
+     },
+     {
+      "value": "12",
+      "count": 3
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "900",
+      "count": 6
+     },
+     {
+      "value": "400",
+      "count": 3
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "url": "https://www.granola.ai/",
+ "measuredAt": "2026-12-15T06:57:19.374Z",
+ "section": "faq",
+ "measuredAs": "faq",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "quadrant",
+    "melange"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 280
+     },
+     {
+      "value": "20",
+      "count": 8
+     },
+     {
+      "value": "8",
+      "count": 4
+     },
+     {
+      "value": "22.5",
+      "count": 4
+     },
+     {
+      "value": "96",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "288.67",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "216",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 152
+     }
+    ],
+    "color": [
+     {
+      "value": "#72726e",
+      "count": 6
+     },
+     {
+      "value": "#0e0f0c",
+      "count": 5
+     },
+     {
+      "value": "#d5d5d2",
+      "count": 5
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "18",
+      "count": 6
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "48",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 7
+     },
+     {
+      "value": "300",
+      "count": 4
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "quadrant",
+    "melange"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 284
+     },
+     {
+      "value": "20",
+      "count": 8
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "8",
+      "count": 4
+     },
+     {
+      "value": "22.5",
+      "count": 4
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 152
+     }
+    ],
+    "color": [
+     {
+      "value": "#72726e",
+      "count": 6
+     },
+     {
+      "value": "#0e0f0c",
+      "count": 5
+     },
+     {
+      "value": "#d5d5d2",
+      "count": 5
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "18",
+      "count": 6
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "30",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 7
+     },
+     {
+      "value": "300",
+      "count": 4
+     }
+    ]
+   }
+  }
+ ]
+}

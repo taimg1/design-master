@@ -1,0 +1,200 @@
+{
+ "url": "https://livekindred.com/",
+ "measuredAt": "2026-12-15T06:59:52.334Z",
+ "section": "faq",
+ "measuredAs": "faq",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Object Replacement Blank (fallback drawn)"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#141414",
+      "count": 7
+     },
+     {
+      "value": "#131313",
+      "count": 5
+     },
+     {
+      "value": "#312108",
+      "count": 4
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 422
+     },
+     {
+      "value": "24",
+      "count": 13
+     },
+     {
+      "value": "12",
+      "count": 7
+     },
+     {
+      "value": "16",
+      "count": 6
+     },
+     {
+      "value": "40",
+      "count": 5
+     },
+     {
+      "value": "60",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 224
+     },
+     {
+      "value": "4",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 11
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 6
+     },
+     {
+      "value": "600",
+      "count": 5
+     },
+     {
+      "value": "300",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Object Replacement Blank (fallback drawn)"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#141414",
+      "count": 7
+     },
+     {
+      "value": "#131313",
+      "count": 5
+     },
+     {
+      "value": "#312108",
+      "count": 4
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 422
+     },
+     {
+      "value": "24",
+      "count": 10
+     },
+     {
+      "value": "16",
+      "count": 9
+     },
+     {
+      "value": "40",
+      "count": 7
+     },
+     {
+      "value": "12",
+      "count": 7
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 224
+     },
+     {
+      "value": "4",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 11
+     },
+     {
+      "value": "28",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 6
+     },
+     {
+      "value": "600",
+      "count": 5
+     },
+     {
+      "value": "300",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

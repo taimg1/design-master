@@ -1,0 +1,239 @@
+{
+ "url": "https://www.lynkco.com/en",
+ "measuredAt": "2026-12-15T06:57:19.374Z",
+ "section": "footer",
+ "measuredAs": "footer",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Lynkco Text Medium",
+    "Lynkco Display Regular",
+    "Lynkco Text Regular"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#e6e6e6",
+      "count": 21
+     },
+     {
+      "value": "#ffffff",
+      "count": 5
+     },
+     {
+      "value": "#1c1c1c",
+      "count": 2
+     },
+     {
+      "value": "#464646",
+      "count": 2
+     },
+     {
+      "value": "#13f8c7",
+      "count": 2
+     },
+     {
+      "value": "#000000",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1575
+     },
+     {
+      "value": "13",
+      "count": 20
+     },
+     {
+      "value": "125",
+      "count": 8
+     },
+     {
+      "value": "40",
+      "count": 6
+     },
+     {
+      "value": "30",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     },
+     {
+      "value": "60",
+      "count": 2
+     },
+     {
+      "value": "10",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "21.75",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 804
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 20
+     },
+     {
+      "value": "18",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 25
+     },
+     {
+      "value": "500",
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Lynkco Text Medium",
+    "Lynkco Text Regular"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#e6e6e6",
+      "count": 21
+     },
+     {
+      "value": "#ffffff",
+      "count": 5
+     },
+     {
+      "value": "#1c1c1c",
+      "count": 2
+     },
+     {
+      "value": "#13f8c7",
+      "count": 2
+     },
+     {
+      "value": "#000000",
+      "count": 1
+     },
+     {
+      "value": "#464646",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1602
+     },
+     {
+      "value": "10",
+      "count": 18
+     },
+     {
+      "value": "30",
+      "count": 13
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     },
+     {
+      "value": "15",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 1
+     },
+     {
+      "value": "22",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 816
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 28
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 21
+     },
+     {
+      "value": "500",
+      "count": 7
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "url": "https://www.paulcamper.de/",
+ "measuredAt": "2026-12-15T07:03:11.360Z",
+ "section": "hero",
+ "measuredAs": "hero",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 176
+     },
+     {
+      "value": "8",
+      "count": 10
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 4
+     },
+     {
+      "value": "60",
+      "count": 3
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 2
+     },
+     {
+      "value": "30",
+      "count": 2
+     },
+     {
+      "value": "128",
+      "count": 1
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "6",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 84
+     },
+     {
+      "value": "full",
+      "count": 16
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(30, 40, 60, 0.6), rgba(30, 40, 60, 0.25) 60%, rgba(0, 0, 0, 0))",
+      "count": 1
+     }
+    ],
+    "color": [
+     {
+      "value": "#ced4da",
+      "count": 5
+     },
+     {
+      "value": "#ffffff",
+      "count": 4
+     },
+     {
+      "value": "#495057",
+      "count": 3
+     },
+     {
+      "value": "#1f1f1f",
+      "count": 1
+     },
+     {
+      "value": "#295641",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "48",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 3
+     },
+     {
+      "value": "400",
+      "count": 2
+     },
+     {
+      "value": "500",
+      "count": 2
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.13) 0px 10px 40px 0px, rgba(0, 0, 0, 0.12) 0px 2px 10px 0px",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 125
+     },
+     {
+      "value": "60",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "8",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "30",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 60
+     },
+     {
+      "value": "full",
+      "count": 8
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(30, 40, 60, 0.6), rgba(30, 40, 60, 0.25) 60%, rgba(0, 0, 0, 0))",
+      "count": 1
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 3
+     },
+     {
+      "value": "#000000",
+      "count": 2
+     },
+     {
+      "value": "#295641",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     },
+     {
+      "value": "12",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 1
+     },
+     {
+      "value": "400",
+      "count": 1
+     },
+     {
+      "value": "500",
+      "count": 1
+     },
+     {
+      "value": "300",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0 0 0 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px 0px, rgba(0, 0, 0, 0.06) 0px 2px 4px 0px",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

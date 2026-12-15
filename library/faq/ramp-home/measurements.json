@@ -1,0 +1,140 @@
+{
+ "url": "https://ramp.com/",
+ "measuredAt": "2026-12-15T06:59:52.332Z",
+ "section": "faq",
+ "measuredAs": "faq",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "Lausanne"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 660
+     },
+     {
+      "value": "8",
+      "count": 40
+     },
+     {
+      "value": "16",
+      "count": 25
+     },
+     {
+      "value": "64",
+      "count": 3
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 332
+     },
+     {
+      "value": "8",
+      "count": 32
+     }
+    ],
+    "color": [
+     {
+      "value": "#d2cecb",
+      "count": 41
+     },
+     {
+      "value": "#0c0a08",
+      "count": 33
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 32
+     },
+     {
+      "value": "48",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 33
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "Lausanne"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 660
+     },
+     {
+      "value": "8",
+      "count": 40
+     },
+     {
+      "value": "16",
+      "count": 27
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 332
+     },
+     {
+      "value": "8",
+      "count": 32
+     }
+    ],
+    "color": [
+     {
+      "value": "#d2cecb",
+      "count": 41
+     },
+     {
+      "value": "#0c0a08",
+      "count": 33
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 32
+     },
+     {
+      "value": "34",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 33
+     }
+    ]
+   }
+  }
+ ]
+}

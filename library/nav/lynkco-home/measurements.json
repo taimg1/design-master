@@ -1,0 +1,184 @@
+{
+ "url": "https://www.lynkco.com/en",
+ "measuredAt": "2026-12-15T06:57:19.374Z",
+ "section": "nav",
+ "measuredAs": "nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Lynkco Text Medium"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 4
+     },
+     {
+      "value": "#000000",
+      "count": 2
+     },
+     {
+      "value": "#13f8c7",
+      "count": 1
+     },
+     {
+      "value": "#262626",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 161
+     },
+     {
+      "value": "16",
+      "count": 13
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "6",
+      "count": 4
+     },
+     {
+      "value": "10",
+      "count": 3
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "-16",
+      "count": 1
+     },
+     {
+      "value": "40",
+      "count": 1
+     },
+     {
+      "value": "12",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 52
+     },
+     {
+      "value": "full",
+      "count": 40
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "17",
+      "count": 4
+     },
+     {
+      "value": "18",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 5
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Lynkco Text Medium"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#000000",
+      "count": 1
+     },
+     {
+      "value": "#262626",
+      "count": 1
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 69
+     },
+     {
+      "value": "6",
+      "count": 4
+     },
+     {
+      "value": "10",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 3
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     },
+     {
+      "value": "-16",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 32
+     },
+     {
+      "value": "full",
+      "count": 8
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

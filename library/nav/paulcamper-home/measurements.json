@@ -1,0 +1,200 @@
+{
+ "url": "https://www.paulcamper.de/",
+ "measuredAt": "2026-12-15T07:03:11.360Z",
+ "section": "nav",
+ "measuredAs": "nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 410
+     },
+     {
+      "value": "8",
+      "count": 20
+     },
+     {
+      "value": "16",
+      "count": 11
+     },
+     {
+      "value": "4",
+      "count": 5
+     },
+     {
+      "value": "-1",
+      "count": 4
+     },
+     {
+      "value": "6",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 4
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 208
+     },
+     {
+      "value": "full",
+      "count": 16
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 7
+     },
+     {
+      "value": "#ced4da",
+      "count": 5
+     },
+     {
+      "value": "#e5e7eb",
+      "count": 4
+     },
+     {
+      "value": "#295641",
+      "count": 2
+     },
+     {
+      "value": "#1f1f1f",
+      "count": 1
+     },
+     {
+      "value": "#495057",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 6
+     },
+     {
+      "value": "14",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 5
+     },
+     {
+      "value": "500",
+      "count": 3
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(oklab(0 0 0 / 0.35) 0px, rgba(0, 0, 0, 0) 100%)",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 186
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "-1",
+      "count": 8
+     },
+     {
+      "value": "8",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 96
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 8
+     },
+     {
+      "value": "#e5e7eb",
+      "count": 4
+     },
+     {
+      "value": "#295641",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 3
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 2
+     },
+     {
+      "value": "500",
+      "count": 1
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(oklab(0 0 0 / 0.35) 0px, rgba(0, 0, 0, 0) 100%)",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

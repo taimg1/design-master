@@ -1,0 +1,172 @@
+{
+ "url": "https://www.paulcamper.de/",
+ "measuredAt": "2026-12-15T07:03:11.360Z",
+ "section": "footer",
+ "measuredAs": "footer",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 892
+     },
+     {
+      "value": "8",
+      "count": 69
+     },
+     {
+      "value": "-1",
+      "count": 12
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 3
+     },
+     {
+      "value": "52",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "60",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 488
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 42
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 32
+     },
+     {
+      "value": "20",
+      "count": 6
+     },
+     {
+      "value": "14",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 36
+     },
+     {
+      "value": "600",
+      "count": 6
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 892
+     },
+     {
+      "value": "8",
+      "count": 69
+     },
+     {
+      "value": "-1",
+      "count": 12
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 3
+     },
+     {
+      "value": "20",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "60",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 488
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 42
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 32
+     },
+     {
+      "value": "20",
+      "count": 6
+     },
+     {
+      "value": "14",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 36
+     },
+     {
+      "value": "600",
+      "count": 6
+     }
+    ]
+   }
+  }
+ ]
+}

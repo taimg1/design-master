@@ -1,0 +1,180 @@
+{
+ "url": "https://www.hipcamp.com/en-US",
+ "measuredAt": "2026-12-15T06:59:52.335Z",
+ "section": "audience-split",
+ "measuredAs": "audience-split",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Calibre"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 104
+     },
+     {
+      "value": "48",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "29",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "36",
+      "count": 2
+     },
+     {
+      "value": "18",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 48
+     },
+     {
+      "value": "24",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ec5017",
+      "count": 3
+     },
+     {
+      "value": "#fdfbf6",
+      "count": 2
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "28",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Calibre"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 104
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "29",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "36",
+      "count": 2
+     },
+     {
+      "value": "18",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 48
+     },
+     {
+      "value": "24",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ec5017",
+      "count": 3
+     },
+     {
+      "value": "#fdfbf6",
+      "count": 2
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "28",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 3
+     }
+    ]
+   }
+  }
+ ]
+}

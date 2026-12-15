@@ -1,0 +1,192 @@
+{
+ "url": "https://poppy.be/en",
+ "measuredAt": "2026-12-15T06:56:25.440Z",
+ "section": "locations",
+ "measuredAs": "locations",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Quiet Sans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 307
+     },
+     {
+      "value": "15",
+      "count": 21
+     },
+     {
+      "value": "20",
+      "count": 5
+     },
+     {
+      "value": "10",
+      "count": 3
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "30",
+      "count": 1
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 128
+     },
+     {
+      "value": "20",
+      "count": 20
+     },
+     {
+      "value": "full",
+      "count": 20
+     }
+    ],
+    "color": [
+     {
+      "value": "#231f20",
+      "count": 7
+     },
+     {
+      "value": "#f5f5f5",
+      "count": 5
+     },
+     {
+      "value": "#ffffff",
+      "count": 5
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 5
+     },
+     {
+      "value": "56",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 6
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Quiet Sans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 307
+     },
+     {
+      "value": "15",
+      "count": 21
+     },
+     {
+      "value": "20",
+      "count": 8
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "30",
+      "count": 1
+     },
+     {
+      "value": "10",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 128
+     },
+     {
+      "value": "20",
+      "count": 20
+     },
+     {
+      "value": "full",
+      "count": 20
+     }
+    ],
+    "color": [
+     {
+      "value": "#231f20",
+      "count": 7
+     },
+     {
+      "value": "#f5f5f5",
+      "count": 5
+     },
+     {
+      "value": "#ffffff",
+      "count": 5
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 5
+     },
+     {
+      "value": "38",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 6
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

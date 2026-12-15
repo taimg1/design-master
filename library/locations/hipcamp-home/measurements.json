@@ -1,0 +1,240 @@
+{
+ "url": "https://www.hipcamp.com/en-US",
+ "measuredAt": "2026-12-15T06:59:52.335Z",
+ "section": "locations",
+ "measuredAs": "locations",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Calibre"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 477
+     },
+     {
+      "value": "24",
+      "count": 12
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "25",
+      "count": 6
+     },
+     {
+      "value": "18",
+      "count": 6
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "-24",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 208
+     },
+     {
+      "value": "24",
+      "count": 24
+     },
+     {
+      "value": "full",
+      "count": 24
+     }
+    ],
+    "color": [
+     {
+      "value": "#c2c2c2",
+      "count": 6
+     },
+     {
+      "value": "#fdfbf6",
+      "count": 6
+     },
+     {
+      "value": "#333121",
+      "count": 1
+     },
+     {
+      "value": "#f7b61b",
+      "count": 1
+     },
+     {
+      "value": "#17807d",
+      "count": 1
+     },
+     {
+      "value": "#669a3e",
+      "count": 1
+     },
+     {
+      "value": "#b9d484",
+      "count": 1
+     },
+     {
+      "value": "#4c99ae",
+      "count": 1
+     },
+     {
+      "value": "#9c9b5a",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "20",
+      "count": 6
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 7
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0.16) 0px 3px 6px 0px",
+      "count": 6
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Calibre"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 477
+     },
+     {
+      "value": "24",
+      "count": 12
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "25",
+      "count": 6
+     },
+     {
+      "value": "18",
+      "count": 6
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "-24",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 208
+     },
+     {
+      "value": "24",
+      "count": 24
+     },
+     {
+      "value": "full",
+      "count": 24
+     }
+    ],
+    "color": [
+     {
+      "value": "#c2c2c2",
+      "count": 6
+     },
+     {
+      "value": "#fdfbf6",
+      "count": 6
+     },
+     {
+      "value": "#333121",
+      "count": 1
+     },
+     {
+      "value": "#f7b61b",
+      "count": 1
+     },
+     {
+      "value": "#17807d",
+      "count": 1
+     },
+     {
+      "value": "#669a3e",
+      "count": 1
+     },
+     {
+      "value": "#b9d484",
+      "count": 1
+     },
+     {
+      "value": "#4c99ae",
+      "count": 1
+     },
+     {
+      "value": "#9c9b5a",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "20",
+      "count": 6
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 7
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0.16) 0px 3px 6px 0px",
+      "count": 6
+     }
+    ]
+   }
+  }
+ ]
+}

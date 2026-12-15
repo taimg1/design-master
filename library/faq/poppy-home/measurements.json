@@ -1,0 +1,176 @@
+{
+ "url": "https://poppy.be/en",
+ "measuredAt": "2026-12-15T06:56:25.440Z",
+ "section": "faq",
+ "measuredAs": "faq",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Quiet Sans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 489
+     },
+     {
+      "value": "20",
+      "count": 24
+     },
+     {
+      "value": "10",
+      "count": 13
+     },
+     {
+      "value": "5",
+      "count": 10
+     },
+     {
+      "value": "50",
+      "count": 5
+     },
+     {
+      "value": "8",
+      "count": 5
+     },
+     {
+      "value": "80",
+      "count": 4
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 248
+     },
+     {
+      "value": "20",
+      "count": 20
+     }
+    ],
+    "color": [
+     {
+      "value": "#231f20",
+      "count": 7
+     },
+     {
+      "value": "#f5f5f5",
+      "count": 5
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "22",
+      "count": 5
+     },
+     {
+      "value": "56",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 6
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Quiet Sans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 489
+     },
+     {
+      "value": "20",
+      "count": 26
+     },
+     {
+      "value": "10",
+      "count": 21
+     },
+     {
+      "value": "50",
+      "count": 5
+     },
+     {
+      "value": "8",
+      "count": 5
+     },
+     {
+      "value": "80",
+      "count": 4
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 248
+     },
+     {
+      "value": "20",
+      "count": 20
+     }
+    ],
+    "color": [
+     {
+      "value": "#231f20",
+      "count": 7
+     },
+     {
+      "value": "#f5f5f5",
+      "count": 5
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "22",
+      "count": 5
+     },
+     {
+      "value": "38",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 6
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

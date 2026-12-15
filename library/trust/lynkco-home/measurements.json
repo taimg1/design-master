@@ -1,0 +1,168 @@
+{
+ "url": "https://www.lynkco.com/en",
+ "measuredAt": "2026-12-15T06:57:19.374Z",
+ "section": "trust",
+ "measuredAs": "trust",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Lynkco Display Medium",
+    "Lynkco Display Regular",
+    "Lynkco Text Regular"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 99
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "10",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 52
+     }
+    ],
+    "color": [
+     {
+      "value": "#13f8c7",
+      "count": 3
+     },
+     {
+      "value": "#ffffff",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "18",
+      "count": 3
+     },
+     {
+      "value": "48",
+      "count": 1
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 4
+     },
+     {
+      "value": "500",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Lynkco Display Medium",
+    "Lynkco Display Regular",
+    "Lynkco Text Regular"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 99
+     },
+     {
+      "value": "24",
+      "count": 6
+     },
+     {
+      "value": "48",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "10",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 52
+     }
+    ],
+    "color": [
+     {
+      "value": "#13f8c7",
+      "count": 3
+     },
+     {
+      "value": "#ffffff",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 3
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 4
+     },
+     {
+      "value": "500",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

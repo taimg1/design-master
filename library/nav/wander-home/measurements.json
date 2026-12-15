@@ -1,0 +1,208 @@
+{
+ "url": "https://www.wander.com/",
+ "measuredAt": "2026-12-15T06:56:25.440Z",
+ "section": "nav",
+ "measuredAs": "nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "instrumentSans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 394
+     },
+     {
+      "value": "4",
+      "count": 10
+     },
+     {
+      "value": "6",
+      "count": 8
+     },
+     {
+      "value": "16",
+      "count": 6
+     },
+     {
+      "value": "20",
+      "count": 5
+     },
+     {
+      "value": "1",
+      "count": 4
+     },
+     {
+      "value": "10",
+      "count": 4
+     },
+     {
+      "value": "32",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 1
+     },
+     {
+      "value": "-12",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 172
+     },
+     {
+      "value": "full",
+      "count": 40
+     }
+    ],
+    "color": [
+     {
+      "value": "#636363",
+      "count": 3
+     },
+     {
+      "value": "#000000",
+      "count": 3
+     },
+     {
+      "value": "#f7f7f7",
+      "count": 2
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     },
+     {
+      "value": "#282828",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0.06) 0px 1px 4px 0px, rgba(0, 0, 0, 0.06) 0px 3px 12px 0px, rgba(0, 0, 0, 0.04) 0px 0px 0px 1px",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 5
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "550",
+      "count": 5
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "instrumentSans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 207
+     },
+     {
+      "value": "8",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 3
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "6",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "-12",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 96
+     },
+     {
+      "value": "full",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 2
+     },
+     {
+      "value": "#202020",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0.06) 0px 1px 4px 0px, rgba(0, 0, 0, 0.06) 0px 3px 12px 0px, rgba(0, 0, 0, 0.04) 0px 0px 0px 1px",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "550",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

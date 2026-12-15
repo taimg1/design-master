@@ -1,0 +1,128 @@
+{
+ "url": "https://n26.com/en-eu",
+ "measuredAt": "2026-12-15T06:59:52.334Z",
+ "section": "faq",
+ "measuredAs": "faq",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "N26"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 444
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "24",
+      "count": 3
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 224
+     }
+    ],
+    "color": [
+     {
+      "value": "#1b1b1b",
+      "count": 7
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "18",
+      "count": 7
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 7
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "N26"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 444
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 224
+     }
+    ],
+    "color": [
+     {
+      "value": "#1b1b1b",
+      "count": 7
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 7
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "500",
+      "count": 7
+     }
+    ]
+   }
+  }
+ ]
+}

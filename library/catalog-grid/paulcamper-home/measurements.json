@@ -1,0 +1,304 @@
+{
+ "url": "https://www.paulcamper.de/",
+ "measuredAt": "2026-12-15T07:03:11.360Z",
+ "section": "catalog-grid",
+ "measuredAs": "catalog-grid",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 5476
+     },
+     {
+      "value": "-1",
+      "count": 404
+     },
+     {
+      "value": "4",
+      "count": 158
+     },
+     {
+      "value": "8",
+      "count": 112
+     },
+     {
+      "value": "12",
+      "count": 40
+     },
+     {
+      "value": "16",
+      "count": 36
+     },
+     {
+      "value": "2",
+      "count": 32
+     },
+     {
+      "value": "-4",
+      "count": 8
+     },
+     {
+      "value": "1.5",
+      "count": 8
+     },
+     {
+      "value": "14",
+      "count": 5
+     },
+     {
+      "value": "60",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 2940
+     },
+     {
+      "value": "full",
+      "count": 76
+     },
+     {
+      "value": "8",
+      "count": 48
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 158
+     },
+     {
+      "value": "#e5e7eb",
+      "count": 100
+     },
+     {
+      "value": "#ced4da",
+      "count": 18
+     },
+     {
+      "value": "#ffffff",
+      "count": 17
+     },
+     {
+      "value": "#495057",
+      "count": 9
+     },
+     {
+      "value": "#e9ecef",
+      "count": 3
+     },
+     {
+      "value": "#394c44",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 110
+     },
+     {
+      "value": "14",
+      "count": 41
+     },
+     {
+      "value": "13",
+      "count": 8
+     },
+     {
+      "value": "20",
+      "count": 8
+     },
+     {
+      "value": "48",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 143
+     },
+     {
+      "value": "600",
+      "count": 17
+     },
+     {
+      "value": "500",
+      "count": 8
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px 0px, rgba(0, 0, 0, 0.06) 0px 2px 4px 0px",
+      "count": 8
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "buloRounded"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 5149
+     },
+     {
+      "value": "-1",
+      "count": 332
+     },
+     {
+      "value": "8",
+      "count": 102
+     },
+     {
+      "value": "4",
+      "count": 86
+     },
+     {
+      "value": "12",
+      "count": 40
+     },
+     {
+      "value": "16",
+      "count": 38
+     },
+     {
+      "value": "2",
+      "count": 32
+     },
+     {
+      "value": "-4",
+      "count": 8
+     },
+     {
+      "value": "1.5",
+      "count": 8
+     },
+     {
+      "value": "60",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 2708
+     },
+     {
+      "value": "full",
+      "count": 68
+     },
+     {
+      "value": "8",
+      "count": 48
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 140
+     },
+     {
+      "value": "#e5e7eb",
+      "count": 100
+     },
+     {
+      "value": "#ced4da",
+      "count": 18
+     },
+     {
+      "value": "#ffffff",
+      "count": 17
+     },
+     {
+      "value": "#495057",
+      "count": 8
+     },
+     {
+      "value": "#394c44",
+      "count": 1
+     },
+     {
+      "value": "#e9ecef",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 92
+     },
+     {
+      "value": "14",
+      "count": 40
+     },
+     {
+      "value": "13",
+      "count": 8
+     },
+     {
+      "value": "20",
+      "count": 8
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 124
+     },
+     {
+      "value": "600",
+      "count": 17
+     },
+     {
+      "value": "500",
+      "count": 8
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px 0px, rgba(0, 0, 0, 0.06) 0px 2px 4px 0px",
+      "count": 8
+     }
+    ]
+   }
+  }
+ ]
+}

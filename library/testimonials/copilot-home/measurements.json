@@ -1,0 +1,378 @@
+{
+ "url": "https://www.copilot.money/",
+ "measuredAt": "2026-12-15T06:57:19.371Z",
+ "section": "testimonials",
+ "measuredAs": "testimonials",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Matter",
+    "JetBrains Mono (fallback drawn)"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 3632
+     },
+     {
+      "value": "12",
+      "count": 66
+     },
+     {
+      "value": "8",
+      "count": 64
+     },
+     {
+      "value": "24",
+      "count": 44
+     },
+     {
+      "value": "-1",
+      "count": 32
+     },
+     {
+      "value": "18",
+      "count": 32
+     },
+     {
+      "value": "20",
+      "count": 18
+     },
+     {
+      "value": "22",
+      "count": 16
+     },
+     {
+      "value": "16",
+      "count": 9
+     },
+     {
+      "value": "64",
+      "count": 8
+     },
+     {
+      "value": "32",
+      "count": 6
+     },
+     {
+      "value": "40",
+      "count": 4
+     },
+     {
+      "value": "-40",
+      "count": 4
+     },
+     {
+      "value": "-32",
+      "count": 4
+     },
+     {
+      "value": "2.88",
+      "count": 2
+     },
+     {
+      "value": "128",
+      "count": 1
+     },
+     {
+      "value": "7.68",
+      "count": 1
+     },
+     {
+      "value": "-68",
+      "count": 1
+     },
+     {
+      "value": "14",
+      "count": 1
+     },
+     {
+      "value": "72",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 1812
+     },
+     {
+      "value": "24",
+      "count": 68
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#143352",
+      "count": 95
+     },
+     {
+      "value": "#143452",
+      "count": 69
+     },
+     {
+      "value": "#143353",
+      "count": 65
+     },
+     {
+      "value": "#ffffff",
+      "count": 7
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "11",
+      "count": 96
+     },
+     {
+      "value": "48",
+      "count": 68
+     },
+     {
+      "value": "16",
+      "count": 66
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "430",
+      "count": 96
+     },
+     {
+      "value": "600",
+      "count": 68
+     },
+     {
+      "value": "500",
+      "count": 68
+     }
+    ],
+    "gradient": [
+     {
+      "value": "repeating-linear-gradient(90deg, rgba(20, 51, 82, 0.12) 0px, rgba(20, 51, 82, 0.12) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0",
+      "count": 32
+     },
+     {
+      "value": "linear-gradient(151.38deg, rgb(255, 255, 255) 17.847%, rgba(255, 255, 255, 0.7) 82.153%)",
+      "count": 16
+     },
+     {
+      "value": "linear-gradient(rgb(251, 202, 88), rgb(244, 180, 58))",
+      "count": 5
+     },
+     {
+      "value": "linear-gradient(164.25deg, rgba(255, 255, 255, 0.12) 17.847%, rgba(255, 255, 255, 0.082) 82.153%)",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(67, 124, 239, 0.12) 0px 0px 0px 0.5px, rgba(67, 124, 239, 0.07) 0px 1px 3px 0px, rgba(67, 124, 239, 0.04) 0px 4px 12px 0px, rgba(67, 124, 239, 0.05) 0px 24px 80px 0px, rgba(255, 255, 255, 0.03) 1.5px 1.5px 8px 0px inset, rgba(0, 0, 0, 0.02) -1.5px -1.5px 6px 0px inset",
+      "count": 16
+     },
+     {
+      "value": "rgba(128, 128, 128, 0.06) 0px 1px 3px 0px, rgba(128, 128, 128, 0.03) 0px 4px 12px 0px, rgba(128, 128, 128, 0.04) 0px 24px 80px 0px, rgba(255, 255, 255, 0.03) 1.5px 1.5px 8px 0px inset, rgba(0, 0, 0, 0.02) -1.5px -1.5px 6px 0px inset",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Matter",
+    "JetBrains Mono (fallback drawn)"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 1499
+     },
+     {
+      "value": "12",
+      "count": 17
+     },
+     {
+      "value": "8",
+      "count": 16
+     },
+     {
+      "value": "24",
+      "count": 13
+     },
+     {
+      "value": "18",
+      "count": 6
+     },
+     {
+      "value": "-1",
+      "count": 6
+     },
+     {
+      "value": "10",
+      "count": 3
+     },
+     {
+      "value": "20",
+      "count": 3
+     },
+     {
+      "value": "22",
+      "count": 3
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "1.8",
+      "count": 2
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "80",
+      "count": 1
+     },
+     {
+      "value": "4.8",
+      "count": 1
+     },
+     {
+      "value": "48",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 748
+     },
+     {
+      "value": "24",
+      "count": 16
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#143352",
+      "count": 69
+     },
+     {
+      "value": "#143452",
+      "count": 17
+     },
+     {
+      "value": "#143353",
+      "count": 13
+     },
+     {
+      "value": "#ffffff",
+      "count": 7
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "30",
+      "count": 68
+     },
+     {
+      "value": "11",
+      "count": 18
+     },
+     {
+      "value": "16",
+      "count": 12
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "17",
+      "count": 1
+     },
+     {
+      "value": "15",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 68
+     },
+     {
+      "value": "430",
+      "count": 18
+     },
+     {
+      "value": "500",
+      "count": 16
+     }
+    ],
+    "gradient": [
+     {
+      "value": "repeating-linear-gradient(90deg, rgba(20, 51, 82, 0.12) 0px, rgba(20, 51, 82, 0.12) 2px, rgba(0, 0, 0, 0) 2px, rgba(0, 0",
+      "count": 6
+     },
+     {
+      "value": "linear-gradient(rgb(251, 202, 88), rgb(244, 180, 58))",
+      "count": 5
+     },
+     {
+      "value": "linear-gradient(151.38deg, rgb(255, 255, 255) 17.847%, rgb(250, 252, 255) 82.153%)",
+      "count": 3
+     },
+     {
+      "value": "linear-gradient(164.25deg, rgba(255, 255, 255, 0.12) 17.847%, rgba(255, 255, 255, 0.082) 82.153%)",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(67, 124, 239, 0.12) 0px 0px 0px 0.5px, rgba(67, 124, 239, 0.07) 0px 1px 3px 0px, rgba(67, 124, 239, 0.04) 0px 4px 12px 0px, rgba(67, 124, 239, 0.05) 0px 24px 80px 0px, rgba(255, 255, 255, 0.03) 1.5px 1.5px 8px 0px inset, rgba(0, 0, 0, 0.02) -1.5px -1.5px 6px 0px inset",
+      "count": 3
+     },
+     {
+      "value": "rgba(128, 128, 128, 0.06) 0px 1px 3px 0px, rgba(128, 128, 128, 0.03) 0px 4px 12px 0px, rgba(128, 128, 128, 0.04) 0px 24px 80px 0px, rgba(255, 255, 255, 0.03) 1.5px 1.5px 8px 0px inset, rgba(0, 0, 0, 0.02) -1.5px -1.5px 6px 0px inset",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}
