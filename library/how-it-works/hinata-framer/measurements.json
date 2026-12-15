@@ -1,0 +1,340 @@
+{
+ "url": "https://faithful-state-525591.framer.app/",
+ "measuredAt": "2026-12-15T16:50:18.900Z",
+ "section": "how-it-works",
+ "measuredAs": "how-it-works",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Zen Kaku Gothic New",
+    "Shippori Mincho",
+    "JetBrains Mono"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#525a56",
+      "count": 14
+     },
+     {
+      "value": "#19211e",
+      "count": 12
+     },
+     {
+      "value": "#f8f3ec",
+      "count": 7
+     },
+     {
+      "value": "#ac5531",
+      "count": 4
+     },
+     {
+      "value": "#efe8de",
+      "count": 2
+     },
+     {
+      "value": "#d3cdc4",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1049
+     },
+     {
+      "value": "18",
+      "count": 20
+     },
+     {
+      "value": "6",
+      "count": 15
+     },
+     {
+      "value": "24",
+      "count": 14
+     },
+     {
+      "value": "22",
+      "count": 12
+     },
+     {
+      "value": "4",
+      "count": 6
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "1",
+      "count": 4
+     },
+     {
+      "value": "72",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 2
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "28",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 520
+     },
+     {
+      "value": "2",
+      "count": 8
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 12
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "28",
+      "count": 3
+     },
+     {
+      "value": "15",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "52",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "13",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 20
+     },
+     {
+      "value": "700",
+      "count": 9
+     },
+     {
+      "value": "500",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgb(211, 205, 196) 0px 1px 0px 0px, rgba(25, 33, 30, 0.28) 0px 18px 40px -24px",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Zen Kaku Gothic New",
+    "Shippori Mincho",
+    "JetBrains Mono"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#525a56",
+      "count": 14
+     },
+     {
+      "value": "#19211e",
+      "count": 12
+     },
+     {
+      "value": "#f8f3ec",
+      "count": 7
+     },
+     {
+      "value": "#ac5531",
+      "count": 4
+     },
+     {
+      "value": "#efe8de",
+      "count": 2
+     },
+     {
+      "value": "#d3cdc4",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1049
+     },
+     {
+      "value": "18",
+      "count": 20
+     },
+     {
+      "value": "6",
+      "count": 15
+     },
+     {
+      "value": "24",
+      "count": 14
+     },
+     {
+      "value": "22",
+      "count": 12
+     },
+     {
+      "value": "4",
+      "count": 6
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "1",
+      "count": 4
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 2
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "28",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 520
+     },
+     {
+      "value": "2",
+      "count": 8
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 12
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "28",
+      "count": 3
+     },
+     {
+      "value": "15",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "13",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 20
+     },
+     {
+      "value": "700",
+      "count": 9
+     },
+     {
+      "value": "500",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgb(211, 205, 196) 0px 1px 0px 0px, rgba(25, 33, 30, 0.28) 0px 18px 40px -24px",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

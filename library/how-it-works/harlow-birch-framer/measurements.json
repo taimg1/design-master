@@ -1,0 +1,252 @@
+{
+ "url": "https://harlow-template.framer.website/",
+ "measuredAt": "2026-12-15T16:50:18.900Z",
+ "section": "how-it-works",
+ "measuredAs": "how-it-works",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "IBM Plex Mono",
+    "Inter Display",
+    "Inter"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 10
+     },
+     {
+      "value": "#b9b3ac",
+      "count": 9
+     },
+     {
+      "value": "#171513",
+      "count": 5
+     },
+     {
+      "value": "#f2b35f",
+      "count": 3
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 632
+     },
+     {
+      "value": "8",
+      "count": 16
+     },
+     {
+      "value": "24",
+      "count": 14
+     },
+     {
+      "value": "12",
+      "count": 14
+     },
+     {
+      "value": "48",
+      "count": 8
+     },
+     {
+      "value": "6",
+      "count": 8
+     },
+     {
+      "value": "152",
+      "count": 2
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "18",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 280
+     },
+     {
+      "value": "full",
+      "count": 32
+     },
+     {
+      "value": "12",
+      "count": 12
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "15",
+      "count": 8
+     },
+     {
+      "value": "22",
+      "count": 5
+     },
+     {
+      "value": "18",
+      "count": 4
+     },
+     {
+      "value": "13",
+      "count": 1
+     },
+     {
+      "value": "52",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 13
+     },
+     {
+      "value": "400",
+      "count": 5
+     },
+     {
+      "value": "500",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "IBM Plex Mono",
+    "Inter Display",
+    "Inter"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 10
+     },
+     {
+      "value": "#b9b3ac",
+      "count": 9
+     },
+     {
+      "value": "#171513",
+      "count": 5
+     },
+     {
+      "value": "#f2b35f",
+      "count": 3
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 632
+     },
+     {
+      "value": "8",
+      "count": 16
+     },
+     {
+      "value": "24",
+      "count": 14
+     },
+     {
+      "value": "12",
+      "count": 14
+     },
+     {
+      "value": "6",
+      "count": 8
+     },
+     {
+      "value": "48",
+      "count": 6
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "18",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 280
+     },
+     {
+      "value": "full",
+      "count": 32
+     },
+     {
+      "value": "12",
+      "count": 12
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "15",
+      "count": 8
+     },
+     {
+      "value": "17",
+      "count": 5
+     },
+     {
+      "value": "18",
+      "count": 4
+     },
+     {
+      "value": "13",
+      "count": 1
+     },
+     {
+      "value": "30",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 13
+     },
+     {
+      "value": "400",
+      "count": 5
+     },
+     {
+      "value": "500",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ]
+}

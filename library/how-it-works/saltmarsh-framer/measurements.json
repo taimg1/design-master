@@ -1,0 +1,204 @@
+{
+ "url": "https://rare-fern-735740.framer.app/",
+ "measuredAt": "2026-12-15T16:50:02.225Z",
+ "section": "how-it-works",
+ "measuredAs": "how-it-works",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "DM Sans",
+    "DM Serif Display",
+    "Fraunces Variable"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#176579",
+      "count": 4
+     },
+     {
+      "value": "#18343d",
+      "count": 4
+     },
+     {
+      "value": "#52666c",
+      "count": 4
+     },
+     {
+      "value": "#fffefb",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 275
+     },
+     {
+      "value": "12",
+      "count": 6
+     },
+     {
+      "value": "24",
+      "count": 3
+     },
+     {
+      "value": "96",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 2
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 140
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "44",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 12
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "DM Sans",
+    "DM Serif Display",
+    "Fraunces Variable"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#176579",
+      "count": 4
+     },
+     {
+      "value": "#18343d",
+      "count": 4
+     },
+     {
+      "value": "#52666c",
+      "count": 4
+     },
+     {
+      "value": "#fffefb",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 275
+     },
+     {
+      "value": "12",
+      "count": 6
+     },
+     {
+      "value": "24",
+      "count": 3
+     },
+     {
+      "value": "60",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 2
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 140
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "44",
+      "count": 3
+     },
+     {
+      "value": "18.75",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 1
+     },
+     {
+      "value": "34.375",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 12
+     }
+    ]
+   }
+  }
+ ]
+}

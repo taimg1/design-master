@@ -1,0 +1,258 @@
+{
+ "url": "https://magical-baguette-800006.framer.app/",
+ "measuredAt": "2026-12-15T16:51:15.736Z",
+ "section": "locations",
+ "measuredAs": "locations",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Newsreader",
+    "Karla"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#1f262b",
+      "count": 5
+     },
+     {
+      "value": "#5e6468",
+      "count": 3
+     },
+     {
+      "value": "#b0532f",
+      "count": 3
+     },
+     {
+      "value": "#fcfbf7",
+      "count": 1
+     },
+     {
+      "value": "#1f3d4d",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 424
+     },
+     {
+      "value": "10",
+      "count": 8
+     },
+     {
+      "value": "26",
+      "count": 6
+     },
+     {
+      "value": "36",
+      "count": 6
+     },
+     {
+      "value": "8",
+      "count": 6
+     },
+     {
+      "value": "40",
+      "count": 4
+     },
+     {
+      "value": "104",
+      "count": 2
+     },
+     {
+      "value": "17",
+      "count": 2
+     },
+     {
+      "value": "28",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 176
+     },
+     {
+      "value": "4",
+      "count": 36
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "26",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "21",
+      "count": 1
+     },
+     {
+      "value": "50",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 5
+     },
+     {
+      "value": "700",
+      "count": 4
+     },
+     {
+      "value": "500",
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Newsreader",
+    "Karla"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#1f262b",
+      "count": 5
+     },
+     {
+      "value": "#5e6468",
+      "count": 3
+     },
+     {
+      "value": "#b0532f",
+      "count": 3
+     },
+     {
+      "value": "#fcfbf7",
+      "count": 1
+     },
+     {
+      "value": "#1f3d4d",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 424
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "10",
+      "count": 8
+     },
+     {
+      "value": "22",
+      "count": 6
+     },
+     {
+      "value": "8",
+      "count": 6
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "17",
+      "count": 2
+     },
+     {
+      "value": "28",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 176
+     },
+     {
+      "value": "4",
+      "count": 36
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "22",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "19",
+      "count": 1
+     },
+     {
+      "value": "34",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 5
+     },
+     {
+      "value": "700",
+      "count": 4
+     },
+     {
+      "value": "500",
+      "count": 3
+     }
+    ]
+   }
+  }
+ ]
+}
