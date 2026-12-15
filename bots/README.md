@@ -38,3 +38,15 @@ It acts only when the session's cwd is `~/.orca/bots/critic` and prints only den
 keeps agy's own permission flow (an `ask` answer would make headless agy refuse every tool). It denies edits outside `/tmp` and Orca's chat scratch, merging/closing PRs, approving or requesting changes,
 `gh api`, commits and pushes, bot and automation changes, servers, secrets and personal memory servers. Decisions are
 logged to `~/.orca/bots/critic/memory/guard.log`. If the script fails, agy lets the call through (fail open).
+
+## Bot-specific MCP servers
+
+Added with `orca bot tools add <url> --name <name> --bot <bot>` and signed in by the owner (`orca bot tools connect`).
+
+| Bot | Server | URL | Account | What it gives |
+|---|---|---|---|---|
+| librarian | `curated` | https://curated.design/api/mcp/ | free (owner) | `search_sections`, `search_sites`, `get_section`, `get_site`, `get_design_system`, `list_facets`, `plan_page`; free sections open, 2 free unlocks for locked ones, Pro ($9/mo) opens all |
+| librarian | `shryftoriz` | https://shryftoriz.online/api/mcp | free (owner) | nothing on a free account: font search needs Premium. Fonts are verified per glyph instead (see `dm-style-proposal`) |
+
+Checked 2026-12-15 by a live call from the librarian: curated search works (results skew to SaaS; few mobility hits),
+shryftoriz answers only with its Premium notice.
