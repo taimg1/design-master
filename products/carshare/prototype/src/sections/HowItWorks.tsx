@@ -19,7 +19,7 @@ export function HowItWorks() {
             loading="lazy"
             width={900}
             height={1200}
-            className="size-full object-cover"
+            className="size-full object-cover object-bottom desktop:object-center"
           />
         </div>
 

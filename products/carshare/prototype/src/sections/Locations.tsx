@@ -4,6 +4,8 @@ import { Icon } from '../components/Icon';
 import { CITIES, TOTAL_CARS, type City } from '../data/cities';
 import { formatNumber } from '../lib/format';
 
+const weekend = (city: City) => city.freeThisWeekend > 0 ? `${city.freeThisWeekend} вільні на вихідні` : 'Усі зайняті на вихідні';
+
 function CityTile({ city, wide, onPick }: { city: City; wide?: boolean; onPick: (id: string) => void }) {
   return (
     <li className={cx(wide && 'tablet:col-span-2')}>
@@ -15,15 +17,16 @@ function CityTile({ city, wide, onPick }: { city: City; wide?: boolean; onPick: 
       >
         <span data-component="image" className={cx(
           'relative size-64 shrink-0 overflow-hidden rounded-sm bg-surface-alt tablet:size-auto tablet:rounded-lg',
-          // The wide tile's photo fills whatever height the row's 4:3 tiles give it, so all photos in a row end on one line.
-          wide ? 'tablet:aspect-4/3 desktop:aspect-auto desktop:flex-1' : 'tablet:aspect-4/3',
+          // Tablet: the wide tile spans both columns at 8:3, about as tall as the 4:3 tiles under it.
+          // Desktop: its photo fills whatever height the row's 4:3 tiles give it, so all photos in a row end on one line.
+          wide ? 'tablet:aspect-8/3 desktop:aspect-auto desktop:flex-1' : 'tablet:aspect-4/3',
         )}>
           <img src={city.photo} alt={city.alt} loading="lazy" className="absolute inset-0 size-full object-cover" />
           <span data-component="tag" className={cx(
             'absolute top-16 left-16 hidden rounded-full px-12 py-4 text-xs tablet:inline',
             city.freeThisWeekend > 0 ? 'bg-surface text-text' : 'bg-surface-alt text-text-muted',
           )}>
-            {city.freeThisWeekend > 0 ? `${city.freeThisWeekend} вільні на вихідні` : 'Усі зайняті на вихідні'}
+            {weekend(city)}
           </span>
         </span>
         <span className="flex flex-1 items-center justify-between gap-12 tablet:flex-none">
@@ -31,6 +34,10 @@ function CityTile({ city, wide, onPick }: { city: City; wide?: boolean; onPick: 
             <span className="font-heading text-xl font-medium underline-offset-4 group-hover:underline">{city.name}</span>
             <span className="text-sm text-text-muted">
               {city.cars} авто · від {formatNumber(city.fromPrice)} грн / доба
+            </span>
+            {/* Phones have no photo pill: weekend availability goes in the row itself. */}
+            <span className={cx('text-sm tablet:hidden', city.freeThisWeekend > 0 ? 'text-text' : 'text-text-muted')}>
+              {weekend(city)}
             </span>
           </span>
           <Icon as={ChevronRight} className="shrink-0 tablet:hidden" />

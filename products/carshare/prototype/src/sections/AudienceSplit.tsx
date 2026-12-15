@@ -1,4 +1,4 @@
-import { Check } from 'lucide-react';
+import { Check, ChevronDown } from 'lucide-react';
 import { useId, useState } from 'react';
 import { ButtonLink } from '../components/Button';
 import { Icon } from '../components/Icon';
@@ -62,16 +62,18 @@ function EarningsEstimate() {
 
   return (
     <div className="flex flex-col gap-16 border-t border-text-inverse pt-24">
-      <label className="flex flex-col gap-8">
+      <label className="relative flex flex-col gap-8">
         <span className="text-sm">Ваше авто</span>
         <select
           data-component="select"
           value={carClass}
           onChange={e => setCarClass(e.target.value)}
-          className="w-full min-w-0 cursor-pointer rounded-full border border-text-inverse bg-surface-inverse px-16 py-12 text-base text-text-inverse focus-visible:outline-text-inverse"
+          className="w-full min-w-0 cursor-pointer appearance-none rounded-full border border-text-inverse bg-surface-inverse py-12 pr-40 pl-16 text-base text-text-inverse focus-visible:outline-text-inverse"
         >
           {CAR_CLASSES.map(c => <option key={c.id} value={c.id}>{c.label}</option>)}
         </select>
+        {/* The same trailing chevron as every other select on the page. */}
+        <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-16 bottom-16" />
       </label>
       <label className="flex flex-col gap-8" htmlFor={`${id}-days`}>
         <span className="flex justify-between gap-12 text-sm">
@@ -85,7 +87,7 @@ function EarningsEstimate() {
           max={20}
           value={days}
           onChange={e => setDays(Number(e.target.value))}
-          className="w-full cursor-pointer rounded-sm py-12 accent-surface focus-visible:outline-text-inverse"
+          className="w-full cursor-pointer rounded-sm py-16 accent-surface focus-visible:outline-text-inverse"
         />
       </label>
       <p aria-live="polite" className="flex flex-col gap-4">
@@ -108,7 +110,7 @@ export function AudienceSplit() {
           <article data-component="card" className="flex flex-col justify-between gap-40 rounded-lg border border-border bg-surface p-24 tablet:p-40 desktop:col-span-7">
             <div className="flex flex-col gap-24">
               <p className="text-sm font-semibold text-accent">Орендарям</p>
-              <h3 className="max-w-text text-2xl tablet:text-3xl">Авто на день, вихідні чи тиждень — у сусідів</h3>
+              <h3 className="max-w-text text-xl tablet:text-2xl">Авто на день, вихідні чи тиждень — у сусідів</h3>
               <Facts items={[
                 'Від 700 грн за добу, страховка вже в ціні',
                 '186 авто в семи містах — без офісів прокату й черг',
@@ -125,7 +127,7 @@ export function AudienceSplit() {
           <article data-component="card" className="flex flex-col justify-between gap-40 rounded-lg bg-surface-inverse p-24 text-text-inverse tablet:p-40 desktop:col-span-5">
             <div className="flex flex-col gap-24">
               <p className="text-sm font-semibold">Власникам</p>
-              <h3 className="max-w-text text-2xl">Заробляйте, поки авто стоїть</h3>
+              <h3 className="max-w-text text-xl tablet:text-2xl">Заробляйте, поки авто стоїть</h3>
               <Facts items={[
                 'Ви самі ставите ціну й вільні дні',
                 'Кожна поїздка застрахована до 500 000 грн',
