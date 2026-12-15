@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """PreToolUse guard for the critic bot on Antigravity, which ignores Claude's settings.json deny lists.
 Registered globally in ~/.gemini/config/hooks.json (agy does not load hooks from the bot folder), so it acts only
-when the session's cwd is the critic's folder; everywhere else it answers "ask", which keeps agy's default behaviour.
-Reads {"toolCall": {"name": ..., "args": {...}}, "cwd": ...} on stdin, prints {"decision": "ask"|"deny", "reason": ...}.
+when the session's cwd is the critic's folder. It prints only a deny; for everything else it prints nothing, which
+keeps agy's own permission flow. (Answering "ask" would make headless agy refuse every tool, since it cannot prompt.)
+Reads {"toolCall": {"name": ..., "args": {...}}, "cwd": ...} on stdin, prints {"decision": "deny", "reason": ...} or nothing.
 The critic reports and never changes anything outside /tmp; it cannot merge, approve, push, read secrets
 or use personal memory servers. Every decision is logged to ~/.orca/bots/critic/memory/guard.log."""
 import json, os, re, sys, time
@@ -11,7 +12,8 @@ CRITIC_HOME = os.path.realpath(os.path.expanduser("~/.orca/bots/critic"))
 
 
 def out(decision, reason=""):
-    print(json.dumps({"decision": decision, "reason": reason}))
+    if decision == "deny":
+        print(json.dumps({"decision": "deny", "reason": reason}))
     try:
         with open(os.path.expanduser("~/.orca/bots/critic/memory/guard.log"), "a") as f:
             f.write(f"{time.strftime('%Y-%m-%dT%H:%M:%S')} {decision} {name} {reason} {json.dumps(args)[:300]}\n")
@@ -22,11 +24,9 @@ def out(decision, reason=""):
 try:
     payload = json.load(sys.stdin)
 except Exception:
-    print(json.dumps({"decision": "ask"}))
     sys.exit(0)
 cwd = os.path.realpath(str(payload.get("cwd") or ""))
 if not (cwd == CRITIC_HOME or cwd.startswith(CRITIC_HOME + os.sep)):
-    print(json.dumps({"decision": "ask"}))
     sys.exit(0)
 call = payload.get("toolCall", {}) or {}
 name = str(call.get("name", ""))
