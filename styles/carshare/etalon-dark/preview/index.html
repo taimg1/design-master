@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поруч — carshare/etalon-dark preview</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400..500&display=swap">
+<style>
+@font-face{font-family:'Fixel';src:url('https://cdn.jsdelivr.net/gh/MacPaw/Fixel@main/fonts/variable/FixelVariable.ttf') format('truetype');font-weight:100 900;font-display:swap}
+:root{
+ color-scheme:dark;
+ --bg:oklch(0.182 0.004 264.5);--surface:oklch(0.226 0.004 264.5);--surface-alt:oklch(0.309 0.002 247.9);--surface-inverse:oklch(0.948 0.008 286.2);
+ --text:oklch(0.948 0.008 286.2);--text-muted:oklch(0.693 0 0);--text-inverse:oklch(0.182 0.004 264.5);
+ --border:oklch(0.309 0.002 247.9);--border-strong:oklch(0.527 0.002 247.9);--accent:oklch(0.766 0.103 262.1);--accent-hover:oklch(0.821 0.078 263.0);
+ --on-accent:oklch(0.182 0.004 264.5);--focus:oklch(0.766 0.103 262.1);--danger:oklch(0.700 0.191 23.4);--success:oklch(0.785 0.140 159.7);
+ --f-xs:12px;--f-sm:14px;--f-base:16px;--f-lg:18px;--f-xl:24px;--f-2xl:32px;--f-3xl:48px;--f-4xl:64px;
+ --lh-xs:1.4;--lh-sm:1.45;--lh-base:1.55;--lh-lg:1.45;--lh-xl:1.25;--lh-2xl:1.15;--lh-3xl:1.05;--lh-4xl:1.0;
+ --w-regular:400;--w-medium:500;
+ --s-4:4px;--s-8:8px;--s-12:12px;--s-16:16px;--s-20:20px;--s-24:24px;--s-32:32px;--s-48:48px;--s-64:64px;--s-96:96px;--s-128:128px;
+ --r-sm:4px;--r-md:8px;--r-lg:12px;--r-full:9999px;
+ --font:'Fixel', sans-serif;--mono:'Geist Mono', monospace;--track-display:-0.02em;
+ --dur-fast:150ms;--dur-base:250ms;--dur-panel-in:300ms;--dur-panel-out:500ms;--dur-reveal:670ms;--stagger:150ms;
+ --ease-out:cubic-bezier(0.2, 0, 0, 1);--ease-reveal:cubic-bezier(0.28, 1.1, 0.74, 1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font);font-size:var(--f-base);line-height:var(--lh-base);font-weight:var(--w-regular);color:var(--text);background:var(--bg)}
+button,input{font:inherit;color:inherit;background:transparent;border:0}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.page{width:min(1200px,100% - 2 * var(--s-48));margin-inline:auto}
+h1,h2,h3{font-weight:var(--w-medium);letter-spacing:var(--track-display)}
+.muted{color:var(--text-muted)}
+.mono{font-family:var(--mono)}
+.eyebrow{font-family:var(--mono);font-size:var(--f-xs);line-height:var(--lh-xs);color:var(--text-muted);text-transform:uppercase}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-8);min-height:48px;padding:var(--s-12) var(--s-24);border-radius:var(--r-full);border:1px solid transparent;font-size:var(--f-base);font-weight:var(--w-medium);line-height:var(--lh-base);cursor:pointer;white-space:nowrap;
+ transition:background-color var(--dur-fast) var(--ease-out),color var(--dur-fast) var(--ease-out),border-color var(--dur-fast) var(--ease-out),transform var(--dur-fast) var(--ease-out)}
+.btn-sm{min-height:40px;padding:var(--s-8) var(--s-16);font-size:var(--f-sm)}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover,.btn-primary.is-hover{background:var(--accent-hover)}
+.btn-secondary{background:var(--surface-inverse);color:var(--text-inverse)}
+.btn-secondary:hover,.btn-secondary.is-hover{background:var(--text-muted)}
+.btn-ghost{color:var(--text);border-color:var(--border-strong)}
+.btn-ghost:hover,.btn-ghost.is-hover{background:var(--surface-alt);border-color:var(--surface-alt)}
+.btn:active,.btn.is-active{transform:scale(0.97)}
+.btn.is-focus{outline:2px solid var(--focus);outline-offset:2px}
+.btn:disabled{background:var(--surface-alt);color:var(--text-muted);border-color:var(--surface-alt);cursor:not-allowed;transform:none}
+.spin{width:16px;height:16px;border-radius:var(--r-full);border:2px solid currentColor;border-right-color:transparent;animation:spin 800ms linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arrow{display:inline-flex;gap:var(--s-8);align-items:center;font-weight:var(--w-medium)}
+.arrow span{transition:transform var(--dur-fast) var(--ease-out)}
+.arrow:hover span{transform:translateX(4px)}
+
+/* top: nav floats over the full-bleed hero */
+.top{position:relative}
+.nav{position:absolute;inset:0 0 auto 0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:var(--s-24);padding:var(--s-24) var(--s-48)}
+.logo{font-size:var(--f-xl);line-height:var(--lh-xl);font-weight:var(--w-medium);letter-spacing:var(--track-display)}
+.links{display:flex;gap:var(--s-32);font-size:var(--f-sm)}
+.links a{padding-block:var(--s-4);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:6px;transition:text-decoration-color var(--dur-fast) var(--ease-out)}
+.links a:hover,.links a[aria-current]{text-decoration-color:currentColor}
+.nav .actions{display:flex;gap:var(--s-12);align-items:center}
+.nav .menu{display:none}
+
+/* hero: Polestar full-bleed photo + two-tone headline, Mercury CTA row and bottom strip */
+.hero{position:relative;height:760px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.hero picture{position:absolute;inset:0}
+.hero picture img{object-position:30% 70%}
+.hero .scrim{position:absolute;inset:0;background:var(--bg);opacity:.62}
+.hero-copy{position:relative;padding:var(--s-128) var(--s-48) 0;display:flex;flex-direction:column;gap:var(--s-24);max-width:880px}
+.hero h1{font-size:var(--f-4xl);line-height:var(--lh-4xl)}
+.hero h1 span{color:var(--text-muted)}
+.hero .lead{font-size:var(--f-lg);line-height:var(--lh-lg);max-width:480px}
+.cta-row{display:flex;gap:var(--s-12);align-items:center;flex-wrap:wrap}
+.search{display:flex;align-items:center;gap:var(--s-4);padding:var(--s-4);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-full)}
+.search label{display:flex;flex-direction:column;padding:var(--s-4) var(--s-20);border-radius:var(--r-full);font-size:var(--f-xs);line-height:var(--lh-xs);color:var(--text-muted);transition:background-color var(--dur-fast) var(--ease-out)}
+.search label:hover{background:var(--surface-alt)}
+.search label + label{border-left:1px solid var(--border)}
+.search input{width:168px;font-size:var(--f-base);line-height:var(--lh-base);color:var(--text);outline:0}
+.strip{position:relative;margin:0 var(--s-48) var(--s-24);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-24);padding:var(--s-16) var(--s-24);background:var(--surface);border-radius:var(--r-md);font-size:var(--f-sm);line-height:var(--lh-sm)}
+.strip b{font-weight:var(--w-medium)}
+
+/* catalog: Polestar hairline grid, links not buttons */
+.section{padding-top:var(--s-128)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:var(--s-24);margin-bottom:var(--s-48)}
+.section-head h2{font-size:var(--f-3xl);line-height:var(--lh-3xl)}
+.section-head p{margin-top:var(--s-12);color:var(--text-muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--border);border-left:1px solid var(--border)}
+.car{display:flex;flex-direction:column;gap:var(--s-16);padding:var(--s-24);border-right:1px solid var(--border);border-bottom:1px solid var(--border);transition:background-color var(--dur-base) var(--ease-out)}
+.car:hover{background:var(--surface)}
+.car h3{font-size:var(--f-xl);line-height:var(--lh-xl)}
+.car .price{font-family:var(--mono);font-size:var(--f-sm);line-height:var(--lh-sm);color:var(--text-muted)}
+.car .price b{color:var(--text);font-weight:var(--w-medium)}
+.car-img{position:relative;aspect-ratio:16/10;border-radius:var(--r-sm);overflow:hidden;background:var(--surface)}
+.badge{position:absolute;top:var(--s-12);left:var(--s-12);display:flex;gap:var(--s-8);align-items:center;padding:var(--s-4) var(--s-12);border-radius:var(--r-full);background:var(--bg);font-size:var(--f-xs);line-height:var(--lh-xs);font-weight:var(--w-medium)}
+.dot{width:8px;height:8px;border-radius:var(--r-full);background:var(--success)}
+.car .meta{font-size:var(--f-sm);line-height:var(--lh-sm);color:var(--text-muted)}
+.car .links-row{display:flex;gap:var(--s-24);font-size:var(--f-sm);line-height:var(--lh-sm)}
+
+/* how it works: Mercury accordion, panel cross-fades with blur */
+.how{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--s-64);align-items:start}
+.steps{list-style:none;border-top:1px solid var(--border)}
+.step{border-bottom:1px solid var(--border)}
+.step button{width:100%;display:grid;grid-template-columns:48px 1fr auto;gap:var(--s-16);align-items:baseline;padding-block:var(--s-24);text-align:left;cursor:pointer}
+.step .num{font-family:var(--mono);font-size:var(--f-sm);color:var(--text-muted)}
+.step h3{font-size:var(--f-xl);line-height:var(--lh-xl)}
+.step .plus{font-size:var(--f-xl);line-height:var(--lh-xl);color:var(--text-muted);transition:transform var(--dur-base) var(--ease-out)}
+.step[data-open="true"] .plus{transform:rotate(45deg)}
+.step .body{display:none;padding:0 0 var(--s-24) var(--s-64);color:var(--text-muted);max-width:480px}
+.step[data-open="true"] .body{display:block}
+.step[data-open="false"] h3{color:var(--text-muted)}
+.panel{position:relative;aspect-ratio:4/3;border-radius:var(--r-lg);overflow:hidden}
+.panel .tag{position:absolute;left:var(--s-16);bottom:var(--s-16);padding:var(--s-8) var(--s-12);border-radius:var(--r-md);background:var(--bg);font-family:var(--mono);font-size:var(--f-xs);line-height:var(--lh-xs)}
+
+/* system sheet */
+.sheet{padding-block:var(--s-128)}
+.sheet-block{display:grid;grid-template-columns:200px minmax(0,1fr);gap:var(--s-32);padding-block:var(--s-32);border-top:1px solid var(--border)}
+.sheet-block h3{font-size:var(--f-base);line-height:var(--lh-base)}
+.states{display:grid;grid-template-columns:88px repeat(6,auto);gap:var(--s-12);align-items:center;justify-content:start}
+.scale{display:flex;flex-direction:column;gap:var(--s-16)}
+.scale div{display:grid;grid-template-columns:160px minmax(0,1fr);gap:var(--s-24);align-items:baseline}
+.swatches{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s-16)}
+.sw{display:flex;flex-direction:column;gap:var(--s-8);font-size:var(--f-xs);line-height:var(--lh-xs)}
+.sw i{display:block;height:56px;border-radius:var(--r-sm);border:1px solid var(--border)}
+.sw b{font-weight:var(--w-medium)}
+.motion-row{display:flex;flex-wrap:wrap;gap:var(--s-16);align-items:center;font-size:var(--f-sm);line-height:var(--lh-sm);color:var(--text-muted)}
+
+@media (prefers-reduced-motion:no-preference){
+ .play .rv{animation:rv var(--dur-reveal) var(--ease-reveal) both;animation-delay:calc(var(--s-reveal-delay,150ms) + var(--i,0) * var(--stagger))}
+}
+@keyframes rv{from{opacity:0;transform:translateY(48px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@media (max-width:760px){
+ .page{width:calc(100% - 2 * var(--s-16))}
+ .nav{padding:var(--s-16)} .links,.nav .actions .btn-ghost{display:none} .nav .actions .btn-secondary:not(.menu){display:none} .nav .menu{display:inline-flex}
+ .hero{height:auto;min-height:760px}
+ .hero picture img{object-position:50% 50%}
+ .hero-copy{padding:var(--s-96) var(--s-16) 0;gap:var(--s-16)}
+ .hero h1{font-size:var(--f-2xl);line-height:var(--lh-2xl)}
+ .hero .lead{font-size:var(--f-base);line-height:var(--lh-base)}
+ .cta-row{flex-direction:column;align-items:stretch}
+ .search{flex-direction:column;align-items:stretch;border-radius:var(--r-lg);padding:var(--s-8)}
+ .search label{border-radius:var(--r-md);padding:var(--s-8) var(--s-12)} .search label + label{border-left:0;border-top:1px solid var(--border)}
+ .search input{width:100%}
+ .strip{margin:var(--s-24) var(--s-16) var(--s-16);grid-template-columns:1fr;gap:var(--s-8)}
+ .section{padding-top:var(--s-96)}
+ .section-head{flex-direction:column;align-items:flex-start;margin-bottom:var(--s-32)}
+ .section-head h2{font-size:var(--f-2xl);line-height:var(--lh-2xl)}
+ .grid{grid-template-columns:1fr}
+ .car{padding:var(--s-20)}
+ .how{grid-template-columns:1fr;gap:var(--s-24)} .panel{order:-1}
+ .step button{grid-template-columns:32px 1fr auto} .step h3{font-size:var(--f-lg);line-height:var(--lh-lg)} .step .body{padding-left:var(--s-48)}
+ .sheet{padding-block:var(--s-96)}
+ .sheet-block{grid-template-columns:1fr;gap:var(--s-16)}
+ .states{grid-template-columns:repeat(2,auto)} .states .hd{display:none} .states>.eyebrow{grid-column:1/-1;padding-top:var(--s-8)}
+ .scale div{grid-template-columns:1fr;gap:var(--s-4)}
+ .swatches{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="top">
+<nav class="nav" data-section="nav" aria-label="Головна навігація">
+  <a class="logo" data-component="logo" href="#">поруч</a>
+  <div class="links"><a data-component="nav-link" href="#how">Як це працює</a><a data-component="nav-link" href="#cars" aria-current="page">Авто</a><a data-component="nav-link" href="#">Власникам</a><a data-component="nav-link" href="#">Питання</a></div>
+  <div class="actions"><a class="btn btn-ghost btn-sm" data-component="button" href="#">Здати авто</a><a class="btn btn-secondary btn-sm" data-component="button" href="#">Увійти</a><button class="btn btn-secondary btn-sm menu" data-component="button" aria-expanded="false">Меню</button></div>
+</nav>
+<header class="hero" data-section="hero">
+  <picture data-component="image">
+    <source media="(max-width: 760px)" srcset="hero-lviv-octavia-night-portrait.webp">
+    <img src="hero-lviv-octavia-night.webp" alt="Škoda Octavia з львівськими номерами на вечірній вулиці">
+  </picture>
+  <div class="scrim"></div>
+  <div class="hero-copy">
+    <h1 class="rv">Авто сусіда.<br><span>Сьогодні ввечері, у вашому дворі.</span></h1>
+    <p class="lead rv" style="--i:1">Машини від власників у семи містах заходу України. Страховка вже в ціні.</p>
+    <div class="cta-row rv" style="--i:2">
+      <form class="search" data-component="search-bar" role="search" onsubmit="return false">
+        <label>Місто<input data-component="input" value="Львів" aria-label="Місто"></label>
+        <label>Коли<input data-component="date-picker" value="20–22 грудня" aria-label="Дати"></label>
+        <button class="btn btn-primary" data-component="button" type="submit">Знайти авто</button>
+      </form>
+      <a class="btn btn-ghost" data-component="button" href="#how">Як це працює</a>
+    </div>
+  </div>
+  <div class="strip">
+    <p><b>КАСКО в ціні.</b> <span class="muted">Без застав і доплат.</span></p>
+    <p><b>Перевірені власники.</b> <span class="muted">Документи перевіряємо самі.</span></p>
+    <p><b>Підтримка 24/7.</b> <span class="muted">Чат, дзвінок, евакуатор.</span></p>
+  </div>
+</header>
+</div>
+
+<div class="page">
+<section class="section" id="cars" data-section="catalog-grid">
+  <div class="section-head"><div><h2>Поруч із вами</h2><p>Ціни за добу, з КАСКО та підтримкою.</p></div><a class="arrow" data-component="link" href="#">Усі 214 авто <span aria-hidden="true">→</span></a></div>
+  <div class="grid">
+    <article class="car" data-component="item-card">
+      <h3>Škoda Octavia, 2019</h3>
+      <p class="price" data-component="price"><b>1 100 ₴</b> / доба · КАСКО</p>
+      <div class="car-img"><img data-component="image" src="car-octavia.webp" alt="Škoda Octavia на вечірній вулиці Львова" loading="lazy"><span class="badge" data-component="badge"><i class="dot"></i>Вільне зараз</span></div>
+      <p class="meta">Львів, Сихів · автомат · ★ 4,9 (23)</p>
+      <div class="links-row"><a class="arrow" data-component="link" href="#">Забронювати <span aria-hidden="true">→</span></a><a class="muted" data-component="link" href="#">Деталі</a></div>
+    </article>
+    <article class="car" data-component="item-card">
+      <h3>Audi A3 Sportback, 2012</h3>
+      <p class="price" data-component="price"><b>950 ₴</b> / доба · КАСКО</p>
+      <div class="car-img"><img data-component="image" src="car-audi-a3.webp" alt="Audi A3 Sportback з франківськими номерами" loading="lazy"></div>
+      <p class="meta">Івано-Франківськ · автомат · ★ 4,8 (37)</p>
+      <div class="links-row"><a class="arrow" data-component="link" href="#">Забронювати <span aria-hidden="true">→</span></a><a class="muted" data-component="link" href="#">Деталі</a></div>
+    </article>
+    <article class="car" data-component="item-card">
+      <h3>VW Golf Variant, 2016</h3>
+      <p class="price" data-component="price"><b>900 ₴</b> / доба · КАСКО</p>
+      <div class="car-img"><img data-component="image" src="car-golf-variant.webp" alt="Червоний Volkswagen Golf Variant" loading="lazy"><span class="badge" data-component="badge"><i class="dot"></i>Вільне зараз</span></div>
+      <p class="meta">Калуш · механіка · ★ 5,0 (11)</p>
+      <div class="links-row"><a class="arrow" data-component="link" href="#">Забронювати <span aria-hidden="true">→</span></a><a class="muted" data-component="link" href="#">Деталі</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="how" data-section="how-it-works">
+  <div class="section-head"><div><h2>Як це працює</h2></div></div>
+  <div class="how">
+    <ol class="steps">
+      <li class="step" data-component="step" data-open="true"><button data-component="accordion" aria-expanded="true"><span class="num">01</span><h3>Оберіть авто поруч</h3><span class="plus" aria-hidden="true">+</span></button><p class="body">Фото справжньої машини, точна адреса двору і ціна за добу з КАСКО. Фільтр за коробкою, місцями й пальним.</p></li>
+      <li class="step" data-component="step" data-open="false"><button data-component="accordion" aria-expanded="false"><span class="num">02</span><h3>Підтвердьте за 10 хвилин</h3><span class="plus" aria-hidden="true">+</span></button><p class="body">Посвідчення і селфі в застосунку; власник відповідає протягом години.</p></li>
+      <li class="step" data-component="step" data-open="false"><button data-component="accordion" aria-expanded="false"><span class="num">03</span><h3>Відкрийте телефоном</h3><span class="plus" aria-hidden="true">+</span></button><p class="body">Ключ у застосунку або зустріч із власником — як вам зручніше.</p></li>
+    </ol>
+    <div class="panel"><img data-component="image" src="city-lviv.webp" alt="Бруківка в старому Львові" loading="lazy"><span class="tag">Львів · 38 авто в радіусі 1 км</span></div>
+  </div>
+</section>
+
+<section class="sheet" data-section="content" aria-label="Система стилю">
+  <div class="section-head"><div><p class="eyebrow">carshare / etalon-dark</p><h2>Система</h2></div></div>
+  <div class="sheet-block">
+    <h3>Кнопки</h3>
+    <div class="states">
+      <span class="hd"></span><span class="eyebrow hd">Default</span><span class="eyebrow hd">Hover</span><span class="eyebrow hd">Focus</span><span class="eyebrow hd">Active</span><span class="eyebrow hd">Disabled</span><span class="eyebrow hd">Loading</span>
+      <span class="eyebrow">Primary</span>
+      <button class="btn btn-sm btn-primary" data-component="button">Знайти авто</button><button class="btn btn-sm btn-primary is-hover" data-component="button">Знайти авто</button><button class="btn btn-sm btn-primary is-focus" data-component="button">Знайти авто</button><button class="btn btn-sm btn-primary is-hover is-active" data-component="button">Знайти авто</button><button class="btn btn-sm btn-primary" data-component="button" disabled>Знайти авто</button><button class="btn btn-sm btn-primary" data-component="button" aria-busy="true"><i class="spin" aria-hidden="true"></i>Шукаємо</button>
+      <span class="eyebrow">Secondary</span>
+      <button class="btn btn-sm btn-secondary" data-component="button">Увійти</button><button class="btn btn-sm btn-secondary is-hover" data-component="button">Увійти</button><button class="btn btn-sm btn-secondary is-focus" data-component="button">Увійти</button><button class="btn btn-sm btn-secondary is-hover is-active" data-component="button">Увійти</button><button class="btn btn-sm btn-secondary" data-component="button" disabled>Увійти</button><button class="btn btn-sm btn-secondary" data-component="button" aria-busy="true"><i class="spin" aria-hidden="true"></i>Входимо</button>
+      <span class="eyebrow">Ghost</span>
+      <button class="btn btn-sm btn-ghost" data-component="button">Як це працює</button><button class="btn btn-sm btn-ghost is-hover" data-component="button">Як це працює</button><button class="btn btn-sm btn-ghost is-focus" data-component="button">Як це працює</button><button class="btn btn-sm btn-ghost is-hover is-active" data-component="button">Як це працює</button><button class="btn btn-sm btn-ghost" data-component="button" disabled>Як це працює</button><button class="btn btn-sm btn-ghost" data-component="button" aria-busy="true"><i class="spin" aria-hidden="true"></i>Чекаємо</button>
+    </div>
+  </div>
+  <div class="sheet-block">
+    <h3>Шрифт — Fixel</h3>
+    <div class="scale">
+      <div><span class="eyebrow">4xl 64 / 500</span><span style="font-size:var(--f-4xl);line-height:var(--lh-4xl);font-weight:var(--w-medium);letter-spacing:var(--track-display)">Їдьте ґречно</span></div>
+      <div><span class="eyebrow">3xl 48 / 500</span><span style="font-size:var(--f-3xl);line-height:var(--lh-3xl);font-weight:var(--w-medium);letter-spacing:var(--track-display)">Поруч із вами</span></div>
+      <div><span class="eyebrow">2xl 32 / 500</span><span style="font-size:var(--f-2xl);line-height:var(--lh-2xl);font-weight:var(--w-medium);letter-spacing:var(--track-display)">Є авто в Ізюмі й Ужгороді</span></div>
+      <div><span class="eyebrow">xl 24 / 500</span><span style="font-size:var(--f-xl);line-height:var(--lh-xl);font-weight:var(--w-medium)">Оберіть авто поруч</span></div>
+      <div><span class="eyebrow">lg 18 / 400</span><span style="font-size:var(--f-lg);line-height:var(--lh-lg)">Машини від власників у семи містах.</span></div>
+      <div><span class="eyebrow">base 16 / 400</span><span>Посвідчення і селфі в застосунку; власник відповідає протягом години.</span></div>
+      <div><span class="eyebrow">sm 14 / 400</span><span style="font-size:var(--f-sm);line-height:var(--lh-sm)">Львів, Сихів · автомат · ★ 4,9 (23)</span></div>
+      <div><span class="eyebrow">mono 14 / 400</span><span class="mono" style="font-size:var(--f-sm)">1 100 ₴ / доба · 20.12 10:00</span></div>
+    </div>
+  </div>
+  <div class="sheet-block">
+    <h3>Кольори</h3>
+    <div class="swatches">
+      <div class="sw"><i style="background:var(--bg)"></i><b>bg</b><span class="muted">#111214 Raycast</span></div>
+      <div class="sw"><i style="background:var(--surface)"></i><b>surface</b><span class="muted">#1b1c1e Raycast</span></div>
+      <div class="sw"><i style="background:var(--surface-alt)"></i><b>surface-alt / border</b><span class="muted">#2f3031 Raycast</span></div>
+      <div class="sw"><i style="background:var(--text)"></i><b>text</b><span class="muted">#ededf3 Mercury</span></div>
+      <div class="sw"><i style="background:var(--text-muted)"></i><b>text-muted</b><span class="muted">#9c9c9d Raycast</span></div>
+      <div class="sw"><i style="background:var(--accent)"></i><b>accent / focus</b><span class="muted">#8fb3f5</span></div>
+      <div class="sw"><i style="background:var(--border-strong)"></i><b>border-strong</b><span class="muted">#6a6b6c Raycast</span></div>
+      <div class="sw"><i style="background:var(--accent-hover)"></i><b>accent-hover</b><span class="muted">#aac5f8</span></div>
+      <div class="sw"><i style="background:var(--success)"></i><b>success</b><span class="muted">#59d499</span></div>
+      <div class="sw"><i style="background:var(--danger)"></i><b>danger</b><span class="muted">#ff6363</span></div>
+      <div class="sw"><i style="background:var(--surface-inverse)"></i><b>surface-inverse</b><span class="muted">#ededf3 Mercury</span></div>
+      <div class="sw"><i style="background:var(--text-inverse)"></i><b>text-inverse</b><span class="muted">#111214</span></div>
+    </div>
+  </div>
+  <div class="sheet-block">
+    <h3>Рух</h3>
+    <div class="motion-row"><button class="btn btn-ghost btn-sm" data-component="button" onclick="var h=document.documentElement;h.classList.remove('play');void h.offsetWidth;h.classList.add('play');scrollTo(0,0)">Програти появу</button><span>UI 150–250 мс ease-out · появи 670 мс з легким перельотом, крок 150 мс · панелі 300 / 500 мс з розмиттям · без руху при prefers-reduced-motion</span></div>
+  </div>
+</section>
+</div>
+</body>
+</html>

@@ -9,4 +9,4 @@ errors) and `preview.png` / `preview-mobile.png`.
 
 | Product | Proposals |
 |---|---|
-| carshare | [warm-editorial](carshare/warm-editorial/), [precision-utility](carshare/precision-utility/), [urban-mobility](carshare/urban-mobility/) |
+| carshare | [etalon-light](carshare/etalon-light/), [etalon-dark](carshare/etalon-dark/) (from the owner's etalons, 2026-12-16); earlier: [warm-editorial](carshare/warm-editorial/), [precision-utility](carshare/precision-utility/), [urban-mobility](carshare/urban-mobility/) |
