@@ -5,7 +5,12 @@
 @import "./force-states.css";
 
 @layer base {
-  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 80px; }
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
   body {
     font-family: var(--font-body);
     font-size: var(--text-base);
@@ -14,10 +19,141 @@
     color: var(--color-text);
     background: var(--color-bg);
   }
-  h1, h2, h3 { font-family: var(--font-heading); font-weight: var(--font-weight-medium); }
-  :focus-visible, [data-force~="focus-visible"] { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+
+  h1, h2, h3, h4, strong, b {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-medium);
   }
+
+  :focus-visible,
+  [data-force~="focus-visible"] {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+/* Etalon motion primitives (CSS-only; disabled under prefers-reduced-motion: reduce). */
+@keyframes poruch-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes poruch-rv-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes poruch-rv-rise {
+  from {
+    transform: translateY(24px);
+  }
+}
+
+@keyframes poruch-panel-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+.poruch-spin {
+  animation: poruch-spin 800ms linear infinite;
+}
+
+/* On-style growing underline on nav links (200ms ease-out). */
+.nav-underline {
+  position: relative;
+}
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+.nav-underline:hover::after,
+.nav-underline[data-force~="hover"]::after,
+.nav-underline[aria-current]::after,
+.nav-underline[aria-expanded="true"]::after {
+  transform: scaleX(1);
+}
+
+/* Arc'teryx-inspired dropdown panel entrance (200ms ease-out). */
+.mega-panel-enter {
+  animation: poruch-panel-drop var(--duration-fast) var(--ease-out) both;
+}
+
+/* Cowboy / Byredo / Raycast staggered section reveal (600ms fade, 900ms rise, 150ms stagger). */
+@media (prefers-reduced-motion: no-preference) {
+  .rv-play {
+    animation:
+      poruch-rv-fade var(--duration-reveal-fade) var(--ease-reveal) both,
+      poruch-rv-rise var(--duration-reveal) var(--ease-reveal) both;
+    animation-delay: calc(var(--rv-i, 0) * var(--duration-stagger));
+  }
+}
+
+/* Hero desktop crop focal point (from etalon-light/preview). */
+.hero-photo-pos {
+  object-position: 50% 50%;
+}
+@media (min-width: 768px) {
+  .hero-photo-pos {
+    object-position: 50% 72%;
+  }
+}
+
+/* Custom range slider styled purely with tokens (no browser default blue). */
+input[type="range"].poruch-range {
+  appearance: none;
+  background: transparent;
+}
+input[type="range"].poruch-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--color-border);
+}
+input[type="range"].poruch-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: -8px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-inverse);
+  border: 2px solid var(--color-surface);
+  cursor: pointer;
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+input[type="range"].poruch-range:hover::-webkit-slider-thumb {
+  transform: scale(1.1);
+}
+input[type="range"].poruch-range::-moz-range-track {
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--color-border);
+}
+input[type="range"].poruch-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface-inverse);
+  border: 2px solid var(--color-surface);
+  cursor: pointer;
 }

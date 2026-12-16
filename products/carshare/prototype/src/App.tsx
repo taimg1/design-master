@@ -1,15 +1,15 @@
 import { useRef, useState } from 'react';
 import type { SearchValue } from './components/SearchBar';
-import { CatalogGrid, type CatalogStatus } from './sections/CatalogGrid';
 import { AudienceSplit } from './sections/AudienceSplit';
+import { CatalogGrid, type CatalogStatus } from './sections/CatalogGrid';
+import { Faq } from './sections/Faq';
+import { Footer } from './sections/Footer';
 import { Hero } from './sections/Hero';
 import { HowItWorks } from './sections/HowItWorks';
 import { Locations } from './sections/Locations';
 import { Nav } from './sections/Nav';
-import { Trust } from './sections/Trust';
 import { Testimonials } from './sections/Testimonials';
-import { Faq } from './sections/Faq';
-import { Footer } from './sections/Footer';
+import { Trust } from './sections/Trust';
 
 // Default trip: the coming weekend, Saturday to Monday morning.
 const INITIAL = { city: 'lviv', range: { from: new Date(2026, 11, 19), to: new Date(2026, 11, 21) } };
@@ -31,9 +31,13 @@ export default function App() {
 
   return (
     <>
-      <Nav />
+      <Nav onPickCity={city => run({ ...search, city })} />
       <main>
-        <Hero initial={{ city: search.city, range: { from: search.from, to: search.to } }} onSearch={run} submitting={status === 'loading'} />
+        <Hero
+          initial={{ city: search.city, range: { from: search.from, to: search.to } }}
+          onSearch={run}
+          submitting={status === 'loading'}
+        />
         <HowItWorks />
         <CatalogGrid
           status={status}

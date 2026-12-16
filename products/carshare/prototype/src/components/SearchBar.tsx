@@ -1,5 +1,5 @@
 import * as Popover from '@radix-ui/react-popover';
-import { CalendarDays, ChevronDown, CircleAlert, Search } from 'lucide-react';
+import { CalendarDays, ChevronDown, CircleAlert } from 'lucide-react';
 import { useId, useRef, useState, type FormEvent } from 'react';
 import type React from 'react';
 import { CITIES } from '../data/cities';
@@ -38,27 +38,34 @@ export function DatePickerPanel({ range, onChange, days, footerAction }: {
   );
 }
 
-// Phones: as wide as the viewport allows, so each day column is at least 44 px. Tablet and up: sized by its content.
 const PANEL =
-  'z-40 flex w-(--radix-popover-content-available-width) max-w-text flex-col gap-16 rounded-md border border-border bg-surface p-16 text-text tablet:w-max';
+  'z-40 flex w-(--radix-popover-content-available-width) max-w-text flex-col gap-16 rounded-lg border border-border bg-surface p-16 text-text tablet:w-max';
 
 /**
- * Hero search: city, dates, one primary action. A pill on tablet and up, a stacked card on phones.
- * States: empty (no dates), filled, error (missing or past dates), date picker open, submitting.
- * An error is shown under the field it is about, marks that field, and moves focus to it.
+ * Wander-inspired segmented white search pill with a single Rivian amber primary CTA.
+ * On desktop/tablet it floats cleanly inside the hero's rounded media frame (full pill);
+ * on mobile it stacks into a crisp bordered card right below the portrait photo.
  */
-
-export function SearchBar({ initial, onSearch, submitting, staticOpen, forceError, idPrefix, force, label = 'Пошук авто' }: {
+export function SearchBar({
+  initial,
+  onSearch,
+  submitting,
+  staticOpen,
+  forceError,
+  idPrefix,
+  force,
+  label = 'Пошук авто',
+  bordered,
+}: {
   initial: { city: string; range: Range };
   onSearch: (v: SearchValue) => void;
   submitting?: boolean;
-  /** states.html only: the date panel rendered inline (no portal), a forced error, forced pseudo-states. */
   staticOpen?: boolean;
   forceError?: string;
   idPrefix?: string;
   force?: { select?: string; dates?: string; submit?: string };
-  /** Accessible name of the search landmark; states.html gives each specimen its own. */
   label?: string;
+  bordered?: boolean;
 }) {
   const uid = useId();
   const id = idPrefix ?? uid;
@@ -74,106 +81,122 @@ export function SearchBar({ initial, onSearch, submitting, staticOpen, forceErro
     e.preventDefault();
     const problem = validateRange(range);
     setError(problem);
-    if (problem) { datesRef.current?.focus(); return; }
+    if (problem) {
+      datesRef.current?.focus();
+      return;
+    }
     onSearch({ city, from: range.from!, to: range.to! });
   };
 
   return (
-    <div className="flex w-full max-w-text flex-col gap-8">
+    <div className="flex w-full flex-col gap-8">
       <form
         data-component="search-bar"
         role="search"
         aria-label={label}
         noValidate
         onSubmit={submit}
-        className="flex flex-col gap-12 rounded-lg bg-surface p-16 text-text tablet:flex-row tablet:items-center tablet:gap-16 tablet:rounded-full tablet:py-8 tablet:pr-8 tablet:pl-32"
+        className={cx(
+          'flex flex-col gap-8 rounded-lg border border-border bg-surface p-8 text-text',
+          'tablet:flex-row tablet:items-center tablet:gap-8 tablet:rounded-full tablet:p-8',
+          !bordered && 'tablet:border-transparent',
+        )}
       >
-        <label className="relative flex flex-1 flex-col">
-          {/* The label sits inside the select's top padding, so the whole field (53 px tall) is the tap target. */}
-          <span className="pointer-events-none absolute top-4 left-0 text-xs text-text-muted">Місто</span>
+        <label
+          className={cx(
+            'relative flex flex-1 cursor-pointer flex-col rounded-sm transition-colors duration-(--duration-fast) ease-out hover:bg-surface-alt tablet:rounded-full',
+            force?.select === 'hover' && 'bg-surface-alt',
+          )}
+        >
+          {/* Label sits inside the select's top padding so the select element itself is 56px tall (>= 44px touch target). */}
+          <span className="pointer-events-none absolute top-8 left-16 text-xs text-text-muted tablet:left-24">Місто</span>
           <select
             data-component="select"
             data-force={force?.select}
             value={city}
             onChange={e => setCity(e.target.value)}
-            className="w-full cursor-pointer appearance-none rounded-sm bg-transparent pt-24 pr-24 pb-4 text-base text-text hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus"
+            className="w-full cursor-pointer appearance-none rounded-sm bg-transparent pt-24 pr-40 pb-8 pl-16 text-base font-medium text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus tablet:rounded-full tablet:pl-24"
           >
             {CITIES.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
           </select>
-          <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-0 bottom-8 text-text-muted" />
+          <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-16 bottom-12 text-text-muted tablet:right-24" />
         </label>
 
-        <div className="relative flex flex-1 flex-col gap-8">
-        <Popover.Root open={staticOpen ? false : open} onOpenChange={setOpen}>
-          <Popover.Trigger asChild>
-            <button
-              ref={datesRef}
-              type="button"
-              data-component="date-picker"
-              data-force={force?.dates}
-              aria-expanded={staticOpen || open}
-              aria-invalid={Boolean(shownError) || undefined}
-              aria-describedby={shownError ? `${id}-dates-error` : undefined}
-              className={cx(
-                'flex cursor-pointer flex-col items-start rounded-sm text-left hover:text-accent-hover',
-                // Invalid: the divider becomes a danger border around the field (on top of the red label and icon),
-                // so the focus outline stays free to show keyboard focus.
-                shownError
-                  ? 'rounded-md border border-danger px-12 py-8 tablet:px-16 tablet:py-4'
-                  : 'border-t border-border pt-12 pb-4 tablet:border-t-0 tablet:border-l tablet:pt-4 tablet:pl-16',
-                'focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-focus',
-              )}
+        <span aria-hidden="true" className="hidden h-32 w-0 border-l border-border tablet:block" />
+
+        <div className="relative flex flex-1 flex-col gap-8 border-t border-border pt-8 tablet:border-t-0 tablet:pt-0">
+          <Popover.Root open={staticOpen ? false : open} onOpenChange={setOpen}>
+            <Popover.Trigger asChild>
+              <button
+                ref={datesRef}
+                type="button"
+                data-component="date-picker"
+                data-force={force?.dates}
+                aria-expanded={staticOpen || open}
+                aria-invalid={Boolean(shownError) || undefined}
+                aria-describedby={shownError ? `${id}-dates-error` : undefined}
+                className={cx(
+                  'flex w-full cursor-pointer flex-col items-start px-16 py-8 text-left transition-colors duration-(--duration-fast) ease-out hover:bg-surface-alt tablet:px-24',
+                  shownError
+                    ? 'rounded-sm border border-danger tablet:rounded-full'
+                    : 'rounded-sm tablet:rounded-full',
+                  'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus',
+                )}
+              >
+                <span className={cx('flex items-center gap-4 text-xs', shownError ? 'text-danger' : 'text-text-muted')}>
+                  <Icon as={shownError ? CircleAlert : CalendarDays} size={14} /> Дати поїздки
+                </span>
+                <span className={cx('text-base', range.from ? 'font-medium text-text' : 'text-text-muted')}>
+                  {range.from ? formatRange(range.from, range.to) : 'Коли забрати й повернути'}
+                </span>
+              </button>
+            </Popover.Trigger>
+            <Popover.Portal>
+              <Popover.Content
+                side="bottom"
+                align="start"
+                sideOffset={12}
+                collisionPadding={16}
+                data-section="hero"
+                data-component="date-picker"
+                aria-label="Вибір дат поїздки"
+                className={PANEL}
+              >
+                <DatePickerPanel
+                  range={range}
+                  days={days}
+                  onChange={r => { setRange(r); setError(null); }}
+                  footerAction={<Popover.Close asChild><Button variant="secondary" size="sm" type="button">Готово</Button></Popover.Close>}
+                />
+              </Popover.Content>
+            </Popover.Portal>
+          </Popover.Root>
+
+          {shownError && (
+            <p
+              id={`${id}-dates-error`}
+              role="alert"
+              className="flex items-center gap-8 rounded-sm bg-surface px-12 py-8 text-sm text-danger tablet:absolute tablet:top-full tablet:left-0 tablet:mt-16 tablet:border tablet:border-danger tablet:whitespace-nowrap"
             >
-              <span className={cx('flex items-center gap-4 text-xs', shownError ? 'text-danger' : 'text-text-muted')}>
-                <Icon as={shownError ? CircleAlert : CalendarDays} size={14} /> Дати
-              </span>
-              <span className={cx('text-base', range.from ? 'text-text' : 'text-text-muted')}>
-                {range.from ? formatRange(range.from, range.to) : 'Коли забрати й повернути'}
-              </span>
-            </button>
-          </Popover.Trigger>
-          <Popover.Portal>
-            <Popover.Content
-              side="bottom"
-              align="start"
-              sideOffset={12}
-              collisionPadding={16}
-              data-section="hero"
-              data-component="date-picker"
-              aria-label="Вибір дат поїздки"
-              className={PANEL}
-            >
-              <DatePickerPanel
-                range={range}
-                days={days}
-                onChange={r => { setRange(r); setError(null); }}
-                footerAction={<Popover.Close asChild><Button variant="secondary" type="button">Готово</Button></Popover.Close>}
-              />
-            </Popover.Content>
-          </Popover.Portal>
-        </Popover.Root>
-        {shownError && (
-          // Under the dates field: in the card's flow on phones, hanging below the pill on tablet and up.
-          <p
-            id={`${id}-dates-error`}
-            role="alert"
-            className="flex items-center gap-8 text-sm text-danger tablet:absolute tablet:top-full tablet:left-0 tablet:mt-16 tablet:rounded-sm tablet:bg-surface tablet:px-12 tablet:py-8 tablet:whitespace-nowrap"
-          >
-            <Icon as={CircleAlert} size={16} className="shrink-0" />
-            {shownError}
-          </p>
-        )}
+              <Icon as={CircleAlert} size={16} className="shrink-0" />
+              {shownError}
+            </p>
+          )}
         </div>
 
-        <Button type="submit" loading={submitting} data-force={force?.submit} className="w-full tablet:w-auto">
-          <Icon as={Search} size={18} />
-          {submitting ? 'Шукаємо…' : 'Знайти'}
+        <Button type="submit" loading={submitting} data-force={force?.submit} className="w-full shrink-0 tablet:w-auto">
+          {submitting ? 'Шукаємо…' : 'Знайти авто'}
         </Button>
       </form>
+
       {staticOpen && (
         <div data-component="date-picker" data-state="open" className={PANEL}>
-          <DatePickerPanel range={range} days={days} onChange={setRange}
-            footerAction={<Button variant="secondary" type="button">Готово</Button>} />
+          <DatePickerPanel
+            range={range}
+            days={days}
+            onChange={setRange}
+            footerAction={<Button variant="secondary" size="sm" type="button">Готово</Button>}
+          />
         </div>
       )}
     </div>

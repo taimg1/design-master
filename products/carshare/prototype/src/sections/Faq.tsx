@@ -14,17 +14,30 @@ export const FAQ: AccordionItem[] = [
   { q: 'Що робити, якщо сталася аварія?', a: 'Зателефонуйте 0 800 33 52 17 — цілодобово й безкоштовно. Ми викличемо поліцію й евакуатор і допоможемо оформити страховий випадок; власнику повідомимо самі.' },
 ];
 
+/**
+ * Ramp-inspired spec-sheet FAQ section: left-aligned anchor column + full-width hairline accordion with boxed toggles.
+ */
 export function Faq() {
   return (
-    <section id="faq" data-section="faq" className="px-24 py-64 tablet:px-40 tablet:py-96">
-      <div className="mx-auto grid max-w-page grid-cols-1 gap-40 desktop:grid-cols-12 desktop:gap-64">
+    <section id="faq" data-section="faq" className="border-t border-border px-16 py-80 tablet:px-40 desktop:py-128">
+      <div className="mx-auto grid max-w-page grid-cols-1 gap-40 desktop:grid-cols-12 desktop:gap-56">
         <div className="flex flex-col items-start gap-16 desktop:col-span-4">
-          <h2 className="tracking-display text-2xl tablet:text-3xl">Питання перед поїздкою</h2>
-          <p className="text-text-muted">Не знайшли відповідь? Напишіть нам — відповідаємо в середньому за 4 хвилини.</p>
-          <a href="#contacts" data-component="link" className="inline-flex items-center gap-8 rounded-sm py-12 font-semibold underline underline-offset-4 hover:text-accent-hover active:text-text-muted">
-            Написати в підтримку <Icon as={ArrowRight} size={18} />
+          <h2 className="font-heading text-2xl font-medium tracking-display text-text desktop:text-3xl">
+            Питання перед поїздкою
+          </h2>
+          <p className="text-base text-text-muted">
+            Не знайшли відповідь? Напишіть нам — відповідаємо в середньому за 4 хвилини.
+          </p>
+          <a
+            href="#contacts"
+            data-component="link"
+            className="group inline-flex items-center gap-8 rounded-sm py-12 text-base font-medium text-text underline underline-offset-4"
+          >
+            <span>Написати в підтримку</span>
+            <Icon as={ArrowRight} size={18} className="transition-transform duration-(--duration-fast) ease-out group-hover:translate-x-4" />
           </a>
         </div>
+
         <div className="desktop:col-span-8">
           <Accordion items={FAQ} />
         </div>

@@ -18,21 +18,21 @@ const SAMPLE_TRIP = [
   { label: 'Депозит, блокується на картці', value: '3 000 грн' },
 ];
 
-/** A real-looking trip breakdown, so renters see the full price before searching. */
+/** Transparent trip breakdown on warm ground so renters see the exact cost before searching. */
 function SampleTrip() {
   return (
-    <div className="flex flex-col gap-12 rounded-md bg-surface-alt p-24">
-      <p className="text-sm text-text-muted">Приклад: Львів → Буковель на вихідні</p>
+    <div className="flex flex-col gap-12 rounded-md border border-border bg-bg p-24">
+      <p className="font-mono text-xs text-text-muted uppercase">Приклад · Львів → Буковель на вихідні</p>
       <dl className="flex flex-col gap-8 text-sm">
         {SAMPLE_TRIP.map(row => (
-          <div key={row.label} className="flex justify-between gap-16">
-            <dt>{row.label}</dt>
-            <dd className="whitespace-nowrap font-mono">{row.value}</dd>
+          <div key={row.label} className="flex items-baseline justify-between gap-16">
+            <dt className="text-text-muted">{row.label}</dt>
+            <dd className="font-mono text-text whitespace-nowrap">{row.value}</dd>
           </div>
         ))}
-        <div className="flex justify-between gap-16 border-t border-border pt-12 text-base font-semibold">
+        <div className="flex items-baseline justify-between gap-16 border-t border-border pt-12 text-base font-medium text-text">
           <dt>До сплати</dt>
-          <dd className="whitespace-nowrap font-mono">2 640 грн</dd>
+          <dd className="font-mono whitespace-nowrap">2 640 грн</dd>
         </div>
       </dl>
     </div>
@@ -41,18 +41,18 @@ function SampleTrip() {
 
 function Facts({ items }: { items: string[] }) {
   return (
-    <ul className="flex flex-col gap-12">
+    <ul className="flex flex-col gap-12 text-base text-text">
       {items.map(item => (
-        <li key={item} className="flex gap-12">
-          <Icon as={Check} size={20} className="shrink-0" />
-          {item}
+        <li key={item} className="flex items-start gap-12">
+          <Icon as={Check} size={18} className="mt-4 shrink-0 text-text-muted" />
+          <span>{item}</span>
         </li>
       ))}
     </ul>
   );
 }
 
-/** Owners' earnings estimate: price per day × days rented × (1 − commission). */
+/** Interactive owners' earnings calculator on a crisp surface card. */
 function EarningsEstimate() {
   const id = useId();
   const [carClass, setCarClass] = useState(CAR_CLASSES[0].id);
@@ -61,24 +61,24 @@ function EarningsEstimate() {
   const monthly = Math.round((price * days * (1 - COMMISSION)) / 10) * 10;
 
   return (
-    <div className="flex flex-col gap-16 border-t border-text-inverse pt-24">
+    <div className="flex flex-col gap-16 rounded-md border border-border bg-surface p-24">
       <label className="relative flex flex-col gap-8">
-        <span className="text-sm">Ваше авто</span>
+        <span className="font-mono text-xs text-text-muted uppercase">Ваше авто</span>
         <select
           data-component="select"
           value={carClass}
           onChange={e => setCarClass(e.target.value)}
-          className="w-full min-w-0 cursor-pointer appearance-none rounded-full border border-text-inverse bg-surface-inverse py-12 pr-40 pl-16 text-base text-text-inverse focus-visible:outline-text-inverse"
+          className="w-full min-w-0 cursor-pointer appearance-none rounded-full border border-border-strong bg-surface py-12 pr-40 pl-16 text-base text-text transition-colors duration-(--duration-fast) ease-out hover:bg-surface-alt"
         >
           {CAR_CLASSES.map(c => <option key={c.id} value={c.id}>{c.label}</option>)}
         </select>
-        {/* The same trailing chevron as every other select on the page. */}
-        <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-16 bottom-16" />
+        <Icon as={ChevronDown} size={16} className="pointer-events-none absolute right-16 bottom-16 text-text-muted" />
       </label>
+
       <label className="flex flex-col gap-8" htmlFor={`${id}-days`}>
-        <span className="flex justify-between gap-12 text-sm">
+        <span className="flex justify-between gap-12 text-sm text-text-muted">
           <span>Скільки днів на місяць здаєте</span>
-          <span className="font-mono">{pluralDays(days)}</span>
+          <span className="font-mono font-medium text-text">{pluralDays(days)}</span>
         </span>
         <input
           id={`${id}-days`}
@@ -87,12 +87,15 @@ function EarningsEstimate() {
           max={20}
           value={days}
           onChange={e => setDays(Number(e.target.value))}
-          className="w-full cursor-pointer rounded-sm py-16 accent-surface focus-visible:outline-text-inverse"
+          className="poruch-range h-56 w-full cursor-pointer py-16"
         />
       </label>
-      <p aria-live="polite" className="flex flex-col gap-4">
-        <span className="font-mono text-2xl font-medium" data-component="stat">≈ {formatNumber(monthly)} грн</span>
-        <span className="text-sm">
+
+      <p aria-live="polite" className="flex flex-col gap-4 border-t border-border pt-16">
+        <span className="font-mono text-xl font-medium whitespace-nowrap text-text tablet:text-2xl" data-component="stat">
+          ~ {formatNumber(monthly)} грн / міс
+        </span>
+        <span className="text-xs text-text-muted">
           {formatNumber(price)} грн / доба × {pluralDays(days)}, після комісії сервісу 15%
         </span>
       </p>
@@ -100,44 +103,65 @@ function EarningsEstimate() {
   );
 }
 
+/**
+ * Mercury-inspired parallel two-card split adapted to light ground (contrasting with the dark Trust tray above):
+ * Renters (visually primary pure white surface + amber primary action) vs Owners (soft surface-alt + ink secondary action).
+ */
 export function AudienceSplit() {
   return (
-    <section id="owners" data-section="audience-split" className="px-24 py-64 tablet:px-40 tablet:py-96">
+    <section id="owners" data-section="audience-split" className="border-t border-border px-16 py-80 tablet:px-40 desktop:py-96">
       <div className="mx-auto flex max-w-page flex-col gap-40">
-        <h2 className="max-w-text tracking-display text-2xl tablet:text-3xl">Беріть авто — або здавайте своє</h2>
+        <header className="flex max-w-text flex-col gap-12">
+          <h2 className="font-heading text-2xl font-medium tracking-display text-text desktop:text-3xl">
+            Беріть авто — або здавайте своє
+          </h2>
+          <p className="text-base text-text-muted desktop:text-lg">
+            Прозорі умови для обох сторін: фіксована ціна поїздки для орендарів і регулярний дохід для власників.
+          </p>
+        </header>
 
         <div className="grid grid-cols-1 gap-24 desktop:grid-cols-12">
-          <article data-component="card" className="flex flex-col justify-between gap-40 rounded-lg border border-border bg-surface p-24 tablet:p-40 desktop:col-span-7">
+          <article data-component="card" className="flex flex-col justify-between gap-32 rounded-lg border border-border bg-surface p-24 tablet:p-40 desktop:col-span-6">
             <div className="flex flex-col gap-24">
-              <p className="text-sm font-semibold text-accent">Орендарям</p>
-              <h3 className="max-w-text text-xl tablet:text-2xl tablet:tracking-display">Авто на день, вихідні чи тиждень — у сусідів</h3>
+              <div className="flex flex-col gap-8">
+                <p className="font-mono text-xs text-text-muted uppercase">01 · Орендарям</p>
+                <h3 className="font-heading text-xl font-medium tracking-display text-text desktop:text-2xl">
+                  Авто на день, вихідні чи тиждень — у сусідів
+                </h3>
+              </div>
               <Facts items={[
-                'Від 700 грн за добу, страховка вже в ціні',
+                'Від 700 грн за добу, страховка КАСКО вже в ціні',
                 '186 авто в семи містах — без офісів прокату й черг',
                 'Безкоштовне скасування за 48 годин до поїздки',
               ]} />
               <SampleTrip />
             </div>
+
             <div className="flex flex-col items-start gap-12">
-              <ButtonLink href="#top">Знайти авто</ButtonLink>
+              <ButtonLink href="#top" variant="primary">Знайти авто</ButtonLink>
               <p className="text-sm text-text-muted">Водійський стаж від 2 років, вік від 21.</p>
             </div>
           </article>
 
-          <article data-component="card" className="flex flex-col justify-between gap-40 rounded-lg bg-surface-inverse p-24 text-text-inverse tablet:p-40 desktop:col-span-5">
+          <article data-component="card" className="flex flex-col justify-between gap-32 rounded-lg border border-border bg-surface-alt p-24 tablet:p-40 desktop:col-span-6">
             <div className="flex flex-col gap-24">
-              <p className="text-sm font-semibold">Власникам</p>
-              <h3 className="max-w-text text-xl tablet:text-2xl tablet:tracking-display">Заробляйте, поки авто стоїть</h3>
+              <div className="flex flex-col gap-8">
+                <p className="font-mono text-xs text-text-muted uppercase">02 · Власникам</p>
+                <h3 className="font-heading text-xl font-medium tracking-display text-text desktop:text-2xl">
+                  Заробляйте, поки авто стоїть
+                </h3>
+              </div>
               <Facts items={[
-                'Ви самі ставите ціну й вільні дні',
+                'Ви самі ставите ціну й обираєте вільні дні',
                 'Кожна поїздка застрахована до 500 000 грн',
-                'Виплати на картку щопонеділка',
+                'Виплати на картку щопонеділка без затримок',
               ]} />
               <EarningsEstimate />
             </div>
+
             <div className="flex flex-col items-start gap-12">
-              <ButtonLink href="#list-car" variant="inverse">Здати авто</ButtonLink>
-              <p className="text-sm">Оголошення — за 15 хвилин, без оплати за розміщення.</p>
+              <ButtonLink href="#list-car" variant="secondary">Здати авто</ButtonLink>
+              <p className="text-sm text-text-muted">Оголошення — за 15 хвилин, без оплати за розміщення.</p>
             </div>
           </article>
         </div>

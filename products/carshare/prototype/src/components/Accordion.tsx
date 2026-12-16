@@ -5,7 +5,10 @@ import { Icon } from './Icon';
 
 export type AccordionItem = { q: string; a: ReactNode };
 
-/** Disclosure list: each question is a button with aria-expanded controlling its answer region. */
+/**
+ * Ramp-inspired spec-sheet hairline accordion: full-width hairline rows, boxed toggle affordance,
+ * smooth 300ms icon turn (plus -> cross).
+ */
 export function Accordion({ items, initiallyOpen = [0], force }: {
   items: AccordionItem[];
   initiallyOpen?: number[];
@@ -16,7 +19,8 @@ export function Accordion({ items, initiallyOpen = [0], force }: {
   const [open, setOpen] = useState<Set<number>>(new Set(initiallyOpen));
   const toggle = (i: number) => setOpen(prev => {
     const next = new Set(prev);
-    if (next.has(i)) next.delete(i); else next.add(i);
+    if (next.has(i)) next.delete(i);
+    else next.add(i);
     return next;
   });
 
@@ -34,16 +38,26 @@ export function Accordion({ items, initiallyOpen = [0], force }: {
                 aria-controls={`${id}-a${i}`}
                 data-force={force?.[i]}
                 onClick={() => toggle(i)}
-                className="group flex w-full cursor-pointer items-center justify-between gap-24 rounded-sm py-24 text-left font-heading text-lg font-medium underline-offset-4 hover:underline active:text-text-muted"
+                className="group flex w-full cursor-pointer items-center justify-between gap-24 rounded-sm py-24 text-left font-heading text-lg font-medium text-text transition-colors duration-(--duration-fast) ease-out hover:text-text-muted active:text-text-muted"
               >
-                {item.q}
-                <Icon
-                  as={Plus}
-                  className={cx('shrink-0 transition-transform duration-(--duration-base) ease-out', isOpen && 'rotate-45')}
-                />
+                <span>{item.q}</span>
+                <span
+                  aria-hidden="true"
+                  className={cx(
+                    'flex size-32 shrink-0 items-center justify-center rounded-sm border border-border bg-surface text-text transition-colors duration-(--duration-fast) ease-out',
+                    'group-hover:border-border-strong group-hover:bg-surface-alt',
+                    force?.[i] === 'hover' && 'border-border-strong bg-surface-alt',
+                  )}
+                >
+                  <Icon
+                    as={Plus}
+                    size={16}
+                    className={cx('transition-transform duration-(--duration-base) ease-out', isOpen && 'rotate-45')}
+                  />
+                </span>
               </button>
             </h3>
-            <div id={`${id}-a${i}`} role="region" aria-labelledby={`${id}-q${i}`} hidden={!isOpen} className="max-w-text pb-24 text-text-muted">
+            <div id={`${id}-a${i}`} role="region" aria-labelledby={`${id}-q${i}`} hidden={!isOpen} className="max-w-text pb-24 text-base text-text-muted">
               {item.a}
             </div>
           </div>

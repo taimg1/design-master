@@ -1,16 +1,26 @@
 import * as Dialog from '@radix-ui/react-dialog';
-import { Menu, X } from 'lucide-react';
+import { ArrowRight, ChevronDown, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import type React from 'react';
-import { ButtonLink } from '../components/Button';
+import lvivPhoto from '../assets/photos/city-lviv.webp';
+import { Button, ButtonLink } from '../components/Button';
 import { cx } from '../components/cx';
 import { Icon } from '../components/Icon';
+import { CITIES, TOTAL_CARS } from '../data/cities';
+import { formatNumber } from '../lib/format';
 
 export const NAV_LINKS = [
   { id: 'how', label: 'Як це працює' },
   { id: 'cars', label: 'Авто' },
   { id: 'owners', label: 'Власникам' },
   { id: 'faq', label: 'Питання' },
+];
+
+const QUICK_FILTERS = [
+  { href: '#cars', label: `Усі ${TOTAL_CARS} авто` },
+  { href: '#cars', label: 'Вільні на вихідні' },
+  { href: '#cars', label: 'З коробкою автомат' },
+  { href: '#cars', label: 'Повний привід 4×4' },
 ];
 
 /** Marks the link whose block is in the middle of the viewport (one-page landing). */
@@ -28,140 +38,308 @@ function useCurrentSection(ids: string[]) {
   return current;
 }
 
+const ids = ['top', ...NAV_LINKS.map(l => l.id)];
+
 /**
- * Becomes a compact solid bar once the hero has scrolled away. The top inset (96 px) is larger than the page's
- * scroll-padding-top (80 px), so an anchor jump or a search that scrolls to a block lands past the boundary.
+ * Arc'teryx-inspired full-width mega panel for cities:
+ * left rail (quick filters) + 2-column city index + right promo photo card.
  */
-function usePastHero() {
-  const [past, setPast] = useState(false);
-  useEffect(() => {
-    const hero = document.querySelector('[data-section="hero"]');
-    if (!hero) return;
-    const io = new IntersectionObserver(([e]) => setPast(!e.isIntersecting), { rootMargin: '-96px 0px 0px 0px' });
-    io.observe(hero);
-    return () => io.disconnect();
-  }, []);
-  return past;
+function CitiesMegaPanel({ onPickCity, onClose }: { onPickCity?: (cityId: string) => void; onClose: () => void }) {
+  return (
+    <div
+      data-component="menu"
+      aria-label="Міста й швидкі фільтри"
+      className="mega-panel-enter border-y border-border bg-surface"
+    >
+      <div className="mx-auto grid max-w-page grid-cols-1 gap-32 px-16 py-32 tablet:px-40 desktop:grid-cols-12 desktop:gap-40">
+        <div className="flex flex-col gap-12 desktop:col-span-3">
+          <p className="font-mono text-xs text-text-muted uppercase">Швидкий вибір</p>
+          <ul className="flex flex-col border-t border-border">
+            {QUICK_FILTERS.map(item => (
+              <li key={item.label} className="border-b border-border">
+                <a
+                  href={item.href}
+                  data-component="link"
+                  onClick={onClose}
+                  className="group flex items-center justify-between gap-12 py-12 text-sm font-medium text-text transition-colors duration-(--duration-fast) ease-out hover:text-text-muted"
+                >
+                  <span>{item.label}</span>
+                  <Icon as={ArrowRight} size={14} className="transition-transform duration-(--duration-fast) ease-out group-hover:translate-x-4" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="flex flex-col gap-12 desktop:col-span-5">
+          <p className="font-mono text-xs text-text-muted uppercase">Сім міст заходу</p>
+          <ul className="grid grid-cols-1 gap-x-24 border-t border-border tablet:grid-cols-2">
+            {CITIES.map(c => (
+              <li key={c.id} className="border-b border-border">
+                <a
+                  href="#cars"
+                  data-component="link"
+                  onClick={e => {
+                    if (onPickCity) {
+                      e.preventDefault();
+                      onPickCity(c.id);
+                    }
+                    onClose();
+                  }}
+                  className="group flex flex-col gap-4 py-12 text-sm transition-colors duration-(--duration-fast) ease-out"
+                >
+                  <span className="font-medium text-text underline-offset-4 group-hover:underline">{c.name}</span>
+                  <span className="font-mono text-xs text-text-muted">
+                    {c.cars} авто · від {formatNumber(c.fromPrice)} грн
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="flex flex-col gap-12 desktop:col-span-4">
+          <a
+            href="#cars"
+            data-component="card"
+            onClick={e => {
+              if (onPickCity) {
+                e.preventDefault();
+                onPickCity('lviv');
+              }
+              onClose();
+            }}
+            className="group flex flex-col gap-12 rounded-md"
+          >
+            <div data-component="image" className="aspect-4/3 overflow-hidden rounded-md bg-surface-alt">
+              <img
+                src={lvivPhoto}
+                alt="Бруківка старого Львова з авто в кінці вулиці"
+                width={1200}
+                height={900}
+                className="size-full object-cover transition-transform duration-(--duration-base) ease-out group-hover:scale-103"
+              />
+            </div>
+            <div className="flex items-baseline justify-between gap-12">
+              <div>
+                <p className="text-base font-medium text-text underline-offset-4 group-hover:underline">Львів — 64 авто поруч</p>
+                <p className="text-xs text-text-muted">23 вільні на найближчі вихідні</p>
+              </div>
+              <Icon as={ArrowRight} size={16} className="shrink-0 transition-transform duration-(--duration-fast) ease-out group-hover:translate-x-4" />
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  );
 }
 
-const MENU_PANEL = 'flex flex-col justify-between gap-32 overflow-y-auto bg-surface px-24 py-16 text-text';
+const MENU_PANEL = 'flex flex-col justify-between gap-32 overflow-y-auto bg-bg px-16 py-16 text-text tablet:px-40';
 
-/** The full-screen menu below desktop: logo and close, the section links, then both actions. */
-function MenuBody({ current, close }: { current: string | null; close: () => void }) {
+/** Arc'teryx-inspired full-screen mobile menu: large 24px hairline links, quick cities, actions & help bar. */
+function MenuBody({ current, close, onPickCity }: {
+  current: string | null;
+  close: () => void;
+  onPickCity?: (cityId: string) => void;
+}) {
   return (
     <>
-                <div className="flex flex-col gap-32">
-                <div className="flex items-center justify-between gap-24">
-                  <Dialog.Title className="font-heading text-xl font-medium">Поруч</Dialog.Title>
-                  <Dialog.Close
-                    data-component="button"
-                    data-variant="secondary"
-                    aria-label="Закрити меню"
-                    className="inline-flex items-center gap-8 rounded-full border border-border px-16 py-12 text-sm font-semibold hover:border-text-muted active:bg-surface-alt"
-                  >
-                    <Icon as={X} size={18} /> Закрити
-                  </Dialog.Close>
-                </div>
-                <ul className="flex flex-col border-t border-border">
-                  {NAV_LINKS.map(l => (
-                    <li key={l.id} className="border-b border-border">
-                      <a
-                        href={`#${l.id}`}
-                        data-component="nav-link"
-                        aria-current={current === l.id ? 'true' : undefined}
-                        onClick={close}
-                        className="flex py-16 font-heading text-2xl underline-offset-8 hover:underline aria-[current=true]:underline"
-                      >
-                        {l.label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-                </div>
-                <div className="flex flex-col gap-12">
-                  <ButtonLink href="#cars" onClick={close}>Знайти авто</ButtonLink>
-                  <ButtonLink href="#signin" variant="secondary" onClick={close}>Увійти</ButtonLink>
-                </div>
+      <div className="flex flex-col gap-24">
+        <div className="flex items-center justify-between gap-16">
+          <Dialog.Title className="font-heading text-xl font-medium tracking-display">поруч</Dialog.Title>
+          <Dialog.Close asChild>
+            <Button variant="ghost" size="sm" aria-label="Закрити меню">
+              <Icon as={X} size={16} /> Закрити
+            </Button>
+          </Dialog.Close>
+        </div>
+
+        <ul className="flex flex-col border-t border-border">
+          {NAV_LINKS.map(l => (
+            <li key={l.id} className="border-b border-border">
+              <a
+                href={`#${l.id}`}
+                data-component="nav-link"
+                aria-current={current === l.id ? 'page' : undefined}
+                onClick={close}
+                className="flex items-center justify-between py-16 font-heading text-xl font-medium tracking-display text-text underline-offset-4 hover:underline aria-[current=page]:underline"
+              >
+                <span>{l.label}</span>
+                <Icon as={ArrowRight} size={18} className="text-text-muted" />
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <div className="flex flex-col gap-12">
+          <p className="font-mono text-xs text-text-muted uppercase">Міста</p>
+          <div className="flex flex-wrap gap-8">
+            {CITIES.map(c => (
+              <a
+                key={c.id}
+                href="#cars"
+                data-component="link"
+                onClick={e => {
+                  if (onPickCity) {
+                    e.preventDefault();
+                    onPickCity(c.id);
+                  }
+                  close();
+                }}
+                className="rounded-full border border-border bg-surface px-16 py-12 text-sm text-text transition-colors duration-(--duration-fast) ease-out hover:border-border-strong"
+              >
+                {c.name}
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div className="flex flex-col gap-16 border-t border-border pt-24">
+        <div className="flex flex-col gap-12">
+          <ButtonLink href="#cars" onClick={close}>Знайти авто</ButtonLink>
+          <ButtonLink href="#signin" variant="ghost" onClick={close}>Увійти</ButtonLink>
+        </div>
+        <div className="flex items-center justify-between gap-12 text-xs text-text-muted">
+          <span>Підтримка 24/7</span>
+          <a href="tel:0800335217" data-component="link" className="py-12 font-mono text-text underline underline-offset-4">
+            0 800 33 52 17
+          </a>
+        </div>
+      </div>
     </>
   );
 }
 
-// 'top' (the hero) is observed too, so no link is current while the first screen is in view.
-const ids = ['top', ...NAV_LINKS.map(l => l.id)];
-
-export function Nav({ forceCompact, staticMenu, inlineBar, force, label = 'Головна навігація', caption }: {
-  forceCompact?: boolean;
-  /** states.html only: the mobile menu rendered open, inline (no portal, no scroll lock). */
+/**
+ * Light-ground etalon navigation combining Rivian's slim balanced bar, On's 200ms growing link underline,
+ * Wander's crisp typography, and Arc'teryx's expandable cities mega-panel & full-screen mobile menu.
+ */
+export function Nav({
+  staticMenu,
+  staticMega,
+  force,
+  label = 'Головна навігація',
+  caption,
+  onPickCity,
+}: {
+  /** states.html only: the mobile menu rendered open inline (no portal, no scroll lock). */
   staticMenu?: boolean;
-  /** states.html only: the bar in normal flow on the inverse surface instead of over the hero photo. */
-  inlineBar?: boolean;
-  /** states.html only: forced pseudo-states per link id ('logo', 'how', …, 'signin', 'cta', 'menu'). */
+  /** states.html only: the Arc'teryx-style desktop mega panel rendered open inline. */
+  staticMega?: boolean;
+  /** states.html only: forced pseudo-states per control ('logo', 'how', 'cars', 'owners', 'faq', 'cities', 'signin', 'cta', 'menu'). */
   force?: Record<string, string>;
-  /** states.html only: a unique landmark name per specimen, and a caption shown inside the block above the bar. */
   label?: string;
   caption?: React.ReactNode;
+  onPickCity?: (cityId: string) => void;
 } = {}) {
-  const pastHero = usePastHero();
-  const compact = forceCompact ?? pastHero;
   const current = useCurrentSection(ids);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [megaOpen, setMegaOpen] = useState(false);
+
+  useEffect(() => {
+    if (!megaOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMegaOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [megaOpen]);
 
   if (staticMenu) {
-    // states.html: the open menu rendered in place (no portal, no scroll lock), as it looks on a phone.
     const forcedCurrent = Object.keys(force ?? {}).find(k => force?.[k] === 'current') ?? null;
     return (
-      <section data-section="nav" className="relative px-24 py-40 tablet:px-40">
+      <section data-section="nav" className="border-t border-border px-16 py-40 tablet:px-40">
         <div className="mx-auto flex max-w-page flex-col gap-24">
-        {caption}
-        <Dialog.Root open modal={false}>
-          <Dialog.Content
-            data-component="menu"
-            aria-describedby={undefined}
-            onInteractOutside={e => e.preventDefault()}
-            onEscapeKeyDown={e => e.preventDefault()}
-            onOpenAutoFocus={e => e.preventDefault()}
-            aria-label={label}
-            className={`relative min-h-svh max-w-text rounded-md border border-border ${MENU_PANEL}`}
-          >
-            <MenuBody current={forcedCurrent} close={() => {}} />
-          </Dialog.Content>
-        </Dialog.Root>
+          {caption}
+          <Dialog.Root open modal={false}>
+            <Dialog.Content
+              data-component="menu"
+              aria-describedby={undefined}
+              onInteractOutside={e => e.preventDefault()}
+              onEscapeKeyDown={e => e.preventDefault()}
+              onOpenAutoFocus={e => e.preventDefault()}
+              aria-label={label}
+              className={`relative max-w-text rounded-lg border border-border ${MENU_PANEL}`}
+            >
+              <MenuBody current={forcedCurrent} close={() => {}} onPickCity={onPickCity} />
+            </Dialog.Content>
+          </Dialog.Root>
         </div>
       </section>
     );
   }
 
-  const linkTone = compact ? 'text-text' : 'text-text-inverse focus-visible:outline-text-inverse';
+  const showMega = Boolean(staticMega || megaOpen);
 
   return (
     <section
       data-section="nav"
-      data-state={compact ? 'compact' : 'over-photo'}
+      data-state={showMega ? 'panel-open' : 'default'}
       className={cx(
-        // No colour transition on the over-photo → compact switch: the solid bar paints on its first fixed frame.
-        'inset-x-0 top-0 z-30',
-        inlineBar ? 'relative' : compact ? 'fixed' : 'absolute',
-        compact ? 'border-b border-border bg-surface' : inlineBar && 'bg-surface-inverse',
+        'relative z-30 transition-colors duration-(--duration-fast) ease-out',
+        showMega ? 'bg-surface' : 'bg-bg',
       )}
     >
-      {caption && <div className={cx('mx-auto max-w-page px-24 pt-40 tablet:px-40', compact ? 'text-text' : 'text-text-inverse')}>{caption}</div>}
-      <nav aria-label={label} className={cx('mx-auto flex max-w-page items-center justify-between gap-24 px-24 tablet:px-40', compact ? 'py-8' : 'py-16')}>
-        <a href="#top" data-component="logo" data-force={force?.logo} aria-label="Поруч — на головну" className={cx('inline-flex items-center rounded-sm py-8 font-heading text-xl font-medium', linkTone)}>
-          Поруч
+      {caption && (
+        <div className="mx-auto max-w-page px-16 pt-40 tablet:px-40">
+          {caption}
+        </div>
+      )}
+
+      <nav
+        aria-label={label}
+        className="mx-auto flex max-w-page items-center justify-between gap-24 px-16 py-12 tablet:px-40 tablet:py-16 desktop:py-24"
+      >
+        <a
+          href="#top"
+          data-component="logo"
+          data-force={force?.logo}
+          aria-label="Поруч — на головну"
+          className="inline-flex items-center rounded-sm py-8 font-heading text-xl font-medium tracking-display text-text"
+        >
+          поруч
         </a>
 
         <ul className="hidden items-center gap-32 desktop:flex">
-          {NAV_LINKS.map(l => (
+          {NAV_LINKS.slice(0, 2).map(l => (
             <li key={l.id}>
               <a
                 href={`#${l.id}`}
                 data-component="nav-link"
                 data-force={force?.[l.id]}
-                aria-current={current === l.id || force?.[l.id] === 'current' ? 'true' : undefined}
-                className={cx(
-                  'rounded-sm text-sm underline-offset-8 hover:underline active:opacity-80 aria-[current=true]:underline',
-                  linkTone,
-                )}
+                aria-current={current === l.id || force?.[l.id] === 'current' ? 'page' : undefined}
+                className="nav-underline inline-block rounded-sm py-8 text-sm text-text"
+              >
+                {l.label}
+              </a>
+            </li>
+          ))}
+          <li>
+            <button
+              type="button"
+              data-component="nav-link"
+              data-force={force?.cities}
+              aria-expanded={showMega}
+              onClick={() => setMegaOpen(v => !v)}
+              className="nav-underline inline-flex cursor-pointer items-center gap-4 rounded-sm py-8 text-sm text-text"
+            >
+              <span>Міста</span>
+              <Icon
+                as={ChevronDown}
+                size={14}
+                className={cx('transition-transform duration-(--duration-fast) ease-out', showMega && 'rotate-180')}
+              />
+            </button>
+          </li>
+          {NAV_LINKS.slice(2).map(l => (
+            <li key={l.id}>
+              <a
+                href={`#${l.id}`}
+                data-component="nav-link"
+                data-force={force?.[l.id]}
+                aria-current={current === l.id || force?.[l.id] === 'current' ? 'page' : undefined}
+                className="nav-underline inline-block rounded-sm py-8 text-sm text-text"
               >
                 {l.label}
               </a>
@@ -170,42 +348,41 @@ export function Nav({ forceCompact, staticMenu, inlineBar, force, label = 'Го�
         </ul>
 
         <div className="flex items-center gap-16">
-          {/* Below desktop the bar holds the logo and «Меню» only; sign-in and the CTA live in the menu. */}
-          <a href="#signin" data-component="link" data-force={force?.signin} className={cx('hidden rounded-sm text-sm underline-offset-8 hover:underline desktop:inline', linkTone)}>
+          <a
+            href="#signin"
+            data-component="link"
+            data-force={force?.signin}
+            className="nav-underline hidden rounded-sm py-8 text-sm text-text desktop:inline-block"
+          >
             Увійти
           </a>
           <span className="hidden desktop:contents">
-            {/* Keyed by the bar state, so the variant flip repaints at once instead of fading through transparent. */}
-            <ButtonLink key={compact ? 'compact' : 'over-photo'} href="#cars" size="sm" data-force={force?.cta} variant={compact ? 'primary' : 'on-photo'}>
+            <ButtonLink href="#cars" size="sm" variant="secondary" data-force={force?.cta}>
               Знайти авто
             </ButtonLink>
           </span>
 
           <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
-            <Dialog.Trigger
-              key={compact ? 'compact' : 'over-photo'}
-              data-force={force?.menu}
-              data-component="button"
-              data-variant={compact ? 'secondary' : 'on-photo'}
-              className={cx(
-                'inline-flex items-center gap-8 rounded-full border px-16 py-12 text-sm font-semibold desktop:hidden',
-                'transition-colors duration-(--duration-base) ease-out',
-                compact
-                  ? 'border-border bg-surface text-text hover:border-text-muted active:bg-surface-alt'
-                  // Filled with the inverse surface: the label keeps AA contrast wherever the photo is bright behind it.
-                  : 'border-text-inverse bg-surface-inverse text-text-inverse hover:bg-text-inverse hover:text-text focus-visible:outline-text-inverse',
-              )}
-            >
-              <Icon as={Menu} size={18} /> Меню
+            <Dialog.Trigger asChild>
+              <Button variant="secondary" size="sm" data-force={force?.menu} className="desktop:hidden" aria-expanded={menuOpen}>
+                Меню
+              </Button>
             </Dialog.Trigger>
             <Dialog.Portal>
-              <Dialog.Content data-section="nav" data-component="menu" aria-describedby={undefined} className={`fixed inset-0 z-50 ${MENU_PANEL}`}>
-                <MenuBody current={current} close={() => setMenuOpen(false)} />
+              <Dialog.Content
+                data-section="nav"
+                data-component="menu"
+                aria-describedby={undefined}
+                className={`fixed inset-0 z-50 ${MENU_PANEL}`}
+              >
+                <MenuBody current={current} close={() => setMenuOpen(false)} onPickCity={onPickCity} />
               </Dialog.Content>
             </Dialog.Portal>
           </Dialog.Root>
         </div>
       </nav>
+
+      {showMega && <CitiesMegaPanel onPickCity={onPickCity} onClose={() => setMegaOpen(false)} />}
     </section>
   );
 }

@@ -1,50 +1,70 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from 'react';
 import { cx } from './cx';
 
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'on-photo' | 'inverse';
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'inverse' | 'inverse-ghost';
 type Size = 'md' | 'sm';
 
 const base =
-  'inline-flex items-center justify-center gap-8 rounded-full font-body font-semibold whitespace-nowrap ' +
-  'transition-colors duration-(--duration-base) ease-out cursor-pointer ' +
-  'disabled:cursor-not-allowed aria-disabled:cursor-not-allowed';
+  'inline-flex items-center justify-center gap-8 rounded-full font-body font-medium whitespace-nowrap ' +
+  'transition-[background-color,color,border-color,transform] duration-(--duration-fast) ease-out cursor-pointer ' +
+  'not-disabled:active:scale-97 disabled:cursor-not-allowed aria-disabled:cursor-not-allowed';
 
 const sizes: Record<Size, string> = {
+  // md: 48px tall pill (py-12 + 24px line-height). sm: 44px touch target on mobile, 36px compact pill on tablet+.
   md: 'px-24 py-12 text-base',
-  sm: 'px-16 py-8 text-sm',
+  sm: 'px-16 py-12 text-sm tablet:py-8',
 };
 
-// Every variant designs hover, active, focus-visible, disabled and loading. Loading is aria-busy on top of disabled and
-// shows the pressed fill, so it reads as "working", while disabled is flat and muted. Hover applies to anything not disabled (links included).
+// Every variant designs default, hover, focus-visible, active (scale 0.97), disabled and loading (aria-busy + spinner).
+// Amber accent is reserved strictly for primary actions; secondary is Cowboy ink pill; ghost is Wander outlined pill.
 const variants: Record<ButtonVariant, string> = {
   primary:
-    'bg-accent text-on-accent not-disabled:hover:bg-accent-hover active:bg-surface-inverse ' +
-    'disabled:bg-border disabled:text-text-muted aria-busy:bg-accent-hover aria-busy:text-on-accent',
+    'bg-accent text-on-accent not-disabled:hover:bg-accent-hover ' +
+    'disabled:bg-surface-alt disabled:text-text-muted ' +
+    'aria-busy:bg-accent aria-busy:text-on-accent',
   secondary:
-    'border border-border bg-surface text-text not-disabled:hover:border-text-muted active:bg-surface-alt ' +
-    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted ' +
-    'aria-busy:border-text-muted aria-busy:bg-surface-alt aria-busy:text-text',
+    'bg-surface-inverse text-text-inverse not-disabled:hover:bg-text-muted ' +
+    'disabled:bg-surface-alt disabled:text-text-muted ' +
+    'aria-busy:bg-surface-inverse aria-busy:text-text-inverse',
   ghost:
-    'text-text underline-offset-4 not-disabled:hover:underline active:text-text-muted disabled:text-text-muted disabled:no-underline ' +
-    'aria-busy:text-text aria-busy:underline',
-  // Light pill for dark (surface-inverse) chapters, where the pine accent would not stand out.
+    'border border-border-strong bg-transparent text-text not-disabled:hover:bg-surface-alt ' +
+    'disabled:border-surface-alt disabled:bg-surface-alt disabled:text-text-muted ' +
+    'aria-busy:border-border-strong aria-busy:bg-surface aria-busy:text-text',
   inverse:
-    'bg-surface text-text not-disabled:hover:bg-surface-alt active:bg-border focus-visible:outline-text-inverse ' +
-    'disabled:text-text-muted disabled:opacity-50 ' +
-    'aria-busy:bg-surface-alt aria-busy:text-text aria-busy:opacity-100',
-  'on-photo':
-    'border border-text-inverse text-text-inverse not-disabled:hover:bg-text-inverse not-disabled:hover:text-text active:bg-surface-alt active:text-text ' +
-    'focus-visible:outline-text-inverse disabled:border-dashed disabled:opacity-50 ' +
-    'aria-busy:border-solid aria-busy:bg-text-inverse aria-busy:text-text aria-busy:opacity-100',
+    'bg-surface text-text not-disabled:hover:bg-surface-alt focus-visible:outline-text-inverse ' +
+    'disabled:border disabled:border-border-strong disabled:bg-surface-inverse disabled:text-text-inverse-muted ' +
+    'aria-busy:bg-surface aria-busy:text-text',
+  'inverse-ghost':
+    'border border-text-inverse-muted bg-transparent text-text-inverse ' +
+    'not-disabled:hover:border-text-inverse not-disabled:hover:bg-surface not-disabled:hover:text-text ' +
+    'focus-visible:outline-text-inverse ' +
+    'disabled:border-border-strong disabled:text-text-inverse-muted ' +
+    'aria-busy:border-text-inverse aria-busy:text-text-inverse',
 };
 
 export const buttonClass = (variant: ButtonVariant = 'primary', size: Size = 'md', extra?: string) =>
   cx(base, sizes[size], variants[variant], extra);
 
+function Spinner() {
+  return (
+    <span
+      aria-hidden="true"
+      className="poruch-spin inline-block size-16 shrink-0 rounded-full border-2 border-current border-r-transparent"
+    />
+  );
+}
+
 type Common = { variant?: ButtonVariant; size?: Size; children: ReactNode; className?: string };
 
-export function Button({ variant = 'primary', size = 'md', loading, className, children, disabled, ...rest }:
-  Common & ButtonHTMLAttributes<HTMLButtonElement> & { loading?: boolean }) {
+export function Button({
+  variant = 'primary',
+  size = 'md',
+  loading,
+  className,
+  children,
+  disabled,
+  ...rest
+}: Common & ButtonHTMLAttributes<HTMLButtonElement> & { loading?: boolean }) {
   return (
     <button
       data-component="button"
@@ -54,13 +74,19 @@ export function Button({ variant = 'primary', size = 'md', loading, className, c
       aria-busy={loading || undefined}
       {...rest}
     >
+      {loading && <Spinner />}
       {children}
     </button>
   );
 }
 
-export function ButtonLink({ variant = 'primary', size = 'md', className, children, ...rest }:
-  Common & AnchorHTMLAttributes<HTMLAnchorElement>) {
+export function ButtonLink({
+  variant = 'primary',
+  size = 'md',
+  className,
+  children,
+  ...rest
+}: Common & AnchorHTMLAttributes<HTMLAnchorElement>) {
   return (
     <a data-component="button" data-variant={variant} className={buttonClass(variant, size, className)} {...rest}>
       {children}
