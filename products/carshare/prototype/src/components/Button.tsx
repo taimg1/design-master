@@ -10,12 +10,12 @@ export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'inverse';
 type Size = 'md' | 'sm';
 
 const base =
-  'inline-flex items-center justify-center gap-8 rounded-full border border-transparent font-medium whitespace-nowrap cursor-pointer select-none ' +
+  'inline-flex items-center justify-center gap-8 rounded-full border font-medium whitespace-nowrap cursor-pointer select-none ' +
   'transition duration-(--duration-fast) ease-out not-disabled:active:scale-97 ' +
   'disabled:cursor-not-allowed aria-busy:cursor-progress';
 
 // md is 50 px tall (12 + 24 line + 1 px border each side), sm is 46 px: both are touch targets on a phone.
-// The border is transparent except on ghost and on disabled, where it keeps the silhouette on grey trays.
+// Base sets the width only; each variant sets one border colour (transparent except on ghost and on disabled), where it keeps the silhouette on grey trays.
 const sizes: Record<Size, string> = {
   md: 'px-24 py-12 text-base',
   sm: 'px-16 py-12 text-sm',
@@ -24,16 +24,16 @@ const sizes: Record<Size, string> = {
 // Disabled is flat and muted; loading (aria-busy on top of disabled) keeps the variant's colour and shows a spinner.
 const variants: Record<ButtonVariant, string> = {
   primary:
-    'bg-accent text-on-accent hover:bg-accent-hover ' +
+    'border-transparent bg-accent text-on-accent hover:bg-accent-hover ' +
     'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-transparent aria-busy:bg-accent-hover aria-busy:text-on-accent',
   secondary:
-    'bg-surface-inverse text-text-inverse hover:bg-text-muted ' +
+    'border-transparent bg-surface-inverse text-text-inverse hover:bg-text-muted ' +
     'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-transparent aria-busy:bg-surface-inverse aria-busy:text-text-inverse',
   ghost:
     'border-border-strong text-text hover:bg-surface-alt ' +
     'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-border-strong aria-busy:bg-transparent aria-busy:text-text',
   inverse:
-    'bg-surface text-text hover:bg-border focus-visible:outline-text-inverse ' +
+    'border-transparent bg-surface text-text hover:bg-border focus-visible:outline-text-inverse ' +
     'disabled:border-text-muted disabled:bg-text-muted disabled:text-text-inverse aria-busy:border-transparent aria-busy:bg-surface aria-busy:text-text',
 };
 
