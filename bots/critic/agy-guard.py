@@ -72,6 +72,8 @@ FILE_OR_SHELL = ("view_file", "read_file", "grep_search", "list_dir", "run_comma
 if name not in FILE_OR_SHELL and re.search(r"(hindsight|obsidian|agent.memory|vocab.hoard|tokeneconomizer)", name + " " + blob, re.I):
     out("deny", "design knowledge lives in the design-master repo, not in personal memory servers")
 
+# git accepts options before the subcommand (git -C <dir> push, git -c k=v commit); match them all.
+GIT = r"\bgit(?:\s+(?:-[cC]\s+\S+|--?[\w-]+(?:=\S+)?))*\s+"
 COMMON = [
     r"\bgh\s+pr\s+merge\b",
     r"\bgh\s+pr\s+review\b.*(--approve|\s-a\b|--request-changes|\s-r\b)",
@@ -83,16 +85,16 @@ COMMON = [
     r"(/\.ssh/|/\.aws/|\.env\b|oauth_creds|credentials\.json)",
 ]
 CRITIC = [
-    r"\bgit\s+(commit|push|reset|rebase|clean|branch\s+-D|tag|merge)\b",
+    GIT + r"(commit|push|reset|rebase|clean|branch\s+-D|tag|merge)\b",
     r"\bgh\s+pr\s+(close|edit|ready)\b",
     r"(>|>>|\btee\b)\s*['\"]?(?!/tmp/|/private/tmp/|/dev/null|[^'\"]*/orca/chat-scratch/)[~/\w.]",
     r"\b(sed|perl)\s+-i\b",
 ]
 DESIGNER = [
-    r"\bgit\s+push\b.*(--force|\s-f\b|--mirror|--delete|\s:)",
-    r"\bgit\s+push\b.*\b(main|master|dev)\b",
-    r"\bgit\s+(reset\s+--hard|clean\s+-[a-z]*f|branch\s+-D|tag|filter-branch|update-ref)\b",
-    r"\bgit\s+(checkout|switch)\s+(main|master|dev)\b",
+    GIT + r"push\b.*(--force|\s-f\b|--mirror|--delete|\s:)",
+    GIT + r"push\b.*\b(main|master|dev)\b",
+    GIT + r"(reset\s+--hard|clean\s+-[a-z]*f|branch\s+-D|tag|filter-branch|update-ref)\b",
+    GIT + r"(checkout|switch)\s+(main|master|dev)\b",
     r"--no-verify\b",
     r"\bgh\s+pr\s+close\b",
     r"(>|>>|\btee\b)\s*['\"]?(?!/tmp/|/private/tmp/|/dev/null|[^'\"]*/orca/chat-scratch/|[^'\"]*/orca/workspaces/design-master/carshare-gemini)(~|/)",
