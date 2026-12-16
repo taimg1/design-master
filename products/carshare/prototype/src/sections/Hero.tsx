@@ -11,7 +11,7 @@ const PROOF = [
 
 /**
  * Etalon-light hero:
- * - Rivian headline + short lead over a 16px-rounded street photo frame (no muddy dark scrim)
+ * - Rivian headline + balanced 2-line subheadline (45-75 chars/line, shorter than H1) over a 16px-rounded street photo frame
  * - Separate portrait crop on mobile via <picture> sized so headline, photo and search CTA fit 390x844
  * - Wander segmented white search pill with single Rivian amber primary CTA
  * - Cowboy 3-point proof strip below the frame
@@ -24,12 +24,12 @@ export function Hero({ initial, onSearch, submitting }: {
   return (
     <section id="top" data-section="hero" className="px-16 pt-4 tablet:px-40 tablet:pt-16 desktop:pt-24">
       <div className="mx-auto flex max-w-page flex-col">
-        <div className="grid grid-cols-1 items-end gap-8 pb-12 tablet:gap-16 tablet:pb-24 desktop:grid-cols-12 desktop:gap-32 desktop:pb-32">
-          <h1 className="font-heading text-3xl font-medium tracking-display text-text desktop:col-span-8 desktop:text-4xl">
+        <div className="flex flex-col gap-8 pb-12 tablet:gap-16 tablet:pb-24 desktop:flex-row desktop:items-end desktop:justify-between desktop:gap-24 desktop:pb-32">
+          <h1 className="shrink-0 font-heading text-3xl font-medium tracking-display text-text desktop:text-4xl">
             Авто сусіда — поруч із домом
           </h1>
-          <p className="text-base text-text-muted desktop:col-span-4 desktop:text-lg">
-            Машини від власників у семи містах заходу України. Страховка КАСКО вже в ціні.
+          <p className="max-w-text text-base text-text-muted desktop:flex-1">
+            Авто від власників у семи містах заходу України. КАСКО й підтримка 24/7 у ціні.
           </p>
         </div>
 

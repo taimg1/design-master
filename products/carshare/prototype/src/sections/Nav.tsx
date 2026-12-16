@@ -1,6 +1,6 @@
 import * as Dialog from '@radix-ui/react-dialog';
 import { ArrowRight, ChevronDown, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type React from 'react';
 import lvivPhoto from '../assets/photos/city-lviv.webp';
 import { Button, ButtonLink } from '../components/Button';
@@ -38,15 +38,29 @@ function useCurrentSection(ids: string[]) {
   return current;
 }
 
+/** Tracks whether the page has scrolled past the top header so sticky nav becomes compact. */
+function useScrolled(enabled: boolean) {
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    if (!enabled) return;
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, [enabled]);
+  return scrolled;
+}
+
 const ids = ['top', ...NAV_LINKS.map(l => l.id)];
 
 /**
- * Arc'teryx-inspired full-width mega panel for cities:
+ * Arc'teryx-inspired full-width mega panel for cities, rendered inside <nav> so it stays within the navigation landmark:
  * left rail (quick filters) + 2-column city index + right promo photo card.
  */
-function CitiesMegaPanel({ onPickCity, onClose }: { onPickCity?: (cityId: string) => void; onClose: () => void }) {
+function CitiesMegaPanel({ id, onPickCity, onClose }: { id: string; onPickCity?: (cityId: string) => void; onClose: () => void }) {
   return (
     <div
+      id={id}
       data-component="menu"
       aria-label="Міста й швидкі фільтри"
       className="mega-panel-enter border-y border-border bg-surface"
@@ -202,7 +216,11 @@ function MenuBody({ current, close, onPickCity }: {
         </div>
         <div className="flex items-center justify-between gap-12 text-xs text-text-muted">
           <span>Підтримка 24/7</span>
-          <a href="tel:0800335217" data-component="link" className="py-12 font-mono text-text underline underline-offset-4">
+          <a
+            href="tel:0800335217"
+            data-component="link"
+            className="inline-flex items-center py-16 font-mono text-xs text-text underline underline-offset-4"
+          >
             0 800 33 52 17
           </a>
         </div>
@@ -214,8 +232,10 @@ function MenuBody({ current, close, onPickCity }: {
 /**
  * Light-ground etalon navigation combining Rivian's slim balanced bar, On's 200ms growing link underline,
  * Wander's crisp typography, and Arc'teryx's expandable cities mega-panel & full-screen mobile menu.
+ * Compact sticky bar on long pages (index.html) so aria-current stays visible during scroll.
  */
 export function Nav({
+  sticky = false,
   staticMenu,
   staticMega,
   force,
@@ -223,17 +243,19 @@ export function Nav({
   caption,
   onPickCity,
 }: {
-  /** states.html only: the mobile menu rendered open inline (no portal, no scroll lock). */
+  /** Stick to top of viewport and compact on scroll (true on index.html, false on states.html). */
+  sticky?: boolean;
   staticMenu?: boolean;
-  /** states.html only: the Arc'teryx-style desktop mega panel rendered open inline. */
   staticMega?: boolean;
-  /** states.html only: forced pseudo-states per control ('logo', 'how', 'cars', 'owners', 'faq', 'cities', 'signin', 'cta', 'menu'). */
   force?: Record<string, string>;
   label?: string;
   caption?: React.ReactNode;
   onPickCity?: (cityId: string) => void;
 } = {}) {
+  const panelId = useId();
+  const navSectionRef = useRef<HTMLElement>(null);
   const current = useCurrentSection(ids);
+  const scrolled = useScrolled(sticky);
   const [menuOpen, setMenuOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
 
@@ -242,8 +264,17 @@ export function Nav({
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setMegaOpen(false);
     };
+    const onPointerDown = (e: PointerEvent) => {
+      if (navSectionRef.current && !navSectionRef.current.contains(e.target as Node)) {
+        setMegaOpen(false);
+      }
+    };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    document.addEventListener('pointerdown', onPointerDown);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.removeEventListener('pointerdown', onPointerDown);
+    };
   }, [megaOpen]);
 
   if (staticMenu) {
@@ -271,14 +302,17 @@ export function Nav({
   }
 
   const showMega = Boolean(staticMega || megaOpen);
+  const compact = sticky && scrolled && !showMega;
 
   return (
     <section
+      ref={navSectionRef}
       data-section="nav"
-      data-state={showMega ? 'panel-open' : 'default'}
+      data-state={showMega ? 'panel-open' : compact ? 'compact' : 'default'}
       className={cx(
-        'relative z-30 transition-colors duration-(--duration-fast) ease-out',
-        showMega ? 'bg-surface' : 'bg-bg',
+        'z-30 transition-colors duration-(--duration-fast) ease-out',
+        sticky ? 'sticky top-0' : 'relative',
+        showMega ? 'bg-surface' : compact ? 'border-b border-border bg-surface' : 'bg-bg',
       )}
     >
       {caption && (
@@ -287,102 +321,108 @@ export function Nav({
         </div>
       )}
 
-      <nav
-        aria-label={label}
-        className="mx-auto flex max-w-page items-center justify-between gap-24 px-16 py-12 tablet:px-40 tablet:py-16 desktop:py-24"
-      >
-        <a
-          href="#top"
-          data-component="logo"
-          data-force={force?.logo}
-          aria-label="Поруч — на головну"
-          className="inline-flex items-center rounded-sm py-8 font-heading text-xl font-medium tracking-display text-text"
+      <nav aria-label={label}>
+        <div
+          className={cx(
+            'mx-auto flex max-w-page items-center justify-between gap-24 px-16 tablet:px-40',
+            compact ? 'py-8 tablet:py-12' : 'py-12 tablet:py-16 desktop:py-24',
+          )}
         >
-          поруч
-        </a>
-
-        <ul className="hidden items-center gap-32 desktop:flex">
-          {NAV_LINKS.slice(0, 2).map(l => (
-            <li key={l.id}>
-              <a
-                href={`#${l.id}`}
-                data-component="nav-link"
-                data-force={force?.[l.id]}
-                aria-current={current === l.id || force?.[l.id] === 'current' ? 'page' : undefined}
-                className="nav-underline inline-block rounded-sm py-8 text-sm text-text"
-              >
-                {l.label}
-              </a>
-            </li>
-          ))}
-          <li>
-            <button
-              type="button"
-              data-component="nav-link"
-              data-force={force?.cities}
-              aria-expanded={showMega}
-              onClick={() => setMegaOpen(v => !v)}
-              className="nav-underline inline-flex cursor-pointer items-center gap-4 rounded-sm py-8 text-sm text-text"
-            >
-              <span>Міста</span>
-              <Icon
-                as={ChevronDown}
-                size={14}
-                className={cx('transition-transform duration-(--duration-fast) ease-out', showMega && 'rotate-180')}
-              />
-            </button>
-          </li>
-          {NAV_LINKS.slice(2).map(l => (
-            <li key={l.id}>
-              <a
-                href={`#${l.id}`}
-                data-component="nav-link"
-                data-force={force?.[l.id]}
-                aria-current={current === l.id || force?.[l.id] === 'current' ? 'page' : undefined}
-                className="nav-underline inline-block rounded-sm py-8 text-sm text-text"
-              >
-                {l.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-
-        <div className="flex items-center gap-16">
           <a
-            href="#signin"
-            data-component="link"
-            data-force={force?.signin}
-            className="nav-underline hidden rounded-sm py-8 text-sm text-text desktop:inline-block"
+            href="#top"
+            data-component="logo"
+            data-force={force?.logo}
+            aria-current={sticky && (!current || current === 'top') ? 'page' : undefined}
+            aria-label="Поруч — на головну"
+            className="inline-flex items-center rounded-sm py-8 font-heading text-xl font-medium tracking-display text-text"
           >
-            Увійти
+            поруч
           </a>
-          <span className="hidden desktop:contents">
-            <ButtonLink href="#cars" size="sm" variant="secondary" data-force={force?.cta}>
-              Знайти авто
-            </ButtonLink>
-          </span>
 
-          <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
-            <Dialog.Trigger asChild>
-              <Button variant="secondary" size="sm" data-force={force?.menu} className="desktop:hidden" aria-expanded={menuOpen}>
-                Меню
-              </Button>
-            </Dialog.Trigger>
-            <Dialog.Portal>
-              <Dialog.Content
-                data-section="nav"
-                data-component="menu"
-                aria-describedby={undefined}
-                className={`fixed inset-0 z-50 ${MENU_PANEL}`}
+          <ul className="hidden items-center gap-32 desktop:flex">
+            {NAV_LINKS.slice(0, 2).map(l => (
+              <li key={l.id}>
+                <a
+                  href={`#${l.id}`}
+                  data-component="nav-link"
+                  data-force={force?.[l.id]}
+                  aria-current={current === l.id || force?.[l.id] === 'current' ? 'page' : undefined}
+                  className="nav-underline inline-block rounded-sm py-8 text-sm text-text"
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+            <li>
+              <button
+                type="button"
+                data-component="nav-link"
+                data-force={force?.cities}
+                aria-expanded={showMega}
+                aria-controls={panelId}
+                onClick={() => setMegaOpen(v => !v)}
+                className="nav-underline inline-flex cursor-pointer items-center gap-4 rounded-sm py-8 text-sm text-text"
               >
-                <MenuBody current={current} close={() => setMenuOpen(false)} onPickCity={onPickCity} />
-              </Dialog.Content>
-            </Dialog.Portal>
-          </Dialog.Root>
-        </div>
-      </nav>
+                <span>Міста</span>
+                <Icon
+                  as={ChevronDown}
+                  size={14}
+                  className={cx('transition-transform duration-(--duration-fast) ease-out', showMega && 'rotate-180')}
+                />
+              </button>
+            </li>
+            {NAV_LINKS.slice(2).map(l => (
+              <li key={l.id}>
+                <a
+                  href={`#${l.id}`}
+                  data-component="nav-link"
+                  data-force={force?.[l.id]}
+                  aria-current={current === l.id || force?.[l.id] === 'current' ? 'page' : undefined}
+                  className="nav-underline inline-block rounded-sm py-8 text-sm text-text"
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
 
-      {showMega && <CitiesMegaPanel onPickCity={onPickCity} onClose={() => setMegaOpen(false)} />}
+          <div className="flex items-center gap-16">
+            <a
+              href="#signin"
+              data-component="link"
+              data-force={force?.signin}
+              className="nav-underline hidden rounded-sm py-8 text-sm text-text desktop:inline-block"
+            >
+              Увійти
+            </a>
+            <span className="hidden desktop:contents">
+              <ButtonLink href="#cars" size="sm" variant="secondary" data-force={force?.cta}>
+                Знайти авто
+              </ButtonLink>
+            </span>
+
+            <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
+              <Dialog.Trigger asChild>
+                <Button variant="secondary" size="sm" data-force={force?.menu} className="desktop:hidden" aria-expanded={menuOpen}>
+                  Меню
+                </Button>
+              </Dialog.Trigger>
+              <Dialog.Portal>
+                <Dialog.Content
+                  data-section="nav"
+                  data-component="menu"
+                  aria-describedby={undefined}
+                  className={`fixed inset-0 z-50 ${MENU_PANEL}`}
+                >
+                  <MenuBody current={current} close={() => setMenuOpen(false)} onPickCity={onPickCity} />
+                </Dialog.Content>
+              </Dialog.Portal>
+            </Dialog.Root>
+          </div>
+        </div>
+
+        {showMega && <CitiesMegaPanel id={panelId} onPickCity={onPickCity} onClose={() => setMegaOpen(false)} />}
+      </nav>
     </section>
   );
 }

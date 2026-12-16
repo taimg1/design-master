@@ -78,10 +78,10 @@ export function CategoryTabs({
             data-force={force?.[tab.id]}
             onClick={() => onChange(tab.id)}
             className={cx(
-              'cursor-pointer rounded-full px-16 py-12 text-sm font-medium transition-colors duration-(--duration-fast) ease-out tablet:py-8',
+              'cursor-pointer rounded-full border px-16 py-12 text-sm font-medium transition-colors duration-(--duration-fast) ease-out tablet:py-8',
               selected
-                ? 'bg-surface-inverse text-text-inverse'
-                : 'border border-border bg-surface text-text hover:border-border-strong hover:bg-surface-alt',
+                ? 'border-transparent bg-surface-inverse text-text-inverse'
+                : 'border-border bg-surface text-text hover:border-border-strong hover:bg-surface-alt',
               'disabled:cursor-not-allowed disabled:border-border disabled:bg-surface-alt disabled:text-text-muted',
             )}
           >
@@ -165,9 +165,11 @@ export function CatalogGrid({ status, cityId, from, to, onShowNeighbour, onChang
           </div>
         )}
 
-        <div className="flex justify-center pt-8">
-          <ButtonLink href="#all-cars" variant="ghost">Показати всі {TOTAL_CARS} авто</ButtonLink>
-        </div>
+        {status !== 'empty' && (
+          <div className="flex justify-center pt-8">
+            <ButtonLink href="#all-cars" variant="ghost">Показати всі {TOTAL_CARS} авто</ButtonLink>
+          </div>
+        )}
       </div>
     </section>
   );

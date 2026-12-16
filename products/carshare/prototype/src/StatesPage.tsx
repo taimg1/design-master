@@ -138,7 +138,7 @@ export function StatesPage() {
               force={{ submit: 'focus-visible' }}
             />
           </State>
-          <State label="error: return date missing · dates focus-visible" className="pt-24">
+          <State label="error: return date missing · dates focus-visible">
             <SearchBar
               bordered
               label="Пошук авто: помилка, немає дати повернення"
@@ -149,7 +149,7 @@ export function StatesPage() {
               force={{ dates: 'focus-visible' }}
             />
           </State>
-          <State label="submitting (loading)" className="pt-24">
+          <State label="submitting (loading)">
             <SearchBar
               bordered
               label="Пошук авто: пошук триває"
@@ -242,6 +242,15 @@ export function StatesPage() {
                 </div>
               </div>
 
+              <div className="flex flex-col gap-12 border-t border-border pt-16">
+                <p className="font-mono text-xs text-text-muted uppercase">button link (ghost) · default / hover / focus-visible</p>
+                <div className="flex flex-wrap items-center gap-12">
+                  <ButtonLink href="#cars" variant="ghost">Показати всі 186 авто</ButtonLink>
+                  <ButtonLink href="#cars" variant="ghost" data-force="hover">Показати всі 186 авто</ButtonLink>
+                  <ButtonLink href="#cars" variant="ghost" data-force="focus-visible">Показати всі 186 авто</ButtonLink>
+                </div>
+              </div>
+
               <div className="flex flex-wrap items-center gap-16 border-t border-border pt-16">
                 <Button variant="ghost" size="sm" onClick={() => setRevealKey(k => k + 1)}>
                   Програти появу
@@ -251,10 +260,6 @@ export function StatesPage() {
                 </p>
               </div>
             </div>
-          </div>
-
-          <div className="flex flex-wrap gap-16">
-            <ButtonLink href="#cars" variant="secondary" data-force="hover">Показати всі 186 авто · hover</ButtonLink>
           </div>
         </div>
       </Sheet>

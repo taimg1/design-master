@@ -31,7 +31,7 @@ export default function App() {
 
   return (
     <>
-      <Nav onPickCity={city => run({ ...search, city })} />
+      <Nav sticky onPickCity={city => run({ ...search, city })} />
       <main>
         <Hero
           initial={{ city: search.city, range: { from: search.from, to: search.to } }}

@@ -43,8 +43,7 @@ const PANEL =
 
 /**
  * Wander-inspired segmented white search pill with a single Rivian amber primary CTA.
- * On desktop/tablet it floats cleanly inside the hero's rounded media frame (full pill);
- * on mobile it stacks into a crisp bordered card right below the portrait photo.
+ * Validation errors render in normal flow (never overlapping the hero proof strip or neighbouring specimens).
  */
 export function SearchBar({
   initial,
@@ -171,23 +170,27 @@ export function SearchBar({
               </Popover.Content>
             </Popover.Portal>
           </Popover.Root>
-
-          {shownError && (
-            <p
-              id={`${id}-dates-error`}
-              role="alert"
-              className="flex items-center gap-8 rounded-sm bg-surface px-12 py-8 text-sm text-danger tablet:absolute tablet:top-full tablet:left-0 tablet:mt-16 tablet:border tablet:border-danger tablet:whitespace-nowrap"
-            >
-              <Icon as={CircleAlert} size={16} className="shrink-0" />
-              {shownError}
-            </p>
-          )}
         </div>
 
         <Button type="submit" loading={submitting} data-force={force?.submit} className="w-full shrink-0 tablet:w-auto">
           {submitting ? 'Шукаємо…' : 'Знайти авто'}
         </Button>
       </form>
+
+      {/* In-flow validation error aligned under the Dates field on tablet+ and full-width on mobile. */}
+      {shownError && (
+        <div className="tablet:grid tablet:grid-cols-2 tablet:gap-16">
+          <div aria-hidden="true" className="hidden tablet:block" />
+          <p
+            id={`${id}-dates-error`}
+            role="alert"
+            className="flex items-center gap-8 self-start rounded-sm border border-danger bg-surface px-12 py-8 text-sm text-danger"
+          >
+            <Icon as={CircleAlert} size={16} className="shrink-0" />
+            <span>{shownError}</span>
+          </p>
+        </div>
+      )}
 
       {staticOpen && (
         <div data-component="date-picker" data-state="open" className={PANEL}>

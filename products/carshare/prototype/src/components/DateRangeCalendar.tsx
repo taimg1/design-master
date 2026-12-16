@@ -46,9 +46,9 @@ export function DateRangeCalendar({ value, onChange }: { value: Range; onChange:
           onClick={() => shift(-1)}
           disabled={atFirstMonth}
           aria-label="Попередній місяць"
-          className="flex cursor-pointer items-center justify-center rounded-full p-12 text-text transition-colors duration-(--duration-fast) ease-out hover:bg-surface-alt active:bg-border disabled:cursor-not-allowed disabled:text-border-strong disabled:hover:bg-transparent"
+          className="flex cursor-pointer items-center justify-center rounded-full p-16 text-text transition-colors duration-(--duration-fast) ease-out hover:bg-surface-alt active:bg-border disabled:cursor-not-allowed disabled:text-border-strong disabled:hover:bg-transparent"
         >
-          <Icon as={ChevronLeft} size={18} />
+          <Icon as={ChevronLeft} size={16} />
         </button>
         <p className="font-heading text-lg font-medium tracking-display" aria-live="polite">
           {MONTHS[view.m]} {view.y}
@@ -57,9 +57,9 @@ export function DateRangeCalendar({ value, onChange }: { value: Range; onChange:
           type="button"
           onClick={() => shift(1)}
           aria-label="Наступний місяць"
-          className="flex cursor-pointer items-center justify-center rounded-full p-12 text-text transition-colors duration-(--duration-fast) ease-out hover:bg-surface-alt active:bg-border"
+          className="flex cursor-pointer items-center justify-center rounded-full p-16 text-text transition-colors duration-(--duration-fast) ease-out hover:bg-surface-alt active:bg-border"
         >
-          <Icon as={ChevronRight} size={18} />
+          <Icon as={ChevronRight} size={16} />
         </button>
       </div>
 
@@ -98,7 +98,7 @@ export function DateRangeCalendar({ value, onChange }: { value: Range; onChange:
                     aria-label={`${day.getDate()} ${MONTHS[day.getMonth()].toLowerCase()}${sameDay(day, TODAY) ? ', сьогодні' : ''}`}
                     onClick={() => pick(day)}
                     className={cx(
-                      // 44px tall touch target on 390px phones.
+                      // 44px+ tall touch target on 390px phones.
                       'flex w-full cursor-pointer items-center justify-center rounded-full px-12 py-12 font-mono text-sm transition-colors duration-(--duration-fast) ease-out tablet:px-16',
                       isFrom || isTo
                         ? 'bg-surface-inverse font-medium text-text-inverse hover:bg-text-muted'
