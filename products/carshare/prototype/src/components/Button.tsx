@@ -1,45 +1,48 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from 'react';
 import { cx } from './cx';
 
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'on-photo' | 'inverse';
+/**
+ * Pill buttons from styles/carshare/etalon-light (six of eight etalons use pills; Rivian's amber for the one action).
+ * primary: amber, the single main action of a block. secondary: ink. ghost: hairline outline. inverse: light pill on
+ * the dark tray and footer. Every variant designs hover, focus-visible, active (press 0.97), disabled and loading.
+ */
+export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'inverse';
 type Size = 'md' | 'sm';
 
 const base =
-  'inline-flex items-center justify-center gap-8 rounded-full font-body font-semibold whitespace-nowrap ' +
-  'transition-colors duration-(--duration-base) ease-out cursor-pointer ' +
-  'disabled:cursor-not-allowed aria-disabled:cursor-not-allowed';
+  'inline-flex items-center justify-center gap-8 rounded-full border font-medium whitespace-nowrap cursor-pointer select-none ' +
+  'transition duration-(--duration-fast) ease-out not-disabled:active:scale-97 ' +
+  'disabled:cursor-not-allowed aria-busy:cursor-progress';
 
+// md is 50 px tall (12 + 24 line + 1 px border each side), sm is 46 px: both are touch targets on a phone.
+// Base sets the width only; each variant sets one border colour (transparent except on ghost and on disabled), where it keeps the silhouette on grey trays.
 const sizes: Record<Size, string> = {
   md: 'px-24 py-12 text-base',
-  sm: 'px-16 py-8 text-sm',
+  sm: 'px-16 py-12 text-sm',
 };
 
-// Every variant designs hover, active, focus-visible, disabled and loading. Loading is aria-busy on top of disabled and
-// shows the pressed fill, so it reads as "working", while disabled is flat and muted. Hover applies to anything not disabled (links included).
+// Disabled is flat and muted; loading (aria-busy on top of disabled) keeps the variant's colour and shows a spinner.
 const variants: Record<ButtonVariant, string> = {
   primary:
-    'bg-accent text-on-accent not-disabled:hover:bg-accent-hover active:bg-surface-inverse ' +
-    'disabled:bg-border disabled:text-text-muted aria-busy:bg-accent-hover aria-busy:text-on-accent',
+    'border-transparent bg-accent text-on-accent hover:bg-accent-hover ' +
+    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-transparent aria-busy:bg-accent-hover aria-busy:text-on-accent',
   secondary:
-    'border border-border bg-surface text-text not-disabled:hover:border-text-muted active:bg-surface-alt ' +
-    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted ' +
-    'aria-busy:border-text-muted aria-busy:bg-surface-alt aria-busy:text-text',
+    'border-transparent bg-surface-inverse text-text-inverse hover:bg-text-muted ' +
+    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-transparent aria-busy:bg-surface-inverse aria-busy:text-text-inverse',
   ghost:
-    'text-text underline-offset-4 not-disabled:hover:underline active:text-text-muted disabled:text-text-muted disabled:no-underline ' +
-    'aria-busy:text-text aria-busy:underline',
-  // Light pill for dark (surface-inverse) chapters, where the pine accent would not stand out.
+    'border-border-strong text-text hover:bg-surface-alt ' +
+    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-border-strong aria-busy:bg-transparent aria-busy:text-text',
   inverse:
-    'bg-surface text-text not-disabled:hover:bg-surface-alt active:bg-border focus-visible:outline-text-inverse ' +
-    'disabled:text-text-muted disabled:opacity-50 ' +
-    'aria-busy:bg-surface-alt aria-busy:text-text aria-busy:opacity-100',
-  'on-photo':
-    'border border-text-inverse text-text-inverse not-disabled:hover:bg-text-inverse not-disabled:hover:text-text active:bg-surface-alt active:text-text ' +
-    'focus-visible:outline-text-inverse disabled:border-dashed disabled:opacity-50 ' +
-    'aria-busy:border-solid aria-busy:bg-text-inverse aria-busy:text-text aria-busy:opacity-100',
+    'border-transparent bg-surface text-text hover:bg-border focus-visible:outline-text-inverse ' +
+    'disabled:border-text-muted disabled:bg-text-muted disabled:text-text-inverse aria-busy:border-transparent aria-busy:bg-surface aria-busy:text-text',
 };
 
 export const buttonClass = (variant: ButtonVariant = 'primary', size: Size = 'md', extra?: string) =>
   cx(base, sizes[size], variants[variant], extra);
+
+export function Spinner() {
+  return <span aria-hidden="true" className="spin size-16 shrink-0 rounded-full border-2 border-current border-r-transparent" />;
+}
 
 type Common = { variant?: ButtonVariant; size?: Size; children: ReactNode; className?: string };
 
@@ -54,6 +57,7 @@ export function Button({ variant = 'primary', size = 'md', loading, className, c
       aria-busy={loading || undefined}
       {...rest}
     >
+      {loading && <Spinner />}
       {children}
     </button>
   );
@@ -64,6 +68,26 @@ export function ButtonLink({ variant = 'primary', size = 'md', className, childr
   return (
     <a data-component="button" data-variant={variant} className={buttonClass(variant, size, className)} {...rest}>
       {children}
+    </a>
+  );
+}
+
+/** Text link with an arrow that nudges 4 px on hover (On, etalon-light preview). */
+export function ArrowLink({ children, className, tone = 'default', ...rest }:
+  { children: ReactNode; className?: string; tone?: 'default' | 'inverse' } & AnchorHTMLAttributes<HTMLAnchorElement>) {
+  return (
+    <a
+      data-component="link"
+      className={cx(
+        'group/link inline-flex items-center gap-8 rounded-sm py-12 font-medium underline decoration-transparent underline-offset-8',
+        'transition duration-(--duration-fast) ease-out hover:decoration-current active:opacity-70',
+        tone === 'inverse' && 'text-text-inverse focus-visible:outline-text-inverse',
+        className,
+      )}
+      {...rest}
+    >
+      {children}
+      <span aria-hidden="true" className="transition-transform duration-(--duration-fast) ease-out group-hover/link:translate-x-4">→</span>
     </a>
   );
 }

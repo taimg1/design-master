@@ -1,6 +1,6 @@
-import { ArrowRight } from 'lucide-react';
 import { Accordion, type AccordionItem } from '../components/Accordion';
-import { Icon } from '../components/Icon';
+import { ArrowLink } from '../components/Button';
+import { stagger } from '../lib/motion';
 
 // Ordered by how often renters ask before booking.
 export const FAQ: AccordionItem[] = [
@@ -14,18 +14,17 @@ export const FAQ: AccordionItem[] = [
   { q: 'Що робити, якщо сталася аварія?', a: 'Зателефонуйте 0 800 33 52 17 — цілодобово й безкоштовно. Ми викличемо поліцію й евакуатор і допоможемо оформити страховий випадок; власнику повідомимо самі.' },
 ];
 
+/** Mercury hairline accordion; the question column on the left, ordered by how often renters ask. */
 export function Faq() {
   return (
-    <section id="faq" data-section="faq" className="px-24 py-64 tablet:px-40 tablet:py-96">
-      <div className="mx-auto grid max-w-page grid-cols-1 gap-40 desktop:grid-cols-12 desktop:gap-64">
-        <div className="flex flex-col items-start gap-16 desktop:col-span-4">
-          <h2 className="tracking-display text-2xl tablet:text-3xl">Питання перед поїздкою</h2>
-          <p className="text-text-muted">Не знайшли відповідь? Напишіть нам — відповідаємо в середньому за 4 хвилини.</p>
-          <a href="#contacts" data-component="link" className="inline-flex items-center gap-8 rounded-sm py-12 font-semibold underline underline-offset-4 hover:text-accent-hover active:text-text-muted">
-            Написати в підтримку <Icon as={ArrowRight} size={18} />
-          </a>
+    <section id="faq" data-section="faq" data-reveal className="px-16 pt-80 pb-128 tablet:px-40 tablet:pt-96">
+      <div className="mx-auto grid max-w-page grid-cols-1 gap-40 desktop:grid-cols-12 desktop:gap-56">
+        <div className="flex flex-col items-start gap-12 desktop:col-span-4">
+          <h2 className="rv tracking-display text-2xl tablet:text-3xl">Питання перед поїздкою</h2>
+          <p className="rv text-text-muted" style={stagger(1)}>Не знайшли відповідь? Напишіть нам — відповідаємо в середньому за 4 хвилини.</p>
+          <ArrowLink href="#contacts" className="rv" style={stagger(2)}>Написати в підтримку</ArrowLink>
         </div>
-        <div className="desktop:col-span-8">
+        <div className="rv desktop:col-span-8" style={stagger(2)}>
           <Accordion items={FAQ} />
         </div>
       </div>
