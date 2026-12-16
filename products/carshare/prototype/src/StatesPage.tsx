@@ -133,7 +133,7 @@ export function StatesPage() {
       <Sheet section="form" title="Кнопки, посилання, вибір" note="Кожен варіант кнопки в усіх станах; посилання зі стрілкою; сортування; вкладки класів авто; калькулятор власника.">
         <div className="flex flex-col gap-24">
           {VARIANTS.map(v => (
-            <div key={v.id} className={cx('flex flex-col gap-12 rounded-lg p-24', v.dark ? 'bg-surface-inverse text-text-inverse' : 'bg-surface-alt')}>
+            <div key={v.id} className={cx('flex flex-col gap-12 rounded-lg p-24', v.dark ? 'bg-surface-inverse text-text-inverse' : 'border border-border bg-bg')}>
               <p className={cx('font-mono text-xs', v.dark ? 'text-text-inverse-muted' : 'text-text-muted')}>{v.label}</p>
               <div className="flex flex-wrap items-center gap-16">
                 {BUTTON_STATES.map(s => (
@@ -154,7 +154,7 @@ export function StatesPage() {
           ))}
 
           <div className="grid grid-cols-1 gap-24 desktop:grid-cols-2">
-            <div className="flex flex-col gap-12 rounded-lg bg-surface-alt p-24">
+            <div className="flex flex-col gap-12 rounded-lg border border-border bg-bg p-24">
               <p className="font-mono text-xs text-text-muted">arrow link: default · hover · focus-visible · active</p>
               <div className="flex flex-wrap gap-x-24">
                 {(['', 'hover', 'focus-visible', 'active'] as const).map(s => (
@@ -162,7 +162,7 @@ export function StatesPage() {
                 ))}
               </div>
             </div>
-            <div className="flex flex-col gap-12 rounded-lg bg-surface-alt p-24">
+            <div className="flex flex-col gap-12 rounded-lg border border-border bg-bg p-24">
               <p className="font-mono text-xs text-text-muted">sort select: default · hover · focus-visible · disabled</p>
               <div className="flex flex-wrap gap-12">
                 {(['', 'hover', 'focus-visible', 'disabled'] as const).map(st => (
@@ -171,13 +171,13 @@ export function StatesPage() {
                 ))}
               </div>
             </div>
-            <div className="flex flex-col gap-12 rounded-lg bg-surface-alt p-24">
+            <div className="flex flex-col gap-12 rounded-lg border border-border bg-bg p-24">
               <p className="font-mono text-xs text-text-muted">class tabs: «Усі» selected · «Седани» hover · «Універсали» focus-visible · «Позашляховики» active</p>
               <KindTabs value="all" onChange={noop} counts={COUNTS} force={{ hatch: 'hover', wagon: 'focus-visible', suv: 'active' }} />
               <p className="pt-12 font-mono text-xs text-text-muted">disabled while results load</p>
               <KindTabs value="all" onChange={noop} counts={COUNTS} disabled />
             </div>
-            <div className="flex flex-col gap-12 rounded-lg bg-surface-alt p-24">
+            <div className="flex flex-col gap-12 rounded-lg border border-border bg-bg p-24">
               <p className="font-mono text-xs text-text-muted">owner estimate: select focus-visible · range hover</p>
               <EarningsEstimate force={{ select: 'focus-visible', range: 'hover' }} />
             </div>

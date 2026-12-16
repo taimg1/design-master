@@ -91,7 +91,7 @@ export function EarningsEstimate({ force }: { force?: { select?: string; range?:
           max={20}
           value={days}
           onChange={e => setDays(Number(e.target.value))}
-          className="w-full cursor-pointer rounded-sm py-12 accent-surface-inverse"
+          className="w-full cursor-pointer rounded-sm py-16 accent-surface-inverse"
         />
       </label>
       <p aria-live="polite" className="flex flex-col gap-4 border-t border-border pt-12">

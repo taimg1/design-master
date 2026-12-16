@@ -10,11 +10,12 @@ export type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'inverse';
 type Size = 'md' | 'sm';
 
 const base =
-  'inline-flex items-center justify-center gap-8 rounded-full font-medium whitespace-nowrap cursor-pointer select-none ' +
+  'inline-flex items-center justify-center gap-8 rounded-full border border-transparent font-medium whitespace-nowrap cursor-pointer select-none ' +
   'transition duration-(--duration-fast) ease-out not-disabled:active:scale-97 ' +
   'disabled:cursor-not-allowed aria-busy:cursor-progress';
 
-// md is 48 px tall (12 + 24 line), sm is 44 px (12 + 20): both are touch targets on a phone.
+// md is 50 px tall (12 + 24 line + 1 px border each side), sm is 46 px: both are touch targets on a phone.
+// The border is transparent except on ghost and on disabled, where it keeps the silhouette on grey trays.
 const sizes: Record<Size, string> = {
   md: 'px-24 py-12 text-base',
   sm: 'px-16 py-12 text-sm',
@@ -24,16 +25,16 @@ const sizes: Record<Size, string> = {
 const variants: Record<ButtonVariant, string> = {
   primary:
     'bg-accent text-on-accent hover:bg-accent-hover ' +
-    'disabled:bg-surface-alt disabled:text-text-muted aria-busy:bg-accent-hover aria-busy:text-on-accent',
+    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-transparent aria-busy:bg-accent-hover aria-busy:text-on-accent',
   secondary:
     'bg-surface-inverse text-text-inverse hover:bg-text-muted ' +
-    'disabled:bg-surface-alt disabled:text-text-muted aria-busy:bg-surface-inverse aria-busy:text-text-inverse',
+    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-transparent aria-busy:bg-surface-inverse aria-busy:text-text-inverse',
   ghost:
-    'border border-border-strong text-text hover:bg-surface-alt ' +
-    'disabled:border-surface-alt disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-border-strong aria-busy:bg-transparent aria-busy:text-text',
+    'border-border-strong text-text hover:bg-surface-alt ' +
+    'disabled:border-border disabled:bg-surface-alt disabled:text-text-muted aria-busy:border-border-strong aria-busy:bg-transparent aria-busy:text-text',
   inverse:
     'bg-surface text-text hover:bg-border focus-visible:outline-text-inverse ' +
-    'disabled:bg-text-muted disabled:text-text-inverse aria-busy:bg-surface aria-busy:text-text',
+    'disabled:border-text-muted disabled:bg-text-muted disabled:text-text-inverse aria-busy:border-transparent aria-busy:bg-surface aria-busy:text-text',
 };
 
 export const buttonClass = (variant: ButtonVariant = 'primary', size: Size = 'md', extra?: string) =>

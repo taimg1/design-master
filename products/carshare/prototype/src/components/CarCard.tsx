@@ -55,9 +55,9 @@ export function CarCard({ car, days, state = 'default', forceState }: {
               href={`#car-${car.id}`}
               aria-disabled={unavailable || undefined}
               className={cx(
-                'underline decoration-transparent underline-offset-4 outline-none transition duration-(--duration-fast) ease-out after:absolute after:inset-0',
+                'underline underline-offset-4 outline-none transition duration-(--duration-fast) ease-out after:absolute after:inset-0',
+                forceState === 'hover' ? 'decoration-current' : 'decoration-transparent',
                 !unavailable && 'group-hover:decoration-current',
-                forceState === 'hover' && 'decoration-current',
               )}
             >
               {car.model}, {car.year}

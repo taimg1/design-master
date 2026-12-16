@@ -5,12 +5,12 @@ export function motionAllowed(): boolean {
   return !navigator.webdriver && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
-/** Marks every [data-reveal] block with data-revealed once a fifth of it is on screen. */
+/** Marks every [data-reveal] block with data-revealed as soon as its top is 80 px into the screen (tall blocks too). */
 export function observeReveals(root: ParentNode = document): () => void {
   const els = [...root.querySelectorAll<HTMLElement>('[data-reveal]')];
   const io = new IntersectionObserver(entries => {
     for (const e of entries) if (e.isIntersecting) { e.target.setAttribute('data-revealed', ''); io.unobserve(e.target); }
-  }, { threshold: 0.2 });
+  }, { threshold: 0, rootMargin: '0px 0px -80px 0px' });
   els.forEach(el => io.observe(el));
   return () => io.disconnect();
 }

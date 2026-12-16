@@ -37,7 +37,7 @@ export function Footer() {
             <nav key={g.title} aria-label={g.title} className="flex flex-col gap-8 desktop:col-span-2">
               <h2 className="text-sm font-medium">{g.title}</h2>
               <ul className="flex flex-col">
-                {g.links.map(l => <li key={l}><a href="#" data-component="link" className={`${link} inline-flex py-12 text-sm text-text-inverse-muted hover:text-text-inverse active:text-text-inverse tablet:py-4`}>{l}</a></li>)}
+                {g.links.map(l => <li key={l}><a href="#" data-component="link" className={`${link} flex py-12 text-sm text-text-inverse-muted hover:text-text-inverse active:text-text-inverse tablet:inline-flex tablet:py-4`}>{l}</a></li>)}
               </ul>
             </nav>
           ))}
@@ -46,21 +46,21 @@ export function Footer() {
         <div id="contacts" className="flex flex-col gap-24 border-t border-text-muted pt-24 tablet:flex-row tablet:items-start tablet:justify-between">
           <div className="flex flex-col gap-4">
             <p className="text-sm text-text-inverse-muted">Підтримка 24/7, безкоштовно по Україні</p>
-            <a href="tel:0800335217" data-component="link" className={`${link} self-start font-mono text-xl`}>0 800 33 52 17</a>
+            <a href="tel:0800335217" data-component="link" className={`${link} inline-flex self-start py-8 font-mono text-xl`}>0 800 33 52 17</a>
           </div>
-          <ul className="flex flex-wrap gap-x-24 text-sm">
-            <li><a href="#telegram" data-component="link" className={`${link} inline-flex py-12`}>Telegram</a></li>
-            <li><a href="#viber" data-component="link" className={`${link} inline-flex py-12`}>Viber</a></li>
-            <li><a href="mailto:help@poruch.example" data-component="link" className={`${link} inline-flex py-12`}>help@poruch.example</a></li>
+          <ul className="-mx-8 flex flex-wrap gap-x-16 text-sm tablet:mx-0 tablet:gap-x-24">
+            <li><a href="#telegram" data-component="link" className={`${link} inline-flex px-8 py-12 tablet:px-0`}>Telegram</a></li>
+            <li><a href="#viber" data-component="link" className={`${link} inline-flex px-8 py-12 tablet:px-0`}>Viber</a></li>
+            <li><a href="mailto:help@poruch.example" data-component="link" className={`${link} inline-flex px-8 py-12 tablet:px-0`}>help@poruch.example</a></li>
           </ul>
         </div>
 
         <div className="flex flex-col gap-8 text-xs text-text-inverse-muted tablet:flex-row tablet:items-center tablet:justify-between">
           <p>© 2026 Поруч · Україна, гривні · Демонстраційний прототип, не реальний сервіс.</p>
           <ul className="flex flex-wrap gap-x-24">
-            <li><a href="#terms" data-component="link" className={`${link} inline-flex py-12`}>Умови користування</a></li>
-            <li><a href="#privacy" data-component="link" className={`${link} inline-flex py-12`}>Конфіденційність</a></li>
-            <li><a href="#insurance-terms" data-component="link" className={`${link} inline-flex py-12`}>Правила страхування</a></li>
+            <li><a href="#terms" data-component="link" className={`${link} inline-flex py-16 tablet:py-8`}>Умови користування</a></li>
+            <li><a href="#privacy" data-component="link" className={`${link} inline-flex py-16 tablet:py-8`}>Конфіденційність</a></li>
+            <li><a href="#insurance-terms" data-component="link" className={`${link} inline-flex py-16 tablet:py-8`}>Правила страхування</a></li>
           </ul>
         </div>
       </div>

@@ -36,7 +36,7 @@ export function SortSelect({ value, onChange, disabled, force, label = 'Сорт
   label?: string;
 }) {
   return (
-    <label className="relative flex shrink-0 items-center">
+    <label className="relative flex shrink-0 items-center self-start tablet:self-auto">
       <Icon as={ArrowUpDown} size={16} className="pointer-events-none absolute left-16 text-text-muted" />
       <select
         data-component="select"
@@ -64,7 +64,15 @@ export function KindTabs({ value, onChange, disabled, counts, force }: {
   force?: Partial<Record<Kind, string>>;
 }) {
   return (
-    <div role="tablist" aria-label="Клас авто" data-component="tabs" className="-mx-16 flex gap-8 overflow-x-auto px-16 tablet:mx-0 tablet:flex-wrap tablet:px-0">
+    <div
+      role="tablist"
+      aria-label="Клас авто"
+      data-component="tabs"
+      // A scrollable row on phones: padded 8 px each way so focus rings are not clipped; focusable while its tabs are
+      // disabled, so it can still be scrolled from the keyboard.
+      tabIndex={disabled ? 0 : undefined}
+      className="-mx-16 -my-8 flex gap-8 overflow-x-auto px-16 py-8 tablet:m-0 tablet:flex-wrap tablet:overflow-visible tablet:p-0"
+    >
       {KINDS.map(k => {
         const selected = value === k.id;
         return (
@@ -81,11 +89,11 @@ export function KindTabs({ value, onChange, disabled, counts, force }: {
               'transition duration-(--duration-fast) ease-out not-disabled:active:scale-97 disabled:cursor-not-allowed',
               selected
                 ? 'border-surface-inverse bg-surface-inverse text-text-inverse disabled:border-surface-alt disabled:bg-surface-alt disabled:text-text-muted'
-                : 'border-border text-text hover:border-border-strong hover:bg-surface-alt disabled:text-text-muted',
+                : 'border-border text-text not-disabled:hover:border-border-strong not-disabled:hover:bg-surface-alt disabled:text-text-muted',
             )}
           >
             {k.label}
-            <span className={cx('font-mono text-xs', selected ? 'text-text-inverse-muted' : 'text-text-muted')}>{counts[k.id]}</span>
+            <span className={cx('font-mono text-xs', selected && !disabled ? 'text-text-inverse-muted' : 'text-text-muted')}>{counts[k.id]}</span>
           </button>
         );
       })}

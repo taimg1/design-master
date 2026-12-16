@@ -1,6 +1,6 @@
 import * as Dialog from '@radix-ui/react-dialog';
 import { ChevronDown, Menu, X } from 'lucide-react';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type React from 'react';
 import road from '../assets/photos/road-carpathians.webp';
 import { ButtonLink } from '../components/Button';
@@ -124,7 +124,7 @@ function MenuBody({ current, close }: { current: string | null; close: () => voi
         </div>
       </div>
       <div className="flex items-end justify-between gap-16 pt-40">
-        <p className="text-sm text-text-muted">Підтримка 24/7<br /><a href="tel:0800335217" data-component="link" className="font-mono text-text">0 800 33 52 17</a></p>
+        <p className="text-sm text-text-muted">Підтримка 24/7<br /><a href="tel:0800335217" data-component="link" className="inline-flex rounded-sm py-12 font-mono text-text">0 800 33 52 17</a></p>
         <Dialog.Close
           data-component="button"
           data-variant="secondary"
@@ -164,6 +164,7 @@ export function Nav({ forceState, staticMenu, inFlow, force, label = 'Голов
   const [panelOpen, setPanelOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const carsButton = useRef<HTMLButtonElement>(null);
+  const panelId = useId();
   const shell = useRef<HTMLElement>(null);
   const state: NavState = forceState ?? (panelOpen ? 'open' : scrolled ? 'floating' : 'top');
   const open = state === 'open';
@@ -231,7 +232,7 @@ export function Nav({ forceState, staticMenu, inFlow, force, label = 'Голов
           )}
         >
           <nav aria-label={label} className={cx('mx-auto flex max-w-page items-center justify-between gap-24 py-12', state === 'floating' ? 'px-16 tablet:px-24' : 'px-16 tablet:px-40')}>
-            <a href="#top" data-component="logo" data-force={force?.logo} aria-label="Поруч — на головну" className="rounded-sm py-4 text-xl font-medium tracking-display">
+            <a href="#top" data-component="logo" data-force={force?.logo} aria-label="Поруч — на головну" className="rounded-sm py-8 text-xl font-medium tracking-display">
               поруч
             </a>
 
@@ -245,7 +246,7 @@ export function Nav({ forceState, staticMenu, inFlow, force, label = 'Голов
                       data-component="nav-link"
                       data-force={force?.[l.id]}
                       aria-expanded={open}
-                      aria-controls="nav-cars-panel"
+                      aria-controls={panelId}
                       aria-current={current === l.id || force?.[l.id] === 'current' ? 'true' : undefined}
                       onClick={() => setPanelOpen(v => !v)}
                       className={cx(linkClass, 'inline-flex cursor-pointer items-center gap-4')}
@@ -294,7 +295,7 @@ export function Nav({ forceState, staticMenu, inFlow, force, label = 'Голов
           </nav>
 
           <div
-            id="nav-cars-panel"
+            id={panelId}
             data-component="menu"
             data-open={open}
             className={cx('nav-panel hidden desktop:block', open ? 'visible translate-y-0 opacity-100' : 'invisible absolute inset-x-0 -translate-y-8 opacity-0')}
