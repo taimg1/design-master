@@ -1,0 +1,114 @@
+{
+ "url": "https://www.polestar.com/uk/",
+ "measuredAt": "2026-12-16",
+ "section": "cta",
+ "measuredAs": "cta",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Polestar Unica"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 188
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "80",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 96
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 3
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "110",
+      "count": 3
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 3
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Polestar Unica"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 204
+     },
+     {
+      "value": "11.7",
+      "count": 4
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 104
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 3
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "47.9911",
+      "count": 3
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 3
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  }
+ ]
+}

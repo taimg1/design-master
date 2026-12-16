@@ -1,0 +1,222 @@
+{
+ "url": "https://www.rapha.cc/",
+ "measuredAt": "2026-12-16",
+ "section": "hero",
+ "measuredAs": "hero",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "trade-gothic-next",
+    "tradeGothic20"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 120
+     },
+     {
+      "value": "-1",
+      "count": 8
+     },
+     {
+      "value": "-32",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "128",
+      "count": 1
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 68
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.25) 50%, rgba(0, 0, 0, 0.6) 100%)",
+      "count": 1
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 7
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 6
+     },
+     {
+      "value": "48",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 6
+     },
+     {
+      "value": "700",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 1,
+    "ratios": [
+     {
+      "value": "1.78",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 1280,
+      "h": 720,
+      "ratio": 1.78,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "trade-gothic-next",
+    "tradeGothic20"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 120
+     },
+     {
+      "value": "-1",
+      "count": 8
+     },
+     {
+      "value": "-16",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "96",
+      "count": 1
+     },
+     {
+      "value": "28",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 68
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.25) 50%, rgba(0, 0, 0, 0.6) 100%)",
+      "count": 1
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 7
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 6
+     },
+     {
+      "value": "32",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 6
+     },
+     {
+      "value": "700",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 1,
+    "ratios": [
+     {
+      "value": "0.8",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 390,
+      "h": 488,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

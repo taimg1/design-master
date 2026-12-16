@@ -1,0 +1,254 @@
+{
+ "url": "https://mercury.com/",
+ "measuredAt": "2026-12-16",
+ "section": "trust",
+ "measuredAs": "trust",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "arcadiaDisplay",
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 373
+     },
+     {
+      "value": "32",
+      "count": 8
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "72",
+      "count": 1
+     },
+     {
+      "value": "24",
+      "count": 1
+     },
+     {
+      "value": "1",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 180
+     },
+     {
+      "value": "12",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ededf3",
+      "count": 4
+     },
+     {
+      "value": "#c3c3cc",
+      "count": 3
+     },
+     {
+      "value": "#70707d",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "18",
+      "count": 6
+     },
+     {
+      "value": "32",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 4
+     },
+     {
+      "value": "360",
+      "count": 3
+     }
+    ]
+   },
+   "media": {
+    "count": 3,
+    "ratios": [
+     {
+      "value": "0.8",
+      "count": 3
+     }
+    ],
+    "largest": [
+     {
+      "w": 280,
+      "h": 350,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 280,
+      "h": 350,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 280,
+      "h": 350,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "arcadiaDisplay",
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 373
+     },
+     {
+      "value": "16",
+      "count": 5
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 1
+     },
+     {
+      "value": "1",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 180
+     },
+     {
+      "value": "12",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ededf3",
+      "count": 4
+     },
+     {
+      "value": "#c3c3cc",
+      "count": 3
+     },
+     {
+      "value": "#70707d",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 6
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 4
+     },
+     {
+      "value": "360",
+      "count": 3
+     }
+    ]
+   },
+   "media": {
+    "count": 3,
+    "ratios": [
+     {
+      "value": "0.8",
+      "count": 3
+     }
+    ],
+    "largest": [
+     {
+      "w": 342,
+      "h": 428,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 342,
+      "h": 428,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 342,
+      "h": 428,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

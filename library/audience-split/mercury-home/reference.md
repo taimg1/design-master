@@ -1,5 +1,7 @@
 # Mercury — audience-split
 Source: https://mercury.com/ (captured 2026-12-15, redesign ~2025)
+Kind: owner-etalon · Source: owner pick 2026-12-15 (captured 2026-12-15)
+Owner note (#20): "interesting site for a benchmark" — scope: whole page, benchmark
 Direction: precision utility
 Why it is strong: Two parallel cards (for business / for personal) with identical structure and one link each, under a closing headline.
 Take: Parallel two-card split with equal structure and one action per side.

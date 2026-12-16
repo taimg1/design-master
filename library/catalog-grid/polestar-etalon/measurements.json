@@ -1,0 +1,260 @@
+{
+ "url": "https://www.polestar.com/uk/",
+ "measuredAt": "2026-12-16",
+ "section": "catalog-grid",
+ "measuredAs": "catalog-grid",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Polestar Unica"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 982
+     },
+     {
+      "value": "5",
+      "count": 24
+     },
+     {
+      "value": "-5",
+      "count": 24
+     },
+     {
+      "value": "-1.2",
+      "count": 16
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "2",
+      "count": 8
+     },
+     {
+      "value": "6",
+      "count": 8
+     },
+     {
+      "value": "48",
+      "count": 4
+     },
+     {
+      "value": "112",
+      "count": 4
+     },
+     {
+      "value": "32",
+      "count": 4
+     },
+     {
+      "value": "205.7",
+      "count": 4
+     },
+     {
+      "value": "-19.19",
+      "count": 4
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 536
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 20
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0.3) 1px 0px 0px 0px",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 12
+     },
+     {
+      "value": "30",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 16
+     }
+    ]
+   },
+   "media": {
+    "count": 4,
+    "ratios": [
+     {
+      "value": "2.33",
+      "count": 4
+     }
+    ],
+    "largest": [
+     {
+      "w": 480,
+      "h": 206,
+      "ratio": 2.33,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 480,
+      "h": 206,
+      "ratio": 2.33,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 480,
+      "h": 206,
+      "ratio": 2.33,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Polestar Unica"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 981
+     },
+     {
+      "value": "5",
+      "count": 24
+     },
+     {
+      "value": "-5",
+      "count": 24
+     },
+     {
+      "value": "-1.2",
+      "count": 16
+     },
+     {
+      "value": "23.4",
+      "count": 8
+     },
+     {
+      "value": "16",
+      "count": 8
+     },
+     {
+      "value": "2",
+      "count": 8
+     },
+     {
+      "value": "6",
+      "count": 8
+     },
+     {
+      "value": "11.7",
+      "count": 5
+     },
+     {
+      "value": "147.09",
+      "count": 4
+     },
+     {
+      "value": "-13.72",
+      "count": 4
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 536
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 20
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0.3) 1px 0px 0px 0px",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 12
+     },
+     {
+      "value": "30",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 16
+     }
+    ]
+   },
+   "media": {
+    "count": 4,
+    "ratios": [
+     {
+      "value": "2.33",
+      "count": 4
+     }
+    ],
+    "largest": [
+     {
+      "w": 343,
+      "h": 147,
+      "ratio": 2.33,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 343,
+      "h": 147,
+      "ratio": 2.33,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 343,
+      "h": 147,
+      "ratio": 2.33,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

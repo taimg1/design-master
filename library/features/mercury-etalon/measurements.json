@@ -1,0 +1,298 @@
+{
+ "url": "https://mercury.com/",
+ "measuredAt": "2026-12-16",
+ "section": "features",
+ "measuredAs": "features",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "arcadiaDisplay",
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 658
+     },
+     {
+      "value": "32",
+      "count": 22
+     },
+     {
+      "value": "12",
+      "count": 16
+     },
+     {
+      "value": "1",
+      "count": 5
+     },
+     {
+      "value": "490",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "-1",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 308
+     },
+     {
+      "value": "full",
+      "count": 24
+     },
+     {
+      "value": "4",
+      "count": 20
+     }
+    ],
+    "color": [
+     {
+      "value": "#c3c3cc",
+      "count": 8
+     },
+     {
+      "value": "#afb1cd",
+      "count": 7
+     },
+     {
+      "value": "#ededf3",
+      "count": 4
+     },
+     {
+      "value": "#171721",
+      "count": 1
+     },
+     {
+      "value": "#afb4cd",
+      "count": 1
+     },
+     {
+      "value": "#cdddff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 10
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 6
+     },
+     {
+      "value": "400",
+      "count": 5
+     }
+    ]
+   },
+   "media": {
+    "count": 5,
+    "ratios": [
+     {
+      "value": "1.6",
+      "count": 5
+     }
+    ],
+    "largest": [
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "video",
+      "fit": "cover"
+     },
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "video",
+      "fit": "cover"
+     },
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "video",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "arcadiaDisplay",
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 862
+     },
+     {
+      "value": "12",
+      "count": 28
+     },
+     {
+      "value": "24",
+      "count": 24
+     },
+     {
+      "value": "16",
+      "count": 9
+     },
+     {
+      "value": "1",
+      "count": 5
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "-1",
+      "count": 2
+     },
+     {
+      "value": "217.38",
+      "count": 1
+     },
+     {
+      "value": "32",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 380
+     },
+     {
+      "value": "full",
+      "count": 48
+     },
+     {
+      "value": "4",
+      "count": 20
+     },
+     {
+      "value": "8",
+      "count": 16
+     }
+    ],
+    "color": [
+     {
+      "value": "#afb1cd",
+      "count": 19
+     },
+     {
+      "value": "#c3c3cc",
+      "count": 8
+     },
+     {
+      "value": "#ededf3",
+      "count": 4
+     },
+     {
+      "value": "#afb4cd",
+      "count": 4
+     },
+     {
+      "value": "#cdddff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 10
+     },
+     {
+      "value": "21.008",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 6
+     },
+     {
+      "value": "400",
+      "count": 5
+     }
+    ]
+   },
+   "media": {
+    "count": 5,
+    "ratios": [
+     {
+      "value": "1.78",
+      "count": 4
+     },
+     {
+      "value": "1.94",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 390,
+      "h": 201,
+      "ratio": 1.94,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 318,
+      "h": 179,
+      "ratio": 1.78,
+      "tag": "video",
+      "fit": "cover"
+     },
+     {
+      "w": 318,
+      "h": 179,
+      "ratio": 1.78,
+      "tag": "video",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

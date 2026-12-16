@@ -1,0 +1,110 @@
+{
+ "url": "https://www.on.com/en-us/",
+ "measuredAt": "2026-12-16",
+ "section": "nav",
+ "measuredAs": "nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "On",
+    "On Semi Mono (fallback drawn)"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 318
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "4",
+      "count": 4
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 2
+     },
+     {
+      "value": "26.62",
+      "count": 1
+     },
+     {
+      "value": "42.62",
+      "count": 1
+     },
+     {
+      "value": "40",
+      "count": 1
+     },
+     {
+      "value": "265.38",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 140
+     },
+     {
+      "value": "full",
+      "count": 16
+     },
+     {
+      "value": "2",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 4
+     },
+     {
+      "value": "#000000",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "20",
+      "count": 3
+     },
+     {
+      "value": "8",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "700",
+      "count": 4
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255))",
+      "count": 3
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  }
+ ]
+}

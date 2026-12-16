@@ -1,0 +1,296 @@
+{
+ "url": "https://www.raycast.com/",
+ "measuredAt": "2026-12-16",
+ "section": "testimonials",
+ "measuredAs": "testimonials",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Inter",
+    "GeistMono"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 1076
+     },
+     {
+      "value": "24",
+      "count": 123
+     },
+     {
+      "value": "8",
+      "count": 52
+     },
+     {
+      "value": "16",
+      "count": 49
+     },
+     {
+      "value": "4",
+      "count": 24
+     },
+     {
+      "value": "6",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 4
+     },
+     {
+      "value": "96",
+      "count": 3
+     },
+     {
+      "value": "224",
+      "count": 2
+     },
+     {
+      "value": "416",
+      "count": 2
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "84",
+      "count": 2
+     },
+     {
+      "value": "48",
+      "count": 2
+     },
+     {
+      "value": "45",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 420
+     },
+     {
+      "value": "16",
+      "count": 96
+     },
+     {
+      "value": "full",
+      "count": 96
+     },
+     {
+      "value": "6",
+      "count": 8
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 128
+     },
+     {
+      "value": "#6a6b6c",
+      "count": 28
+     },
+     {
+      "value": "#434345",
+      "count": 24
+     },
+     {
+      "value": "#1b1c1e",
+      "count": 2
+     },
+     {
+      "value": "#9c9c9d",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 72
+     },
+     {
+      "value": "14",
+      "count": 6
+     },
+     {
+      "value": "20",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 72
+     },
+     {
+      "value": "500",
+      "count": 10
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(137deg, rgb(17, 18, 20) 4.87%, rgb(12, 13, 15) 75.88%)",
+      "count": 1
+     },
+     {
+      "value": "radial-gradient(49.41% 64.58% at 49.4% 0px, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%)",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(154, 170, 255, 0.05) 0px 2px 40px 10px, rgba(154, 170, 255, 0.05) 0px 0px 16px -7px",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Inter",
+    "GeistMono"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 883
+     },
+     {
+      "value": "8",
+      "count": 100
+     },
+     {
+      "value": "12",
+      "count": 72
+     },
+     {
+      "value": "16",
+      "count": 49
+     },
+     {
+      "value": "6",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 3
+     },
+     {
+      "value": "168",
+      "count": 2
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "48",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 308
+     },
+     {
+      "value": "12",
+      "count": 96
+     },
+     {
+      "value": "full",
+      "count": 96
+     },
+     {
+      "value": "6",
+      "count": 8
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 128
+     },
+     {
+      "value": "#6a6b6c",
+      "count": 28
+     },
+     {
+      "value": "#1b1c1e",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 52
+     },
+     {
+      "value": "18",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 48
+     },
+     {
+      "value": "500",
+      "count": 8
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(137deg, rgb(17, 18, 20) 4.87%, rgb(12, 13, 15) 75.88%)",
+      "count": 1
+     },
+     {
+      "value": "radial-gradient(49.41% 64.58% at 49.4% 0px, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%)",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(154, 170, 255, 0.05) 0px 2px 40px 10px, rgba(154, 170, 255, 0.05) 0px 0px 16px -7px",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  }
+ ]
+}

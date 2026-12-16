@@ -1,0 +1,298 @@
+{
+ "url": "https://cowboy.com/",
+ "measuredAt": "2026-12-16",
+ "section": "showcase",
+ "measuredAs": "showcase",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "SuisseIntl"
+   ],
+   "components": [],
+   "values": {
+    "gradient": [
+     {
+      "value": "linear-gradient(to top, rgba(228, 221, 208, 0.5), rgba(0, 0, 0, 0))",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 191
+     },
+     {
+      "value": "4",
+      "count": 18
+     },
+     {
+      "value": "8",
+      "count": 15
+     },
+     {
+      "value": "12",
+      "count": 4
+     },
+     {
+      "value": "-1",
+      "count": 4
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "110.4",
+      "count": 2
+     },
+     {
+      "value": "200",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 2
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "10",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 84
+     },
+     {
+      "value": "8",
+      "count": 32
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#1d1d1d",
+      "count": 10
+     },
+     {
+      "value": "#141414",
+      "count": 6
+     },
+     {
+      "value": "#ffffff",
+      "count": 3
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "12",
+      "count": 7
+     },
+     {
+      "value": "42",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 7
+     },
+     {
+      "value": "500",
+      "count": 3
+     }
+    ]
+   },
+   "media": {
+    "count": 2,
+    "ratios": [
+     {
+      "value": "1.6",
+      "count": 2
+     }
+    ],
+    "largest": [
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "SuisseIntl"
+   ],
+   "components": [],
+   "values": {
+    "gradient": [
+     {
+      "value": "linear-gradient(to top, rgba(228, 221, 208, 0.5), rgba(0, 0, 0, 0))",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 204
+     },
+     {
+      "value": "4",
+      "count": 19
+     },
+     {
+      "value": "8",
+      "count": 15
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 4
+     },
+     {
+      "value": "-1",
+      "count": 4
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "10",
+      "count": 2
+     },
+     {
+      "value": "100",
+      "count": 1
+     },
+     {
+      "value": "-19.5",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 88
+     },
+     {
+      "value": "8",
+      "count": 36
+     }
+    ],
+    "color": [
+     {
+      "value": "#1d1d1d",
+      "count": 10
+     },
+     {
+      "value": "#141414",
+      "count": 6
+     },
+     {
+      "value": "#ffffff",
+      "count": 3
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "12",
+      "count": 7
+     },
+     {
+      "value": "36",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 7
+     },
+     {
+      "value": "500",
+      "count": 3
+     }
+    ]
+   },
+   "media": {
+    "count": 2,
+    "ratios": [
+     {
+      "value": "0.98",
+      "count": 1
+     },
+     {
+      "value": "0.7",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 507,
+      "h": 725,
+      "ratio": 0.7,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 507,
+      "h": 518,
+      "ratio": 0.98,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}
