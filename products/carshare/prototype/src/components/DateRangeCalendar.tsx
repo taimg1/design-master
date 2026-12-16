@@ -22,7 +22,14 @@ function weeks<T>(cells: T[]): T[][] {
   return out;
 }
 
-/** One-month range calendar. Past days are disabled; the first click sets pick-up, the second sets return. */
+const navButton =
+  'flex size-40 items-center justify-center rounded-full text-text transition-colors duration-(--duration-fast) ease-out ' +
+  'hover:bg-surface-alt active:bg-border disabled:cursor-not-allowed disabled:text-border-strong disabled:hover:bg-transparent';
+
+/**
+ * One-month range calendar. Past days are disabled; the first click sets pick-up, the second sets return.
+ * Selected days are ink, not amber: the amber stays for the single primary action.
+ */
 export function DateRangeCalendar({ value, onChange }: { value: Range; onChange: (r: Range) => void }) {
   const start = value.from ?? TODAY;
   const [view, setView] = useState({ y: start.getFullYear(), m: start.getMonth() });
@@ -41,20 +48,18 @@ export function DateRangeCalendar({ value, onChange }: { value: Range; onChange:
   return (
     <div className="flex flex-col gap-12">
       <div className="flex items-center justify-between gap-12">
-        <button type="button" onClick={() => shift(-1)} disabled={atFirstMonth} aria-label="Попередній місяць"
-          className="flex items-center justify-center rounded-full p-12 text-text hover:bg-surface-alt active:bg-border disabled:text-border disabled:hover:bg-transparent">
+        <button type="button" onClick={() => shift(-1)} disabled={atFirstMonth} aria-label="Попередній місяць" className={navButton}>
           <Icon as={ChevronLeft} />
         </button>
-        <p className="font-heading text-lg font-medium" aria-live="polite">{MONTHS[view.m]} {view.y}</p>
-        <button type="button" onClick={() => shift(1)} aria-label="Наступний місяць"
-          className="flex items-center justify-center rounded-full p-12 text-text hover:bg-surface-alt active:bg-border">
+        <p className="text-base font-medium" aria-live="polite">{MONTHS[view.m]} {view.y}</p>
+        <button type="button" onClick={() => shift(1)} aria-label="Наступний місяць" className={navButton}>
           <Icon as={ChevronRight} />
         </button>
       </div>
       {/* grid → row → columnheader / gridcell, so assistive tech reads it as a calendar table. */}
       <div role="grid" aria-label={`${MONTHS[view.m]} ${view.y}`} className="flex flex-col gap-4 text-center">
         <div role="row" className="grid grid-cols-7">
-          {WEEKDAYS.map(w => <span key={w} role="columnheader" className="pb-4 text-xs text-text-muted">{w}</span>)}
+          {WEEKDAYS.map(w => <span key={w} role="columnheader" className="pb-4 font-mono text-xs text-text-muted">{w}</span>)}
         </div>
         {weeks(monthGrid(view.y, view.m)).map((week, wi) => (
           <div key={wi} role="row" className="grid grid-cols-7">
@@ -73,11 +78,12 @@ export function DateRangeCalendar({ value, onChange }: { value: Range; onChange:
                     aria-label={`${day.getDate()} ${MONTHS[day.getMonth()].toLowerCase()}${sameDay(day, TODAY) ? ', сьогодні' : ''}`}
                     onClick={() => pick(day)}
                     className={cx(
-                      // 44 px tall (py-12 + 20 px line) and as wide as the column: a touch target on a 390 px phone.
-                      'flex w-full items-center justify-center rounded-full px-12 py-12 text-sm tablet:px-16 transition-colors duration-(--duration-fast) ease-out',
-                      isFrom || isTo ? 'bg-accent font-semibold text-on-accent hover:bg-accent-hover' : 'text-text hover:bg-border active:bg-border',
-                      sameDay(day, TODAY) && !(isFrom || isTo) && 'border border-text',
-                      past && 'text-text-muted line-through hover:bg-transparent',
+                      // 44 px tall (12 + 20 line) and as wide as the column: a touch target on a 390 px phone.
+                      'flex w-full items-center justify-center rounded-full px-12 py-12 font-mono text-sm tablet:px-16',
+                      'transition-colors duration-(--duration-fast) ease-out',
+                      isFrom || isTo ? 'bg-surface-inverse font-medium text-text-inverse' : 'text-text hover:bg-border active:bg-border',
+                      sameDay(day, TODAY) && !(isFrom || isTo) && 'border border-border-strong',
+                      past && 'cursor-not-allowed text-text-muted line-through hover:bg-transparent',
                     )}
                   >
                     {day.getDate()}

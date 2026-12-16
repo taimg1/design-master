@@ -6,7 +6,11 @@ import { Icon } from './Icon';
 
 export type CarCardState = 'default' | 'unavailable';
 
-/** Scan path: photo → model and rating → city and owner → specs → price per day and the trip total. */
+/**
+ * Car card after Wander (photo on top in a 12 px frame, name and price on one line, meta line, green line) and Bellroy
+ * (a one-line practical spec under it, a small tag on the photo). No border, no box: the photo is the card.
+ * Scan path: photo → model and price per day → city and rating → specs → total for the trip.
+ */
 export function CarCard({ car, days, state = 'default', forceState }: {
   car: Car;
   days: number;
@@ -20,71 +24,66 @@ export function CarCard({ car, days, state = 'default', forceState }: {
       data-component="item-card"
       data-state={forceState ?? state}
       className={cx(
-        'group relative flex flex-col overflow-hidden rounded-lg border bg-surface',
-        'transition-colors duration-(--duration-base) ease-out',
-        unavailable ? 'border-border' : 'border-border hover:border-text-muted',
-        'has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-2 has-[a:focus-visible]:outline-focus',
-        forceState === 'hover' && 'border-text-muted',
-        forceState === 'focus-visible' && 'outline-2 outline-offset-2 outline-focus',
+        'group relative flex flex-col gap-16 rounded-md',
+        'has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-8 has-[a:focus-visible]:outline-focus',
+        forceState === 'focus-visible' && 'outline-2 outline-offset-8 outline-focus',
       )}
     >
-      <div data-component="image" className="relative aspect-4/3 overflow-hidden bg-surface-alt">
+      <div data-component="image" className="relative aspect-4/3 overflow-hidden rounded-md bg-surface-alt">
         <img
           src={car.photo}
           alt={car.alt}
-          loading="lazy"
+          decoding="async"
           width={960}
           height={720}
-          className={cx('size-full object-cover', unavailable && 'grayscale')}
+          className={cx(
+            'size-full object-cover transition-transform duration-(--duration-base) ease-out',
+            unavailable ? 'grayscale' : 'group-hover:scale-103',
+            forceState === 'hover' && 'scale-103',
+          )}
         />
-        {unavailable && (
-          <span data-component="badge" className="absolute top-16 left-16 rounded-full bg-surface px-12 py-4 text-xs font-semibold text-text">
-            Зайняте на ці дати
-          </span>
-        )}
+        <span data-component="badge" className="absolute top-12 left-12 flex items-center gap-8 rounded-full bg-surface px-12 py-4 text-xs font-medium text-text">
+          <span aria-hidden="true" className={cx('size-8 rounded-full', unavailable ? 'bg-border-strong' : 'bg-success')} />
+          {unavailable ? 'Зайняте на ці дати' : 'Вільне на ці дати'}
+        </span>
       </div>
 
-      <div className="flex flex-1 flex-col justify-between gap-16 p-24">
-        <div className="flex flex-col gap-12">
+      <div className="flex flex-col gap-4">
         <div className="flex items-baseline justify-between gap-12">
-          <h3 className="text-xl">
+          <h3 className="text-lg">
             <a
               href={`#car-${car.id}`}
               aria-disabled={unavailable || undefined}
               className={cx(
-                'outline-none after:absolute after:inset-0',
-                !unavailable && 'group-hover:underline underline-offset-4',
-                forceState === 'hover' && 'underline',
+                'underline decoration-transparent underline-offset-4 outline-none transition duration-(--duration-fast) ease-out after:absolute after:inset-0',
+                !unavailable && 'group-hover:decoration-current',
+                forceState === 'hover' && 'decoration-current',
               )}
             >
               {car.model}, {car.year}
             </a>
           </h3>
-          <span data-component="rating" className="flex shrink-0 items-center gap-4 text-sm" aria-label={`Рейтинг ${formatRating(car.rating)} з 5, ${car.reviews} відгуків`}>
-            <Icon as={Star} size={14} filled />
+          <p data-component="price" className={cx('shrink-0 whitespace-nowrap text-sm', unavailable ? 'text-text-muted' : 'text-text')}>
+            <span className="font-mono text-base">{formatNumber(car.pricePerDay)}</span> грн / доба
+          </p>
+        </div>
+
+        <p className="flex flex-wrap items-center gap-x-8 text-sm text-text-muted">
+          <span>{car.city}</span>
+          <span aria-hidden="true">·</span>
+          <span data-component="rating" className="inline-flex items-center gap-4 text-text" aria-label={`Рейтинг ${formatRating(car.rating)} з 5, ${car.reviews} відгуків`}>
+            <Icon as={Star} size={12} filled />
             {formatRating(car.rating)} <span className="text-text-muted">({car.reviews})</span>
           </span>
-        </div>
-
-        <p className="text-sm text-text-muted">
-          {car.city} · {car.owner}{car.ownerNote ? `, ${car.ownerNote}` : ''}
         </p>
 
-        <ul className="flex flex-wrap gap-8" aria-label="Характеристики">
-          {[car.transmission, car.fuel, `${car.seats} місць`].map(spec => (
-            <li key={spec} data-component="tag" className="rounded-full bg-surface-alt px-12 py-4 text-xs">{spec}</li>
-          ))}
-        </ul>
-        </div>
+        <p className="text-xs text-text-muted">{car.transmission} · {car.fuel.toLowerCase()} · {car.seats} місць</p>
 
-        <div className="flex flex-wrap items-baseline justify-between gap-x-12 gap-y-4 border-t border-border pt-16">
-          <p data-component="price" className={cx('whitespace-nowrap text-base', unavailable && 'text-text-muted')}>
-            <strong className="font-mono text-lg font-medium">{formatNumber(car.pricePerDay)}</strong> грн / доба
-          </p>
-          <p className="whitespace-nowrap text-sm text-text-muted">
-            {formatUah(car.pricePerDay * days)} за {pluralDays(days)}
-          </p>
-        </div>
+        <p className={cx('pt-8 text-sm', unavailable ? 'text-text-muted' : 'text-success')}>
+          {unavailable
+            ? `Найближчі вільні дні — з ${car.nextFree ?? '23 грудня'}`
+            : `${formatUah(car.pricePerDay * days)} за ${pluralDays(days)}, страховка в ціні`}
+        </p>
       </div>
     </article>
   );
@@ -97,25 +96,16 @@ export function CarCard({ car, days, state = 'default', forceState }: {
 export function CarCardSkeleton() {
   const bar = 'rounded-sm bg-surface-alt text-transparent box-decoration-clone';
   return (
-    <div data-component="item-card" data-state="loading" aria-hidden="true" className="flex select-none flex-col overflow-hidden rounded-lg border border-border bg-surface">
-      <div data-component="image" className="aspect-4/3 bg-surface-alt" />
-      <div className="flex flex-1 flex-col justify-between gap-16 p-24">
-        <div className="flex flex-col gap-12">
-          <div className="flex items-baseline justify-between gap-12">
-            <p className="text-xl"><span className={bar}>Volkswagen Golf Variant, 2020</span></p>
-            <span className="shrink-0 text-sm"><span className={bar}>4,9 (00)</span></span>
-          </div>
-          <p className="text-sm"><span className={bar}>Івано-Франківськ · Андрій</span></p>
-          <div className="flex flex-wrap gap-8">
-            {['Автомат', 'Дизель', '5 місць'].map(t => (
-              <span key={t} className="rounded-full bg-surface-alt px-12 py-4 text-xs text-transparent">{t}</span>
-            ))}
-          </div>
+    <div data-component="item-card" data-state="loading" aria-hidden="true" className="pulse flex select-none flex-col gap-16">
+      <div data-component="image" className="aspect-4/3 rounded-md bg-surface-alt" />
+      <div className="flex flex-col gap-4">
+        <div className="flex items-baseline justify-between gap-12">
+          <p className="text-lg"><span className={bar}>Volkswagen Golf, 2015</span></p>
+          <p className="shrink-0 text-sm"><span className={bar}><span className="font-mono text-base">1 100</span> грн / доба</span></p>
         </div>
-        <div className="flex flex-wrap items-baseline justify-between gap-x-12 gap-y-4 border-t border-border pt-16">
-          <p className="text-base"><span className={bar}><span className="font-mono text-lg">1 100</span> грн / доба</span></p>
-          <p className="text-sm"><span className={bar}>2 200 грн за 2 доби</span></p>
-        </div>
+        <p className="text-sm"><span className={bar}>Івано-Франківськ · 4,9 (23)</span></p>
+        <p className="text-xs"><span className={bar}>Автомат · дизель · 5 місць</span></p>
+        <p className="pt-8 text-sm"><span className={bar}>2 200 грн за 2 доби, страховка в ціні</span></p>
       </div>
     </div>
   );

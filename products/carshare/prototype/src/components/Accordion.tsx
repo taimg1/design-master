@@ -5,7 +5,7 @@ import { Icon } from './Icon';
 
 export type AccordionItem = { q: string; a: ReactNode };
 
-/** Disclosure list: each question is a button with aria-expanded controlling its answer region. */
+/** Hairline disclosure list (Mercury): each question is a button with aria-expanded controlling its answer region. */
 export function Accordion({ items, initiallyOpen = [0], force }: {
   items: AccordionItem[];
   initiallyOpen?: number[];
@@ -34,13 +34,10 @@ export function Accordion({ items, initiallyOpen = [0], force }: {
                 aria-controls={`${id}-a${i}`}
                 data-force={force?.[i]}
                 onClick={() => toggle(i)}
-                className="group flex w-full cursor-pointer items-center justify-between gap-24 rounded-sm py-24 text-left font-heading text-lg font-medium underline-offset-4 hover:underline active:text-text-muted"
+                className="group flex w-full cursor-pointer items-center justify-between gap-24 rounded-sm py-24 text-left text-lg underline decoration-transparent underline-offset-4 transition duration-(--duration-fast) ease-out hover:decoration-current active:opacity-70"
               >
                 {item.q}
-                <Icon
-                  as={Plus}
-                  className={cx('shrink-0 transition-transform duration-(--duration-base) ease-out', isOpen && 'rotate-45')}
-                />
+                <Icon as={Plus} className={cx('shrink-0 text-text-muted transition-transform duration-(--duration-base) ease-out', isOpen && 'rotate-45')} />
               </button>
             </h3>
             <div id={`${id}-a${i}`} role="region" aria-labelledby={`${id}-q${i}`} hidden={!isOpen} className="max-w-text pb-24 text-text-muted">

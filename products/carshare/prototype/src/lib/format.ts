@@ -6,7 +6,7 @@ export const formatUah = (value: number) => `${uah.format(value)} грн`;
 
 export const formatRating = (value: number) => value.toLocaleString('uk-UA', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
-const MONTHS_GEN = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня'];
+export const MONTHS_GEN = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня'];
 export const MONTHS = ['Січень', 'Лютий', 'Березень', 'Квітень', 'Травень', 'Червень', 'Липень', 'Серпень', 'Вересень', 'Жовтень', 'Листопад', 'Грудень'];
 export const WEEKDAYS = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд'];
 
@@ -31,3 +31,7 @@ export function pluralDays(n: number): string {
 /** The prototype's "today", fixed so screenshots are reproducible. */
 export const TODAY = new Date(2026, 11, 15);
 export const sameDay = (a: Date, b: Date) => a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
+
+const WEEKDAYS_SHORT = ['нд', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
+/** "19 грудня, сб". */
+export const formatDay = (d: Date) => `${d.getDate()} ${MONTHS_GEN[d.getMonth()]}, ${WEEKDAYS_SHORT[d.getDay()]}`;

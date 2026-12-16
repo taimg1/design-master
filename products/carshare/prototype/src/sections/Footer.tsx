@@ -1,52 +1,66 @@
 import { CITIES } from '../data/cities';
 
+const PRIMARY = ['Як це працює', 'Страхування й депозит', 'Здати авто', 'Питання й відповіді'];
 const GROUPS = [
-  { title: 'Орендарям', links: ['Як це працює', 'Страхування', 'Депозит', 'Питання й відповіді'] },
-  { title: 'Власникам', links: ['Здати авто', 'Скільки можна заробити', 'Вимоги до авто', 'Виплати'] },
+  { title: 'Орендарям', links: ['Вимоги до водія', 'Поїздки за кордон', 'Скасування', 'Подарункові сертифікати'] },
+  { title: 'Власникам', links: ['Скільки можна заробити', 'Вимоги до авто', 'Виплати', 'Страховий випадок'] },
   { title: 'Поруч', links: ['Про нас', 'Вакансії', 'Блог', 'Для преси'] },
 ];
 
-// Phones: each link is a full-width row of the column, at least 44 px each way.
-const linkClass = 'flex rounded-sm py-12 tablet:inline-flex text-sm underline-offset-4 hover:underline active:text-text-muted tablet:py-4';
+const link =
+  'rounded-sm underline decoration-transparent underline-offset-4 transition duration-(--duration-fast) ease-out ' +
+  'hover:decoration-current active:text-text-inverse-muted focus-visible:outline-text-inverse';
 
+/**
+ * Rivian (footer): three link tiers in three sizes — the cities as the largest footer type, then the main pages,
+ * then small grouped columns; legal and region on a hairline row below. Wander: audience columns (renters, owners).
+ * Dark with the muted light grey of Rivian's footer for the quiet tiers.
+ */
 export function Footer() {
   return (
-    <footer data-section="footer" className="bg-surface-alt px-24 pt-64 pb-32 tablet:px-40">
-      <div className="mx-auto flex max-w-page flex-col gap-40">
+    <footer data-section="footer" className="bg-surface-inverse px-16 pt-80 pb-40 text-text-inverse tablet:px-40">
+      <div className="mx-auto flex max-w-page flex-col gap-56">
         <div className="grid grid-cols-2 gap-x-24 gap-y-40 desktop:grid-cols-12">
-          <nav aria-label="Міста" className="col-span-2 flex flex-col gap-8 desktop:col-span-4">
-            <h2 className="text-sm font-semibold">Міста</h2>
-            <ul className="grid grid-cols-2 gap-x-24">
+          <nav aria-label="Міста" className="col-span-2 desktop:col-span-3">
+            <ul className="flex flex-col">
               {CITIES.map(c => (
-                <li key={c.id}><a href={`#city-${c.id}`} data-component="link" className={linkClass}>Авто {c.locative}</a></li>
+                <li key={c.id}><a href={`#city-${c.id}`} data-component="link" className={`${link} inline-flex py-8 text-xl tracking-display`}>{c.name}</a></li>
               ))}
+            </ul>
+          </nav>
+          <nav aria-label="Головне" className="col-span-2 desktop:col-span-3">
+            <ul className="flex flex-col">
+              {PRIMARY.map(l => <li key={l}><a href="#" data-component="link" className={`${link} inline-flex py-12 text-base`}>{l}</a></li>)}
             </ul>
           </nav>
           {GROUPS.map(g => (
             <nav key={g.title} aria-label={g.title} className="flex flex-col gap-8 desktop:col-span-2">
-              <h2 className="text-sm font-semibold">{g.title}</h2>
-              <ul>
-                {g.links.map(l => <li key={l}><a href="#" data-component="link" className={linkClass}>{l}</a></li>)}
+              <h2 className="text-sm font-medium">{g.title}</h2>
+              <ul className="flex flex-col">
+                {g.links.map(l => <li key={l}><a href="#" data-component="link" className={`${link} inline-flex py-12 text-sm text-text-inverse-muted hover:text-text-inverse active:text-text-inverse tablet:py-4`}>{l}</a></li>)}
               </ul>
             </nav>
           ))}
-          <div id="contacts" className="col-span-2 flex flex-col gap-8 tablet:col-span-1 desktop:col-span-2">
-            <h2 className="text-sm font-semibold">Підтримка 24/7</h2>
-            <ul>
-              <li><a href="tel:0800335217" data-component="link" className={`${linkClass} font-mono`}>0 800 33 52 17</a></li>
-              <li><a href="#telegram" data-component="link" className={linkClass}>Telegram</a></li>
-              <li><a href="#viber" data-component="link" className={linkClass}>Viber</a></li>
-              <li><a href="mailto:help@poruch.example" data-component="link" className={linkClass}>help@poruch.example</a></li>
-            </ul>
-          </div>
         </div>
 
-        <div className="flex flex-col gap-16 border-t border-border pt-24 text-sm text-text-muted tablet:flex-row tablet:items-center tablet:justify-between">
-          <p>© 2026 Поруч. Демонстраційний прототип, не реальний сервіс.</p>
+        <div id="contacts" className="flex flex-col gap-24 border-t border-text-muted pt-24 tablet:flex-row tablet:items-start tablet:justify-between">
+          <div className="flex flex-col gap-4">
+            <p className="text-sm text-text-inverse-muted">Підтримка 24/7, безкоштовно по Україні</p>
+            <a href="tel:0800335217" data-component="link" className={`${link} self-start font-mono text-xl`}>0 800 33 52 17</a>
+          </div>
+          <ul className="flex flex-wrap gap-x-24 text-sm">
+            <li><a href="#telegram" data-component="link" className={`${link} inline-flex py-12`}>Telegram</a></li>
+            <li><a href="#viber" data-component="link" className={`${link} inline-flex py-12`}>Viber</a></li>
+            <li><a href="mailto:help@poruch.example" data-component="link" className={`${link} inline-flex py-12`}>help@poruch.example</a></li>
+          </ul>
+        </div>
+
+        <div className="flex flex-col gap-8 text-xs text-text-inverse-muted tablet:flex-row tablet:items-center tablet:justify-between">
+          <p>© 2026 Поруч · Україна, гривні · Демонстраційний прототип, не реальний сервіс.</p>
           <ul className="flex flex-wrap gap-x-24">
-            <li><a href="#terms" data-component="link" className={linkClass}>Умови користування</a></li>
-            <li><a href="#privacy" data-component="link" className={linkClass}>Конфіденційність</a></li>
-            <li><a href="#insurance-terms" data-component="link" className={linkClass}>Правила страхування</a></li>
+            <li><a href="#terms" data-component="link" className={`${link} inline-flex py-12`}>Умови користування</a></li>
+            <li><a href="#privacy" data-component="link" className={`${link} inline-flex py-12`}>Конфіденційність</a></li>
+            <li><a href="#insurance-terms" data-component="link" className={`${link} inline-flex py-12`}>Правила страхування</a></li>
           </ul>
         </div>
       </div>

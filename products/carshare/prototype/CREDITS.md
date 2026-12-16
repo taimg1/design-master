@@ -8,7 +8,7 @@ Each photo page was checked on 2026-12-15 and reads "Free to use under the Unspl
 
 | File | Shows | Photographer | Source |
 |---|---|---|---|
-| `src/assets/photos/hero-lviv-polo.webp`, `hero-lviv-polo-band.webp` (phone crop) | red Volkswagen Polo on an autumn street in Lviv | Mykyta Kravčenko | https://unsplash.com/photos/a-red-car-parked-on-the-side-of-a-street-Xf1WMOtrtzA |
+| `src/assets/photos/hero-lviv-polo.webp`, `hero-lviv-polo-portrait.webp` (portrait crop 0.62 for phones, from `styles/carshare/etalon-light`) | red Volkswagen Polo on an autumn street in Lviv | Mykyta Kravčenko | https://unsplash.com/photos/a-red-car-parked-on-the-side-of-a-street-Xf1WMOtrtzA |
 | `src/assets/photos/car-octavia.webp` | Škoda Octavia with BC (Lviv) plates, evening street in Lviv | Pavlo | https://unsplash.com/photos/gray-sedan-on-street-during-nighttime-TBN8xrBOgs4 |
 | `src/assets/photos/car-golf-variant.webp` | red Volkswagen Golf Variant, BC plates, Kalush billboard behind | Liubomyr Vovchak | https://unsplash.com/photos/a-red-car-on-a-road-yTgUWBNBWMI |
 | `src/assets/photos/car-audi-a3.webp` | white Audi A3 Sportback, AT (Ivano-Frankivsk) plates | Liubomyr Vovchak | https://unsplash.com/photos/a-car-parked-on-a-street-iyi0_iUxMJM |
@@ -31,11 +31,11 @@ each photo was taken.
 
 | File | Family | Source |
 |---|---|---|
-| `literata-{cyrillic,latin}-opsz-normal.woff2` | Literata (opsz + wght axes) | `@fontsource-variable/literata` 5.3.1, from google/fonts |
-| `jetbrains-mono-{cyrillic,latin}-wght-normal.woff2` | JetBrains Mono | `@fontsource-variable/jetbrains-mono` 5.3.1 |
-| `fixel-variable.woff2` | Fixel (variable) | MacPaw/Fixel `fonts/variable/FixelVariable.ttf` at 514fd02 (2026-09-21), subset to Latin + Cyrillic and converted to WOFF2 with fontTools |
+| `onest-{cyrillic,latin,latin-ext}-wght-normal.woff2` | Onest (variable) | `@fontsource-variable/onest` 5.3.2, from google/fonts |
+| `geist-mono-{cyrillic,latin}-wght-normal.woff2` | Geist Mono (variable) | `@fontsource-variable/geist-mono` 5.3.1, from google/fonts |
 
-Ukrainian glyphs (Є є І і Ї ї Ґ ґ) checked in each Cyrillic file with fontTools: all 8 present.
+Ukrainian glyphs (Є є І і Ї ї Ґ ґ) are in the Cyrillic subsets (U+0400-045F, U+0490-0491); the families were checked in
+`styles/carshare/etalon-light/README.md`. Latin Extended is loaded for Onest so «Škoda» renders in Onest.
 
 ## Icons
 lucide-react (ISC licence), stroke 1.5 as in `tokens.json`.

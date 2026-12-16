@@ -5,7 +5,7 @@
 @import "./force-states.css";
 
 @layer base {
-  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 80px; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 96px; }
   body {
     font-family: var(--font-body);
     font-size: var(--text-base);
@@ -16,8 +16,59 @@
   }
   h1, h2, h3 { font-family: var(--font-heading); font-weight: var(--font-weight-medium); }
   :focus-visible, [data-force~="focus-visible"] { outline: 2px solid var(--color-focus); outline-offset: 2px; }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+}
+
+/*
+ * Motion (styles/carshare/etalon-light/README.md): CSS only, token durations and curves.
+ * It runs only when <html> has .motion, which main.tsx sets unless the visitor prefers reduced motion or the page is
+ * driven by automation (design-lint, screenshots), so every capture shows the settled page. states.html replays it.
+ */
+@keyframes rv-fade { from { opacity: 0; } }
+@keyframes rv-rise { from { transform: translateY(24px); } }
+@keyframes rv-card { from { transform: translateY(100%); opacity: 0; } }
+@keyframes rv-settle { from { transform: scale(1.04); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pulse { 50% { opacity: 0.5; } }
+
+@layer components {
+  .spin { animation: spin var(--duration-reveal) linear infinite; }
+  /* Skeleton pulse (Wander). */
+  .motion .pulse { animation: pulse calc(2 * var(--duration-reveal)) ease-in-out infinite; }
+
+  /* Nav after Arc'teryx: the floating bar snaps to full width (200 ms), then corners and fill change (200 ms, after
+     200 ms), then the panel drops (200 ms, after 400 ms). All linear; the choreography is the delay chain. */
+  .nav-shell { transition: padding var(--duration-fast) linear; }
+  .nav-bar {
+    transition: background-color var(--duration-fast) linear var(--duration-fast),
+      border-color var(--duration-fast) linear var(--duration-fast),
+      border-radius var(--duration-fast) linear var(--duration-fast),
+      padding var(--duration-fast) linear;
   }
+  .nav-panel {
+    transition: opacity var(--duration-fast) linear calc(2 * var(--duration-fast)),
+      transform var(--duration-fast) linear calc(2 * var(--duration-fast)),
+      visibility 0ms linear calc(2 * var(--duration-fast));
+  }
+  .nav-panel[data-open="false"] { transition-delay: 0ms; }
+  .nav-scrim { transition: opacity var(--duration-base) var(--ease-out); }
+
+  /* Section reveal: headline, line, media rise 24 px; fade 600 ms, rise 900 ms, 150 ms stagger (Cowboy, Raycast). */
+  .motion [data-reveal]:not([data-revealed]) .rv { opacity: 0; }
+  .motion [data-revealed] .rv {
+    animation: rv-fade var(--duration-reveal-fade) var(--ease-reveal) both, rv-rise var(--duration-reveal) var(--ease-reveal) both;
+    animation-delay: calc(var(--i, 0) * var(--duration-stagger));
+  }
+
+  /* Hero entrance after Byredo: the type paints first, the photo settles into its frame, then the search rises in
+     like Byredo's product card (300 ms, after 750 ms). Only token durations. */
+  .motion .intro-type { animation: rv-fade var(--duration-reveal-fade) var(--ease-reveal) both, rv-rise var(--duration-reveal) var(--ease-reveal) both; animation-delay: calc(var(--i, 0) * var(--duration-stagger)); }
+  .motion .intro-photo { animation: rv-fade var(--duration-reveal-fade) var(--ease-reveal) calc(2 * var(--duration-stagger)) both; }
+  .motion .intro-photo img { animation: rv-settle var(--duration-reveal) var(--ease-reveal) calc(2 * var(--duration-stagger)) both; }
+  /* 750 ms = 5 × stagger, Byredo's card delay. */
+  .motion .intro-card { animation: rv-card var(--duration-base) ease-in-out calc(5 * var(--duration-stagger)) both; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0ms !important; animation: none !important; }
 }

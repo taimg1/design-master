@@ -1,17 +1,22 @@
 import * as Dialog from '@radix-ui/react-dialog';
-import { Menu, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { ChevronDown, Menu, X } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
 import type React from 'react';
+import road from '../assets/photos/road-carpathians.webp';
 import { ButtonLink } from '../components/Button';
 import { cx } from '../components/cx';
 import { Icon } from '../components/Icon';
+import { CITIES, TOTAL_CARS } from '../data/cities';
 
 export const NAV_LINKS = [
   { id: 'how', label: 'Як це працює' },
-  { id: 'cars', label: 'Авто' },
+  { id: 'cars', label: 'Авто', panel: true },
   { id: 'owners', label: 'Власникам' },
   { id: 'faq', label: 'Питання' },
 ];
+
+const CLASSES = ['Седани й хетчбеки', 'Універсали', 'Позашляховики 4×4', 'Мінівени на 7 місць'];
+const TRIPS = ['На вихідні в Карпати', 'До кордону й назад', 'На тиждень і довше', 'З доставкою до дверей'];
 
 /** Marks the link whose block is in the middle of the viewport (one-page landing). */
 function useCurrentSection(ids: string[]) {
@@ -28,60 +33,107 @@ function useCurrentSection(ids: string[]) {
   return current;
 }
 
-/**
- * Becomes a compact solid bar once the hero has scrolled away. The top inset (96 px) is larger than the page's
- * scroll-padding-top (80 px), so an anchor jump or a search that scrolls to a block lands past the boundary.
- */
-function usePastHero() {
-  const [past, setPast] = useState(false);
+function useScrolled() {
+  const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
-    const hero = document.querySelector('[data-section="hero"]');
-    if (!hero) return;
-    const io = new IntersectionObserver(([e]) => setPast(!e.isIntersecting), { rootMargin: '-96px 0px 0px 0px' });
-    io.observe(hero);
-    return () => io.disconnect();
+    const on = () => setScrolled(window.scrollY > 16);
+    on();
+    window.addEventListener('scroll', on, { passive: true });
+    return () => window.removeEventListener('scroll', on);
   }, []);
-  return past;
+  return scrolled;
 }
 
-const MENU_PANEL = 'flex flex-col justify-between gap-32 overflow-y-auto bg-surface px-24 py-16 text-text';
+const linkClass =
+  'rounded-sm py-8 text-sm underline decoration-transparent underline-offset-8 transition duration-(--duration-fast) ease-out ' +
+  'hover:decoration-current active:opacity-70 aria-[current=true]:decoration-current aria-expanded:decoration-current';
 
-/** The full-screen menu below desktop: logo and close, the section links, then both actions. */
+const panelLink = 'rounded-sm py-4 text-sm underline decoration-transparent underline-offset-4 transition duration-(--duration-fast) ease-out hover:decoration-current';
+
+/** Arc'teryx mega panel: a rail of large links, three columns, one photo card. */
+function CarsPanel({ onPick }: { onPick: () => void }) {
+  return (
+    <div className="mx-auto grid max-w-page grid-cols-12 gap-24 px-40 pt-24 pb-40">
+      <ul className="col-span-3 flex flex-col gap-12 border-r border-border pr-24">
+        {[`Усі ${TOTAL_CARS} авто`, 'Вільні на ці вихідні', 'Нові оголошення'].map(l => (
+          <li key={l}><a href="#cars" onClick={onPick} data-component="nav-link" className={cx(panelLink, 'text-lg')}>{l}</a></li>
+        ))}
+      </ul>
+      <div className="col-span-2 flex flex-col gap-12">
+        <p className="text-sm font-medium">Міста</p>
+        <ul className="flex flex-col gap-4">
+          {CITIES.map(c => (
+            <li key={c.id}>
+              <a href="#cars" onClick={onPick} data-component="nav-link" className={cx(panelLink, 'flex justify-between gap-8')}>
+                {c.name} <span className="font-mono text-xs text-text-muted">{c.cars}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className="col-span-2 flex flex-col gap-12">
+        <p className="text-sm font-medium">Клас</p>
+        <ul className="flex flex-col gap-4">
+          {CLASSES.map(l => <li key={l}><a href="#cars" onClick={onPick} data-component="nav-link" className={panelLink}>{l}</a></li>)}
+        </ul>
+      </div>
+      <div className="col-span-2 flex flex-col gap-12">
+        <p className="text-sm font-medium">Поїздки</p>
+        <ul className="flex flex-col gap-4">
+          {TRIPS.map(l => <li key={l}><a href="#cars" onClick={onPick} data-component="nav-link" className={panelLink}>{l}</a></li>)}
+        </ul>
+      </div>
+      <a href="#cars" onClick={onPick} data-component="card" className="group col-span-3 flex flex-col gap-12 rounded-md">
+        <span data-component="image" className="block aspect-16/9 overflow-hidden rounded-md bg-surface-alt">
+          <img src={road} alt="Дорога крізь ялиновий ліс у Карпатах" decoding="async" className="size-full object-cover transition-transform duration-(--duration-base) ease-out group-hover:scale-103" />
+        </span>
+        <span className="flex flex-col gap-4">
+          <span className="text-base font-medium">Карпати на вихідні</span>
+          <span className="text-sm text-text-muted">Позашляховики й універсали від 1 100 грн / доба</span>
+        </span>
+      </a>
+    </div>
+  );
+}
+
+/** The full-screen menu below desktop (Arc'teryx): 24 px items, actions, support line, a round close button at the bottom. */
 function MenuBody({ current, close }: { current: string | null; close: () => void }) {
   return (
     <>
-                <div className="flex flex-col gap-32">
-                <div className="flex items-center justify-between gap-24">
-                  <Dialog.Title className="font-heading text-xl font-medium">Поруч</Dialog.Title>
-                  <Dialog.Close
-                    data-component="button"
-                    data-variant="secondary"
-                    aria-label="Закрити меню"
-                    className="inline-flex items-center gap-8 rounded-full border border-border px-16 py-12 text-sm font-semibold hover:border-text-muted active:bg-surface-alt"
-                  >
-                    <Icon as={X} size={18} /> Закрити
-                  </Dialog.Close>
-                </div>
-                <ul className="flex flex-col border-t border-border">
-                  {NAV_LINKS.map(l => (
-                    <li key={l.id} className="border-b border-border">
-                      <a
-                        href={`#${l.id}`}
-                        data-component="nav-link"
-                        aria-current={current === l.id ? 'true' : undefined}
-                        onClick={close}
-                        className="flex py-16 font-heading text-2xl underline-offset-8 hover:underline aria-[current=true]:underline"
-                      >
-                        {l.label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-                </div>
-                <div className="flex flex-col gap-12">
-                  <ButtonLink href="#cars" onClick={close}>Знайти авто</ButtonLink>
-                  <ButtonLink href="#signin" variant="secondary" onClick={close}>Увійти</ButtonLink>
-                </div>
+      <div className="flex flex-col gap-24">
+        <Dialog.Title className="py-12 text-xl font-medium tracking-display">поруч</Dialog.Title>
+        <ul className="flex flex-col border-t border-border">
+          {NAV_LINKS.map(l => (
+            <li key={l.id} className="border-b border-border">
+              <a
+                href={`#${l.id}`}
+                data-component="nav-link"
+                aria-current={current === l.id ? 'true' : undefined}
+                onClick={close}
+                className="flex items-center justify-between py-16 text-xl underline decoration-transparent underline-offset-8 transition duration-(--duration-fast) ease-out hover:decoration-current aria-[current=true]:decoration-current"
+              >
+                {l.label}
+                {l.id === 'cars' && <span className="inline-block font-mono text-sm text-text-muted">{TOTAL_CARS}</span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <div className="flex flex-col gap-12">
+          <ButtonLink href="#top" onClick={close}>Знайти авто</ButtonLink>
+          <ButtonLink href="#signin" variant="ghost" onClick={close}>Увійти</ButtonLink>
+        </div>
+      </div>
+      <div className="flex items-end justify-between gap-16 pt-40">
+        <p className="text-sm text-text-muted">Підтримка 24/7<br /><a href="tel:0800335217" data-component="link" className="font-mono text-text">0 800 33 52 17</a></p>
+        <Dialog.Close
+          data-component="button"
+          data-variant="secondary"
+          aria-label="Закрити меню"
+          className="flex size-56 shrink-0 cursor-pointer items-center justify-center rounded-full bg-surface-inverse text-text-inverse transition duration-(--duration-fast) ease-out hover:bg-text-muted active:scale-97"
+        >
+          <Icon as={X} size={24} />
+        </Dialog.Close>
+      </div>
     </>
   );
 }
@@ -89,123 +141,169 @@ function MenuBody({ current, close }: { current: string | null; close: () => voi
 // 'top' (the hero) is observed too, so no link is current while the first screen is in view.
 const ids = ['top', ...NAV_LINKS.map(l => l.id)];
 
-export function Nav({ forceCompact, staticMenu, inlineBar, force, label = 'Головна навігація', caption }: {
-  forceCompact?: boolean;
-  /** states.html only: the mobile menu rendered open, inline (no portal, no scroll lock). */
+export type NavState = 'top' | 'floating' | 'open';
+
+/**
+ * Fixed bar. At the top of the page: no box, on the page ground (Rivian). Once scrolled: a white bar floating 12 px
+ * below the edge with a 12 px radius (Rivian, Arc'teryx at rest). «Авто» opens the panel: the bar snaps to full
+ * width and squares off, then the panel drops (Arc'teryx). The hero starts 128 px down (96 on phones) to clear it.
+ */
+export function Nav({ forceState, staticMenu, inFlow, force, label = 'Головна навігація', caption }: {
+  /** states.html only: the bar in a given state, in normal flow. */
+  forceState?: NavState;
+  /** states.html only: the phone menu rendered open, inline (no portal, no scroll lock). */
   staticMenu?: boolean;
-  /** states.html only: the bar in normal flow on the inverse surface instead of over the hero photo. */
-  inlineBar?: boolean;
+  inFlow?: boolean;
   /** states.html only: forced pseudo-states per link id ('logo', 'how', …, 'signin', 'cta', 'menu'). */
   force?: Record<string, string>;
-  /** states.html only: a unique landmark name per specimen, and a caption shown inside the block above the bar. */
   label?: string;
   caption?: React.ReactNode;
 } = {}) {
-  const pastHero = usePastHero();
-  const compact = forceCompact ?? pastHero;
+  const scrolled = useScrolled();
   const current = useCurrentSection(ids);
+  const [panelOpen, setPanelOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const carsButton = useRef<HTMLButtonElement>(null);
+  const shell = useRef<HTMLElement>(null);
+  const state: NavState = forceState ?? (panelOpen ? 'open' : scrolled ? 'floating' : 'top');
+  const open = state === 'open';
+
+  useEffect(() => {
+    if (!panelOpen) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') { setPanelOpen(false); carsButton.current?.focus(); } };
+    const onDown = (e: PointerEvent) => { if (!shell.current?.contains(e.target as Node)) setPanelOpen(false); };
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('pointerdown', onDown);
+    return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', onDown); };
+  }, [panelOpen]);
 
   if (staticMenu) {
-    // states.html: the open menu rendered in place (no portal, no scroll lock), as it looks on a phone.
     const forcedCurrent = Object.keys(force ?? {}).find(k => force?.[k] === 'current') ?? null;
     return (
-      <section data-section="nav" className="relative px-24 py-40 tablet:px-40">
+      <section data-section="nav" className="px-16 py-40 tablet:px-40">
         <div className="mx-auto flex max-w-page flex-col gap-24">
-        {caption}
-        <Dialog.Root open modal={false}>
-          <Dialog.Content
-            data-component="menu"
-            aria-describedby={undefined}
-            onInteractOutside={e => e.preventDefault()}
-            onEscapeKeyDown={e => e.preventDefault()}
-            onOpenAutoFocus={e => e.preventDefault()}
-            aria-label={label}
-            className={`relative min-h-svh max-w-text rounded-md border border-border ${MENU_PANEL}`}
-          >
-            <MenuBody current={forcedCurrent} close={() => {}} />
-          </Dialog.Content>
-        </Dialog.Root>
+          {caption}
+          <Dialog.Root open modal={false}>
+            <Dialog.Content
+              data-component="menu"
+              aria-describedby={undefined}
+              onInteractOutside={e => e.preventDefault()}
+              onEscapeKeyDown={e => e.preventDefault()}
+              onOpenAutoFocus={e => e.preventDefault()}
+              aria-label={label}
+              className="relative flex min-h-svh max-w-text flex-col justify-between rounded-lg border border-border bg-surface px-16 pt-12 pb-24"
+            >
+              <MenuBody current={forcedCurrent} close={() => {}} />
+            </Dialog.Content>
+          </Dialog.Root>
         </div>
       </section>
     );
   }
 
-  const linkTone = compact ? 'text-text' : 'text-text-inverse focus-visible:outline-text-inverse';
-
   return (
-    <section
-      data-section="nav"
-      data-state={compact ? 'compact' : 'over-photo'}
-      className={cx(
-        // No colour transition on the over-photo → compact switch: the solid bar paints on its first fixed frame.
-        'inset-x-0 top-0 z-30',
-        inlineBar ? 'relative' : compact ? 'fixed' : 'absolute',
-        compact ? 'border-b border-border bg-surface' : inlineBar && 'bg-surface-inverse',
+    <>
+      {!inFlow && (
+        <div
+          aria-hidden="true"
+          onClick={() => setPanelOpen(false)}
+          className={cx('nav-scrim fixed inset-0 z-20 bg-surface-inverse', open ? 'opacity-40' : 'pointer-events-none opacity-0')}
+        />
       )}
-    >
-      {caption && <div className={cx('mx-auto max-w-page px-24 pt-40 tablet:px-40', compact ? 'text-text' : 'text-text-inverse')}>{caption}</div>}
-      <nav aria-label={label} className={cx('mx-auto flex max-w-page items-center justify-between gap-24 px-24 tablet:px-40', compact ? 'py-8' : 'py-16')}>
-        <a href="#top" data-component="logo" data-force={force?.logo} aria-label="Поруч — на головну" className={cx('inline-flex items-center rounded-sm py-8 font-heading text-xl font-medium', linkTone)}>
-          Поруч
-        </a>
+      <section
+        ref={shell}
+        data-section="nav"
+        data-state={state}
+        className={cx(
+          'nav-shell inset-x-0 top-0 z-30',
+          inFlow ? 'relative' : 'fixed',
+          state === 'floating' ? 'px-8 pt-12 tablet:px-24' : 'px-0 pt-0',
+        )}
+      >
+        {caption && <div className="mx-auto max-w-page px-16 pb-16 tablet:px-40">{caption}</div>}
+        <div
+          className={cx(
+            // Border colour is set in every state, so the border never transitions from the ink default.
+            'nav-bar mx-auto border-border',
+            state === 'top' && 'bg-bg',
+            state === 'floating' && 'max-w-page rounded-md border border-border bg-surface',
+            state === 'open' && 'rounded-none border-b border-border bg-surface',
+          )}
+        >
+          <nav aria-label={label} className={cx('mx-auto flex max-w-page items-center justify-between gap-24 py-12', state === 'floating' ? 'px-16 tablet:px-24' : 'px-16 tablet:px-40')}>
+            <a href="#top" data-component="logo" data-force={force?.logo} aria-label="Поруч — на головну" className="rounded-sm py-4 text-xl font-medium tracking-display">
+              поруч
+            </a>
 
-        <ul className="hidden items-center gap-32 desktop:flex">
-          {NAV_LINKS.map(l => (
-            <li key={l.id}>
-              <a
-                href={`#${l.id}`}
-                data-component="nav-link"
-                data-force={force?.[l.id]}
-                aria-current={current === l.id || force?.[l.id] === 'current' ? 'true' : undefined}
-                className={cx(
-                  'rounded-sm text-sm underline-offset-8 hover:underline active:opacity-80 aria-[current=true]:underline',
-                  linkTone,
-                )}
-              >
-                {l.label}
-              </a>
-            </li>
-          ))}
-        </ul>
+            <ul className="hidden items-center gap-32 desktop:flex">
+              {NAV_LINKS.map(l => (
+                <li key={l.id}>
+                  {l.panel ? (
+                    <button
+                      ref={carsButton}
+                      type="button"
+                      data-component="nav-link"
+                      data-force={force?.[l.id]}
+                      aria-expanded={open}
+                      aria-controls="nav-cars-panel"
+                      aria-current={current === l.id || force?.[l.id] === 'current' ? 'true' : undefined}
+                      onClick={() => setPanelOpen(v => !v)}
+                      className={cx(linkClass, 'inline-flex cursor-pointer items-center gap-4')}
+                    >
+                      {l.label}
+                      <Icon as={ChevronDown} size={16} className={cx('transition-transform duration-(--duration-base) ease-out', open && 'rotate-180')} />
+                    </button>
+                  ) : (
+                    <a
+                      href={`#${l.id}`}
+                      data-component="nav-link"
+                      data-force={force?.[l.id]}
+                      aria-current={current === l.id || force?.[l.id] === 'current' ? 'true' : undefined}
+                      className={linkClass}
+                    >
+                      {l.label}
+                    </a>
+                  )}
+                </li>
+              ))}
+            </ul>
 
-        <div className="flex items-center gap-16">
-          {/* Below desktop the bar holds the logo and «Меню» only; sign-in and the CTA live in the menu. */}
-          <a href="#signin" data-component="link" data-force={force?.signin} className={cx('hidden rounded-sm text-sm underline-offset-8 hover:underline desktop:inline', linkTone)}>
-            Увійти
-          </a>
-          <span className="hidden desktop:contents">
-            {/* Keyed by the bar state, so the variant flip repaints at once instead of fading through transparent. */}
-            <ButtonLink key={compact ? 'compact' : 'over-photo'} href="#cars" size="sm" data-force={force?.cta} variant={compact ? 'primary' : 'on-photo'}>
-              Знайти авто
-            </ButtonLink>
-          </span>
+            <div className="flex items-center gap-24">
+              <a href="#signin" data-component="link" data-force={force?.signin} className={cx(linkClass, 'hidden desktop:inline')}>Увійти</a>
+              {/* Ink, not amber: the amber stays the hero search's single action on the first screen. */}
+              <span className="hidden desktop:contents">
+                <ButtonLink href="#top" size="sm" variant="secondary" data-force={force?.cta}>Знайти авто</ButtonLink>
+              </span>
 
-          <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
-            <Dialog.Trigger
-              key={compact ? 'compact' : 'over-photo'}
-              data-force={force?.menu}
-              data-component="button"
-              data-variant={compact ? 'secondary' : 'on-photo'}
-              className={cx(
-                'inline-flex items-center gap-8 rounded-full border px-16 py-12 text-sm font-semibold desktop:hidden',
-                'transition-colors duration-(--duration-base) ease-out',
-                compact
-                  ? 'border-border bg-surface text-text hover:border-text-muted active:bg-surface-alt'
-                  // Filled with the inverse surface: the label keeps AA contrast wherever the photo is bright behind it.
-                  : 'border-text-inverse bg-surface-inverse text-text-inverse hover:bg-text-inverse hover:text-text focus-visible:outline-text-inverse',
-              )}
-            >
-              <Icon as={Menu} size={18} /> Меню
-            </Dialog.Trigger>
-            <Dialog.Portal>
-              <Dialog.Content data-section="nav" data-component="menu" aria-describedby={undefined} className={`fixed inset-0 z-50 ${MENU_PANEL}`}>
-                <MenuBody current={current} close={() => setMenuOpen(false)} />
-              </Dialog.Content>
-            </Dialog.Portal>
-          </Dialog.Root>
+              <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
+                <Dialog.Trigger
+                  data-force={force?.menu}
+                  data-component="button"
+                  data-variant="secondary"
+                  className="inline-flex cursor-pointer items-center gap-8 rounded-full bg-surface-inverse px-16 py-12 text-sm font-medium text-text-inverse transition duration-(--duration-fast) ease-out hover:bg-text-muted active:scale-97 desktop:hidden"
+                >
+                  <Icon as={Menu} size={16} /> Меню
+                </Dialog.Trigger>
+                <Dialog.Portal>
+                  <Dialog.Content data-section="nav" data-component="menu" aria-describedby={undefined} className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto bg-surface px-16 pt-12 pb-24 text-text">
+                    <MenuBody current={current} close={() => setMenuOpen(false)} />
+                  </Dialog.Content>
+                </Dialog.Portal>
+              </Dialog.Root>
+            </div>
+          </nav>
+
+          <div
+            id="nav-cars-panel"
+            data-component="menu"
+            data-open={open}
+            className={cx('nav-panel hidden desktop:block', open ? 'visible translate-y-0 opacity-100' : 'invisible absolute inset-x-0 -translate-y-8 opacity-0')}
+          >
+            <CarsPanel onPick={() => setPanelOpen(false)} />
+          </div>
         </div>
-      </nav>
-    </section>
+      </section>
+    </>
   );
 }
+

@@ -1,5 +1,5 @@
-import { ArrowRight } from 'lucide-react';
-import { Icon } from '../components/Icon';
+import { ArrowLink } from '../components/Button';
+import { stagger } from '../lib/motion';
 
 const GUARANTEES = [
   {
@@ -20,36 +20,39 @@ const GUARANTEES = [
   {
     figure: '24/7',
     title: 'Підтримка й евакуатор по Україні',
-    text: 'Телефон, Telegram і Viber цілодобово, середній час відповіді — 4 хвилини. Евакуатор і підмінне авто — за наш рахунок.',
+    text: 'Телефон, Telegram і Viber цілодобово, середня відповідь — 4 хвилини. Евакуатор і підмінне авто — за наш рахунок.',
   },
 ];
 
+/**
+ * Wander (trust): plain-language guarantees in a 2×2 grid on a dark inset tray, not a full-bleed black chapter.
+ * Cowboy (trust): one big plain claim at regular weight and numbered topics on hairlines (01–04).
+ */
 export function Trust() {
   return (
-    <section id="trust" data-section="trust" className="px-24 py-64 tablet:px-40 tablet:py-96">
-      <div className="mx-auto grid max-w-page grid-cols-1 gap-40 rounded-lg bg-surface-alt p-24 tablet:p-64 desktop:grid-cols-12 desktop:gap-64">
-        <div className="flex flex-col items-start gap-16 desktop:col-span-5">
-          <h2 className="tracking-display text-2xl tablet:text-3xl">Поїздка застрахована, люди перевірені</h2>
-          <p className="text-text-muted tablet:text-lg">
-            Ви берете авто в людини, а не в компанії. Тому все, що зазвичай гарантує прокат, ми беремо на себе.
-          </p>
-          <a
-            href="#terms"
-            data-component="link"
-            className="inline-flex items-center gap-8 rounded-sm py-12 font-semibold underline underline-offset-4 hover:text-accent-hover active:text-text-muted"
-          >
-            Умови страхування й депозиту <Icon as={ArrowRight} size={18} />
-          </a>
-        </div>
+    <section id="trust" data-section="trust" data-reveal className="px-16 pt-80 tablet:px-40 tablet:pt-96">
+      <div className="mx-auto flex max-w-page flex-col gap-56 rounded-lg bg-surface-inverse px-24 py-40 text-text-inverse tablet:px-56 tablet:py-80">
+        <header className="flex flex-col gap-16 desktop:grid desktop:grid-cols-12 desktop:items-end desktop:gap-32">
+          <h2 className="rv text-2xl font-regular tracking-display tablet:text-4xl desktop:col-span-8">
+            Ви берете авто в людини, а&nbsp;гарантії — у&nbsp;нас
+          </h2>
+          <div className="rv flex flex-col items-start gap-8 desktop:col-span-4" style={stagger(1)}>
+            <p className="text-text-inverse-muted">Усе, що зазвичай обіцяє прокат, ми беремо на себе — з сумами й строками.</p>
+            <ArrowLink href="#terms" tone="inverse">Умови страхування й депозиту</ArrowLink>
+          </div>
+        </header>
 
-        <dl className="grid grid-cols-1 gap-x-40 gap-y-32 tablet:grid-cols-2 desktop:col-span-7">
-          {GUARANTEES.map(g => (
-            <div key={g.title} className="flex flex-col gap-8 border-t border-border pt-24">
+        <dl className="grid grid-cols-1 gap-x-56 gap-y-40 tablet:grid-cols-2">
+          {GUARANTEES.map((g, i) => (
+            <div key={g.title} className="rv flex flex-col gap-12 border-t border-text-muted pt-24" style={stagger(2 + i)}>
               <dt className="flex flex-col gap-8">
-                <span data-component="stat" className="font-mono text-xl font-medium">{g.figure}</span>
-                <span className="text-lg font-semibold">{g.title}</span>
+                <span className="flex items-baseline justify-between gap-16">
+                  <span className="text-lg font-medium">{g.title}</span>
+                  <span className="font-mono text-xs text-text-inverse-muted">{String(i + 1).padStart(2, '0')}</span>
+                </span>
+                <span data-component="stat" className="font-mono text-2xl">{g.figure}</span>
               </dt>
-              <dd className="text-text-muted">{g.text}</dd>
+              <dd className="max-w-text text-text-inverse-muted">{g.text}</dd>
             </div>
           ))}
         </dl>
