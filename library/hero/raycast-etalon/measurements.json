@@ -1,0 +1,150 @@
+{
+ "url": "https://www.raycast.com/",
+ "measuredAt": "2026-12-16",
+ "section": "hero",
+ "measuredAs": "hero",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Inter"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 28
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "370",
+      "count": 1
+     },
+     {
+      "value": "212",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 16
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "64",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 1
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Inter"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 28
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "260",
+      "count": 1
+     },
+     {
+      "value": "137",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 16
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "36",
+      "count": 1
+     },
+     {
+      "value": "14",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "600",
+      "count": 1
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  }
+ ]
+}

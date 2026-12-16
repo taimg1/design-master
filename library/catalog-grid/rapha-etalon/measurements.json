@@ -1,0 +1,290 @@
+{
+ "url": "https://www.rapha.cc/",
+ "measuredAt": "2026-12-16",
+ "section": "catalog-grid",
+ "measuredAs": "catalog-grid",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "tradeGothic20",
+    "trade-gothic-next"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 1349
+     },
+     {
+      "value": "2",
+      "count": 50
+     },
+     {
+      "value": "12",
+      "count": 36
+     },
+     {
+      "value": "8",
+      "count": 22
+     },
+     {
+      "value": "-2",
+      "count": 16
+     },
+     {
+      "value": "32",
+      "count": 10
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 3
+     },
+     {
+      "value": "-32",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 1
+     },
+     {
+      "value": "928.02",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 724
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 22
+     },
+     {
+      "value": "#f2f2f2",
+      "count": 16
+     },
+     {
+      "value": "#595959",
+      "count": 12
+     },
+     {
+      "value": "#ffffff",
+      "count": 8
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 32
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 31
+     },
+     {
+      "value": "700",
+      "count": 2
+     }
+    ]
+   },
+   "media": {
+    "count": 8,
+    "ratios": [
+     {
+      "value": "0.8",
+      "count": 8
+     }
+    ],
+    "largest": [
+     {
+      "w": 319,
+      "h": 398,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 319,
+      "h": 398,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 319,
+      "h": 398,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "tradeGothic20",
+    "trade-gothic-next"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 1601
+     },
+     {
+      "value": "8",
+      "count": 78
+     },
+     {
+      "value": "2",
+      "count": 42
+     },
+     {
+      "value": "-2",
+      "count": 16
+     },
+     {
+      "value": "12",
+      "count": 12
+     },
+     {
+      "value": "32",
+      "count": 9
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 3
+     },
+     {
+      "value": "-16",
+      "count": 2
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 828
+     },
+     {
+      "value": "full",
+      "count": 32
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 23
+     },
+     {
+      "value": "#f2f2f2",
+      "count": 16
+     },
+     {
+      "value": "#595959",
+      "count": 12
+     },
+     {
+      "value": "#ffffff",
+      "count": 8
+     },
+     {
+      "value": "#e2e2e2",
+      "count": 7
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 24
+     },
+     {
+      "value": "12",
+      "count": 8
+     },
+     {
+      "value": "24",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 31
+     },
+     {
+      "value": "700",
+      "count": 2
+     }
+    ]
+   },
+   "media": {
+    "count": 8,
+    "ratios": [
+     {
+      "value": "0.8",
+      "count": 8
+     }
+    ],
+    "largest": [
+     {
+      "w": 259,
+      "h": 323,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 259,
+      "h": 323,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 259,
+      "h": 323,
+      "ratio": 0.8,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

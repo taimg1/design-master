@@ -1,0 +1,224 @@
+{
+ "url": "https://cowboy.com/",
+ "measuredAt": "2026-12-16",
+ "section": "trust",
+ "measuredAs": "trust",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "SuisseIntl"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 297
+     },
+     {
+      "value": "12",
+      "count": 8
+     },
+     {
+      "value": "40",
+      "count": 6
+     },
+     {
+      "value": "14",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "150",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 152
+     },
+     {
+      "value": "8",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 21
+     },
+     {
+      "value": "#1d1d1d",
+      "count": 2
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 12
+     },
+     {
+      "value": "72",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 17
+     }
+    ]
+   },
+   "media": {
+    "count": 5,
+    "ratios": [
+     {
+      "value": "1.6",
+      "count": 4
+     },
+     {
+      "value": "0.91",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "video",
+      "fit": "cover"
+     },
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "SuisseIntl"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 261
+     },
+     {
+      "value": "20",
+      "count": 10
+     },
+     {
+      "value": "12",
+      "count": 8
+     },
+     {
+      "value": "10",
+      "count": 2
+     },
+     {
+      "value": "90",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 136
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 18
+     },
+     {
+      "value": "#1d1d1d",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 10
+     },
+     {
+      "value": "32",
+      "count": 4
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 14
+     }
+    ]
+   },
+   "media": {
+    "count": 4,
+    "ratios": [
+     {
+      "value": "0.46",
+      "count": 4
+     }
+    ],
+    "largest": [
+     {
+      "w": 390,
+      "h": 844,
+      "ratio": 0.46,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 390,
+      "h": 844,
+      "ratio": 0.46,
+      "tag": "video",
+      "fit": "cover"
+     },
+     {
+      "w": 390,
+      "h": 844,
+      "ratio": 0.46,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

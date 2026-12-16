@@ -1,0 +1,229 @@
+{
+ "url": "https://rivian.com/",
+ "measuredAt": "2026-12-16",
+ "section": "showcase",
+ "measuredAs": "showcase",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "adventureFont"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 88
+     },
+     {
+      "value": "128",
+      "count": 2
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "64",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 40
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 4
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "55.968",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 2
+     },
+     {
+      "value": "600",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 1,
+    "ratios": [
+     {
+      "value": "1.78",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 1120,
+      "h": 630,
+      "ratio": 1.78,
+      "tag": "video",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "adventureFont"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 104
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "8",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 44
+     },
+     {
+      "value": "full",
+      "count": 8
+     },
+     {
+      "value": "16",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 4
+     },
+     {
+      "value": "#ffac03",
+      "count": 1
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "44",
+      "count": 1
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 2
+     },
+     {
+      "value": "600",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 1,
+    "ratios": [
+     {
+      "value": "1.78",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 358,
+      "h": 201,
+      "ratio": 1.78,
+      "tag": "video",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ],
+ "variant": "Served as the European homepage (en-GB locale); US visitors get a different page (R1S/R1T showroom)."
+}

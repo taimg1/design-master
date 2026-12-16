@@ -1,0 +1,266 @@
+{
+ "url": "https://www.on.com/en-us/",
+ "measuredAt": "2026-12-16",
+ "section": "catalog-grid",
+ "measuredAs": "catalog-grid",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "On"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 312
+     },
+     {
+      "value": "8",
+      "count": 12
+     },
+     {
+      "value": "24",
+      "count": 6
+     },
+     {
+      "value": "42.62",
+      "count": 4
+     },
+     {
+      "value": "21.33",
+      "count": 2
+     },
+     {
+      "value": "31.49",
+      "count": 1
+     },
+     {
+      "value": "252.92",
+      "count": 1
+     },
+     {
+      "value": "235.97",
+      "count": 1
+     },
+     {
+      "value": "188.08",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 148
+     },
+     {
+      "value": "4",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 3
+     },
+     {
+      "value": "#000000",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "23.552",
+      "count": 3
+     },
+     {
+      "value": "48.448",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "700",
+      "count": 4
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgb(255, 255, 255), rgb(255, 255, 255))",
+      "count": 3
+     }
+    ]
+   },
+   "media": {
+    "count": 3,
+    "ratios": [
+     {
+      "value": "0.68",
+      "count": 3
+     }
+    ],
+    "largest": [
+     {
+      "w": 384,
+      "h": 569,
+      "ratio": 0.68,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 384,
+      "h": 569,
+      "ratio": 0.68,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 384,
+      "h": 569,
+      "ratio": 0.68,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "On"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 367
+     },
+     {
+      "value": "8",
+      "count": 15
+     },
+     {
+      "value": "24",
+      "count": 7
+     },
+     {
+      "value": "4",
+      "count": 5
+     },
+     {
+      "value": "16.64",
+      "count": 4
+     },
+     {
+      "value": "78.38",
+      "count": 2
+     },
+     {
+      "value": "21.54",
+      "count": 1
+     },
+     {
+      "value": "12",
+      "count": 1
+     },
+     {
+      "value": "218.78",
+      "count": 1
+     },
+     {
+      "value": "204.31",
+      "count": 1
+     },
+     {
+      "value": "163.48",
+      "count": 1
+     },
+     {
+      "value": "32",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 180
+     },
+     {
+      "value": "4",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 3
+     },
+     {
+      "value": "#000000",
+      "count": 2
+     },
+     {
+      "value": "#666666",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "20.081",
+      "count": 3
+     },
+     {
+      "value": "33.142",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "700",
+      "count": 4
+     }
+    ]
+   },
+   "media": {
+    "count": 3,
+    "ratios": [
+     {
+      "value": "0.71",
+      "count": 3
+     }
+    ],
+    "largest": [
+     {
+      "w": 340,
+      "h": 480,
+      "ratio": 0.71,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 340,
+      "h": 480,
+      "ratio": 0.71,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 340,
+      "h": 480,
+      "ratio": 0.71,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "url": "https://www.polestar.com/uk/",
+ "measuredAt": "2026-12-16",
+ "section": "hero",
+ "measuredAs": "hero",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Polestar Unica"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 294
+     },
+     {
+      "value": "5",
+      "count": 6
+     },
+     {
+      "value": "-5",
+      "count": 6
+     },
+     {
+      "value": "32",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "-1.2",
+      "count": 4
+     },
+     {
+      "value": "112",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 2
+     },
+     {
+      "value": "6",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 156
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "30",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 4
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+      "count": 2
+     }
+    ]
+   },
+   "media": {
+    "count": 2,
+    "ratios": [
+     {
+      "value": "1.86",
+      "count": 2
+     }
+    ],
+    "largest": [
+     {
+      "w": 1280,
+      "h": 688,
+      "ratio": 1.86,
+      "tag": "video",
+      "fit": "cover"
+     },
+     {
+      "w": 1280,
+      "h": 688,
+      "ratio": 1.86,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Polestar Unica"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 294
+     },
+     {
+      "value": "5",
+      "count": 6
+     },
+     {
+      "value": "-5",
+      "count": 6
+     },
+     {
+      "value": "16",
+      "count": 5
+     },
+     {
+      "value": "-1.2",
+      "count": 4
+     },
+     {
+      "value": "23.4",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 2
+     },
+     {
+      "value": "6",
+      "count": 2
+     },
+     {
+      "value": "11.7",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 156
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "30",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 4
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgb(255, 255, 255) 0px 0px 0px 1px inset",
+      "count": 2
+     }
+    ]
+   },
+   "media": {
+    "count": 2,
+    "ratios": [
+     {
+      "value": "0.52",
+      "count": 2
+     }
+    ],
+    "largest": [
+     {
+      "w": 390,
+      "h": 749,
+      "ratio": 0.52,
+      "tag": "video",
+      "fit": "cover"
+     },
+     {
+      "w": 390,
+      "h": 749,
+      "ratio": 0.52,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

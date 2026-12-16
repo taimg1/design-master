@@ -1,0 +1,220 @@
+{
+ "url": "https://mercury.com/",
+ "measuredAt": "2026-12-16",
+ "section": "nav",
+ "measuredAs": "nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 376
+     },
+     {
+      "value": "16",
+      "count": 18
+     },
+     {
+      "value": "8",
+      "count": 7
+     },
+     {
+      "value": "4",
+      "count": 4
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "-72",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 164
+     },
+     {
+      "value": "full",
+      "count": 32
+     },
+     {
+      "value": "4",
+      "count": 8
+     }
+    ],
+    "color": [
+     {
+      "value": "#ededf3",
+      "count": 7
+     },
+     {
+      "value": "#171720",
+      "count": 1
+     },
+     {
+      "value": "#5266eb",
+      "count": 1
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 8
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "420",
+      "count": 8
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 380
+     },
+     {
+      "value": "16",
+      "count": 28
+     },
+     {
+      "value": "24",
+      "count": 18
+     },
+     {
+      "value": "20",
+      "count": 6
+     },
+     {
+      "value": "-1",
+      "count": 4
+     },
+     {
+      "value": "12",
+      "count": 4
+     },
+     {
+      "value": "-72",
+      "count": 1
+     },
+     {
+      "value": "72",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 152
+     },
+     {
+      "value": "4",
+      "count": 36
+     },
+     {
+      "value": "full",
+      "count": 24
+     }
+    ],
+    "color": [
+     {
+      "value": "#ededf3",
+      "count": 11
+     },
+     {
+      "value": "#70707d",
+      "count": 7
+     },
+     {
+      "value": "#272735",
+      "count": 3
+     },
+     {
+      "value": "#9bb4e6",
+      "count": 2
+     },
+     {
+      "value": "#171721",
+      "count": 1
+     },
+     {
+      "value": "#000000",
+      "count": 1
+     },
+     {
+      "value": "#5266eb",
+      "count": 1
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 10
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "420",
+      "count": 9
+     },
+     {
+      "value": "400",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(28, 28, 35, 0.02) 0px 10px 16px 0px, rgba(28, 28, 35, 0.04) 0px 6px 10px 0px, rgba(28, 28, 35, 0.09) 0px 0px 3px 0px",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  }
+ ]
+}

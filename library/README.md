@@ -33,3 +33,30 @@ reference are recorded, not proposed.
 | trust | [Larkstay](trust/larkstay-framer/) |
 | testimonials | [Larkstay](testimonials/larkstay-framer/) |
 | locations | [Pullthrough](locations/pullthrough-framer/), [Wrenfold House](locations/wrenfold-framer/) |
+
+## Owner etalons
+
+Kind: owner-etalon · Source: owner pick 2026-12-15. Sites the owner picked as benchmarks; each contributes only the
+scope the owner liked. The full list, the owner's notes, the A/B variants met while measuring, the shared traits and the
+motion notes are in [etalons.md](etalons.md). Motion is described in each reference (what moves, trigger, duration,
+easing) with a few `motion-NN.jpg` frames.
+
+| Section | warm editorial | precision utility | urban mobility |
+|---|---|---|---|
+| nav | [Rapha](nav/rapha-etalon/) | [Arc'teryx](nav/arcteryx-etalon/) (motion), [On](nav/on-etalon/) (motion), [Mercury](nav/mercury-etalon/), [Raycast](nav/raycast-etalon/) | [Rivian](nav/rivian-etalon/) |
+| hero | [Byredo](hero/byredo-etalon/) (motion), [Rapha](hero/rapha-etalon/) | [Wander collage](hero/wander-etalon/), [On](hero/on-etalon/), [Mercury](hero/mercury-etalon/), [Raycast](hero/raycast-etalon/) | [Rivian](hero/rivian-etalon/), [Cowboy](hero/cowboy-etalon/), [Polestar](hero/polestar-etalon/) |
+| features | | [On](features/on-etalon/), [Mercury](features/mercury-etalon/), [Raycast](features/raycast-etalon/) | [Rivian](features/rivian-etalon/), [Cowboy](features/cowboy-etalon/) |
+| catalog-grid | [Bellroy cards](catalog-grid/bellroy-etalon/), [Rapha](catalog-grid/rapha-etalon/) | [On categories](catalog-grid/on-categories-etalon/), [On products](catalog-grid/on-products-etalon/) | [Polestar](catalog-grid/polestar-etalon/) |
+| showcase | [Rapha](showcase/rapha-etalon/) | [On](showcase/on-etalon/), [Raycast](showcase/raycast-etalon/) | [Rivian](showcase/rivian-etalon/), [Cowboy](showcase/cowboy-etalon/), [Polestar](showcase/polestar-etalon/) |
+| logo-cloud | | [Mercury](logo-cloud/mercury-etalon/) | [Cowboy](logo-cloud/cowboy-etalon/) |
+| stats | | [Mercury](stats/mercury-etalon/) | [Cowboy](stats/cowboy-etalon/) |
+| trust | | [Mercury](trust/mercury-etalon/) | [Cowboy](trust/cowboy-etalon/) |
+| testimonials | | [Mercury](testimonials/mercury-etalon/), [Raycast](testimonials/raycast-etalon/) | |
+| locations | | | [Cowboy](locations/cowboy-etalon/) |
+| cta | | | [Polestar](cta/polestar-etalon/) |
+| newsletter | | | [Rivian](newsletter/rivian-etalon/) |
+| footer | [Rapha](footer/rapha-etalon/) | [On](footer/on-etalon/) | [Rivian](footer/rivian-etalon/), [Polestar](footer/polestar-etalon/) |
+
+Also marked owner-etalon (filed 2026-12-15): Wander [nav](nav/wander-home/), [hero](hero/wander-home/),
+[catalog-grid](catalog-grid/wander-home/), [trust](trust/wander-home/), [footer](footer/wander-home/); Mercury
+[how-it-works](how-it-works/mercury-home/), [audience-split](audience-split/mercury-home/).

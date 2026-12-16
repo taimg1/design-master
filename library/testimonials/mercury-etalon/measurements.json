@@ -1,0 +1,294 @@
+{
+ "url": "https://mercury.com/",
+ "measuredAt": "2026-12-16",
+ "section": "testimonials",
+ "measuredAs": "testimonials",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "arcadia",
+    "arcadiaDisplay"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 328
+     },
+     {
+      "value": "40",
+      "count": 14
+     },
+     {
+      "value": "-32",
+      "count": 12
+     },
+     {
+      "value": "2",
+      "count": 12
+     },
+     {
+      "value": "32",
+      "count": 8
+     },
+     {
+      "value": "8",
+      "count": 4
+     },
+     {
+      "value": "4",
+      "count": 4
+     },
+     {
+      "value": "72",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 120
+     },
+     {
+      "value": "4",
+      "count": 32
+     },
+     {
+      "value": "full",
+      "count": 24
+     },
+     {
+      "value": "12",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ededf3",
+      "count": 6
+     },
+     {
+      "value": "#afb4cd",
+      "count": 3
+     },
+     {
+      "value": "#1e1e2a",
+      "count": 1
+     },
+     {
+      "value": "#c3c3cc",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "21.008",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 2
+     },
+     {
+      "value": "420",
+      "count": 1
+     },
+     {
+      "value": "360",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 3,
+    "ratios": [
+     {
+      "value": "2",
+      "count": 3
+     }
+    ],
+    "largest": [
+     {
+      "w": 904,
+      "h": 452,
+      "ratio": 2,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 904,
+      "h": 452,
+      "ratio": 2,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 904,
+      "h": 452,
+      "ratio": 2,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "arcadia",
+    "arcadiaDisplay"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 336
+     },
+     {
+      "value": "32",
+      "count": 14
+     },
+     {
+      "value": "-24",
+      "count": 12
+     },
+     {
+      "value": "2",
+      "count": 12
+     },
+     {
+      "value": "24",
+      "count": 6
+     },
+     {
+      "value": "8",
+      "count": 4
+     },
+     {
+      "value": "4",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "56",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 124
+     },
+     {
+      "value": "4",
+      "count": 32
+     },
+     {
+      "value": "full",
+      "count": 24
+     },
+     {
+      "value": "12",
+      "count": 12
+     }
+    ],
+    "color": [
+     {
+      "value": "#ededf3",
+      "count": 6
+     },
+     {
+      "value": "#afb4cd",
+      "count": 3
+     },
+     {
+      "value": "#1e1e2a",
+      "count": 1
+     },
+     {
+      "value": "#c3c3cc",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "14",
+      "count": 1
+     },
+     {
+      "value": "18",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 2
+     },
+     {
+      "value": "420",
+      "count": 1
+     },
+     {
+      "value": "360",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 3,
+    "ratios": [
+     {
+      "value": "0.56",
+      "count": 3
+     }
+    ],
+    "largest": [
+     {
+      "w": 342,
+      "h": 608,
+      "ratio": 0.56,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 342,
+      "h": 608,
+      "ratio": 0.56,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 342,
+      "h": 608,
+      "ratio": 0.56,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

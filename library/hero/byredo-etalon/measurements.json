@@ -1,0 +1,252 @@
+{
+ "url": "https://www.byredo.com/",
+ "measuredAt": "2026-12-16",
+ "section": "hero",
+ "measuredAs": "hero",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "byredoSans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 404
+     },
+     {
+      "value": "8",
+      "count": 11
+     },
+     {
+      "value": "12",
+      "count": 4
+     },
+     {
+      "value": "32",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "-84",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 176
+     },
+     {
+      "value": "full",
+      "count": 28
+     },
+     {
+      "value": "4",
+      "count": 4
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(0, 0, 0, 0.76) 0%, rgba(0, 0, 0, 0) 172px, rgba(0, 0, 0, 0) 85%, rgba(0, 0, 0, 0.76) 100%)",
+      "count": 2
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 8
+     },
+     {
+      "value": "#000000",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 4
+     }
+    ]
+   },
+   "media": {
+    "count": 7,
+    "ratios": [
+     {
+      "value": "1.6",
+      "count": 6
+     },
+     {
+      "value": "1",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 1280,
+      "h": 800,
+      "ratio": 1.6,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "byredoSans"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 446
+     },
+     {
+      "value": "8",
+      "count": 11
+     },
+     {
+      "value": "12",
+      "count": 8
+     },
+     {
+      "value": "16",
+      "count": 7
+     },
+     {
+      "value": "6",
+      "count": 4
+     },
+     {
+      "value": "-56",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 192
+     },
+     {
+      "value": "full",
+      "count": 32
+     },
+     {
+      "value": "4",
+      "count": 8
+     }
+    ],
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(0, 0, 0, 0.76) 0%, rgba(0, 0, 0, 0) 172px, rgba(0, 0, 0, 0) 85%, rgba(0, 0, 0, 0.76) 100%)",
+      "count": 2
+     }
+    ],
+    "color": [
+     {
+      "value": "#ffffff",
+      "count": 10
+     },
+     {
+      "value": "#000000",
+      "count": 5
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "13",
+      "count": 2
+     },
+     {
+      "value": "9",
+      "count": 2
+     },
+     {
+      "value": "10",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 5
+     }
+    ]
+   },
+   "media": {
+    "count": 7,
+    "ratios": [
+     {
+      "value": "0.46",
+      "count": 6
+     },
+     {
+      "value": "1",
+      "count": 1
+     }
+    ],
+    "largest": [
+     {
+      "w": 390,
+      "h": 844,
+      "ratio": 0.46,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 390,
+      "h": 844,
+      "ratio": 0.46,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 390,
+      "h": 844,
+      "ratio": 0.46,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

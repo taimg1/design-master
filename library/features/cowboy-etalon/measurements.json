@@ -1,0 +1,232 @@
+{
+ "url": "https://cowboy.com/",
+ "measuredAt": "2026-12-16",
+ "section": "features",
+ "measuredAs": "features",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "SuisseIntl"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 454
+     },
+     {
+      "value": "6",
+      "count": 30
+     },
+     {
+      "value": "12",
+      "count": 30
+     },
+     {
+      "value": "8",
+      "count": 28
+     },
+     {
+      "value": "40",
+      "count": 8
+     },
+     {
+      "value": "20",
+      "count": 2
+     },
+     {
+      "value": "270",
+      "count": 1
+     },
+     {
+      "value": "360",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 208
+     },
+     {
+      "value": "8",
+      "count": 68
+     }
+    ],
+    "color": [
+     {
+      "value": "#1d1d1d",
+      "count": 18
+     },
+     {
+      "value": "#ffffff",
+      "count": 16
+     },
+     {
+      "value": "#1c1c1c",
+      "count": 15
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "44",
+      "count": 15
+     },
+     {
+      "value": "14",
+      "count": 15
+     },
+     {
+      "value": "20",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 32
+     }
+    ]
+   },
+   "media": {
+    "count": 15,
+    "ratios": [
+     {
+      "value": "0.83",
+      "count": 15
+     }
+    ],
+    "largest": [
+     {
+      "w": 595,
+      "h": 720,
+      "ratio": 0.83,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 595,
+      "h": 720,
+      "ratio": 0.83,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 595,
+      "h": 720,
+      "ratio": 0.83,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "SuisseIntl"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 379
+     },
+     {
+      "value": "8",
+      "count": 28
+     },
+     {
+      "value": "20",
+      "count": 9
+     },
+     {
+      "value": "202.28",
+      "count": 1
+     },
+     {
+      "value": "537.04",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 200
+     },
+     {
+      "value": "8",
+      "count": 8
+     }
+    ],
+    "color": [
+     {
+      "value": "#1d1d1d",
+      "count": 17
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "36",
+      "count": 15
+     },
+     {
+      "value": "20",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 16
+     }
+    ]
+   },
+   "media": {
+    "count": 15,
+    "ratios": [
+     {
+      "value": "0.89",
+      "count": 15
+     }
+    ],
+    "largest": [
+     {
+      "w": 170,
+      "h": 191,
+      "ratio": 0.89,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 170,
+      "h": 191,
+      "ratio": 0.89,
+      "tag": "img",
+      "fit": "cover"
+     },
+     {
+      "w": 170,
+      "h": 191,
+      "ratio": 0.89,
+      "tag": "img",
+      "fit": "cover"
+     }
+    ]
+   }
+  }
+ ]
+}

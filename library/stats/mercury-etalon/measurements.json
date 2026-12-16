@@ -1,0 +1,192 @@
+{
+ "url": "https://mercury.com/",
+ "measuredAt": "2026-12-16",
+ "section": "stats",
+ "measuredAs": "stats",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "arcadiaDisplay",
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 245
+     },
+     {
+      "value": "32",
+      "count": 14
+     },
+     {
+      "value": "8",
+      "count": 4
+     },
+     {
+      "value": "40",
+      "count": 2
+     },
+     {
+      "value": "12",
+      "count": 2
+     },
+     {
+      "value": "24",
+      "count": 1
+     },
+     {
+      "value": "128",
+      "count": 1
+     },
+     {
+      "value": "1",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 132
+     }
+    ],
+    "color": [
+     {
+      "value": "#ededf3",
+      "count": 6
+     },
+     {
+      "value": "#c3c3cc",
+      "count": 4
+     },
+     {
+      "value": "#afb1cd",
+      "count": 3
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "59.488",
+      "count": 5
+     },
+     {
+      "value": "18",
+      "count": 4
+     },
+     {
+      "value": "42",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 10
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": null,
+   "fonts": [
+    "arcadiaDisplay",
+    "arcadia"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 245
+     },
+     {
+      "value": "12",
+      "count": 8
+     },
+     {
+      "value": "8",
+      "count": 6
+     },
+     {
+      "value": "24",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 3
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "96",
+      "count": 1
+     },
+     {
+      "value": "1",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 132
+     }
+    ],
+    "color": [
+     {
+      "value": "#ededf3",
+      "count": 6
+     },
+     {
+      "value": "#afb1cd",
+      "count": 4
+     },
+     {
+      "value": "#c3c3cc",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "36",
+      "count": 5
+     },
+     {
+      "value": "14",
+      "count": 4
+     },
+     {
+      "value": "28",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "480",
+      "count": 10
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  }
+ ]
+}

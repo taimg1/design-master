@@ -1,0 +1,318 @@
+{
+ "url": "https://www.on.com/en-us/",
+ "measuredAt": "2026-12-16",
+ "section": "catalog-grid",
+ "measuredAs": "catalog-grid",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "On",
+    "On Mono"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 1552
+     },
+     {
+      "value": "4",
+      "count": 59
+     },
+     {
+      "value": "24",
+      "count": 41
+     },
+     {
+      "value": "12",
+      "count": 31
+     },
+     {
+      "value": "8",
+      "count": 13
+     },
+     {
+      "value": "1",
+      "count": 8
+     },
+     {
+      "value": "7",
+      "count": 8
+     },
+     {
+      "value": "42.62",
+      "count": 4
+     },
+     {
+      "value": "40",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 788
+     },
+     {
+      "value": "3",
+      "count": 36
+     },
+     {
+      "value": "full",
+      "count": 8
+     }
+    ],
+    "color": [
+     {
+      "value": "#995c00",
+      "count": 41
+     },
+     {
+      "value": "#000000",
+      "count": 35
+     },
+     {
+      "value": "#ffffff",
+      "count": 10
+     },
+     {
+      "value": "#666666",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "15.104",
+      "count": 20
+     },
+     {
+      "value": "13.184",
+      "count": 11
+     },
+     {
+      "value": "12",
+      "count": 9
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "48.448",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 20
+     },
+     {
+      "value": "700",
+      "count": 14
+     },
+     {
+      "value": "500",
+      "count": 9
+     }
+    ],
+    "gradient": [
+     {
+      "value": "radial-gradient(51.74% 45.16% at 46.65% 38%, rgb(255, 255, 255) 0%, rgb(246, 247, 248) 44.58%, rgb(236, 238, 240) 100%)",
+      "count": 10
+     }
+    ]
+   },
+   "media": {
+    "count": 10,
+    "ratios": [
+     {
+      "value": "1",
+      "count": 10
+     }
+    ],
+    "largest": [
+     {
+      "w": 345,
+      "h": 345,
+      "ratio": 1,
+      "tag": "img",
+      "fit": "fill"
+     },
+     {
+      "w": 345,
+      "h": 345,
+      "ratio": 1,
+      "tag": "img",
+      "fit": "fill"
+     },
+     {
+      "w": 345,
+      "h": 345,
+      "ratio": 1,
+      "tag": "img",
+      "fit": "fill"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "On",
+    "On Mono"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 1478
+     },
+     {
+      "value": "4",
+      "count": 51
+     },
+     {
+      "value": "24",
+      "count": 42
+     },
+     {
+      "value": "12",
+      "count": 31
+     },
+     {
+      "value": "8",
+      "count": 13
+     },
+     {
+      "value": "16.64",
+      "count": 4
+     },
+     {
+      "value": "1",
+      "count": 4
+     },
+     {
+      "value": "7",
+      "count": 4
+     },
+     {
+      "value": "78.38",
+      "count": 2
+     },
+     {
+      "value": "32",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 764
+     },
+     {
+      "value": "3",
+      "count": 24
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 33
+     },
+     {
+      "value": "#995c00",
+      "count": 22
+     },
+     {
+      "value": "#666666",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 20
+     },
+     {
+      "value": "12.027",
+      "count": 11
+     },
+     {
+      "value": "12",
+      "count": 6
+     },
+     {
+      "value": "33.142",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 20
+     },
+     {
+      "value": "700",
+      "count": 12
+     },
+     {
+      "value": "500",
+      "count": 6
+     }
+    ],
+    "gradient": [
+     {
+      "value": "radial-gradient(51.74% 45.16% at 46.65% 38%, rgb(255, 255, 255) 0%, rgb(246, 247, 248) 44.58%, rgb(236, 238, 240) 100%)",
+      "count": 10
+     }
+    ]
+   },
+   "media": {
+    "count": 10,
+    "ratios": [
+     {
+      "value": "1",
+      "count": 10
+     }
+    ],
+    "largest": [
+     {
+      "w": 118,
+      "h": 118,
+      "ratio": 1,
+      "tag": "img",
+      "fit": "fill"
+     },
+     {
+      "w": 118,
+      "h": 118,
+      "ratio": 1,
+      "tag": "img",
+      "fit": "fill"
+     },
+     {
+      "w": 118,
+      "h": 118,
+      "ratio": 1,
+      "tag": "img",
+      "fit": "fill"
+     }
+    ]
+   }
+  }
+ ]
+}

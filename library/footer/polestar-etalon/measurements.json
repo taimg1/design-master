@@ -1,0 +1,242 @@
+{
+ "url": "https://www.polestar.com/uk/",
+ "measuredAt": "2026-12-16",
+ "section": "footer",
+ "measuredAs": "footer",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Polestar Unica"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#000000",
+      "count": 58
+     },
+     {
+      "value": "#f0f0f0",
+      "count": 2
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1000
+     },
+     {
+      "value": "5",
+      "count": 98
+     },
+     {
+      "value": "32",
+      "count": 8
+     },
+     {
+      "value": "28",
+      "count": 6
+     },
+     {
+      "value": "-5",
+      "count": 6
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "40",
+      "count": 3
+     },
+     {
+      "value": "80",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 2
+     },
+     {
+      "value": "-1.2",
+      "count": 2
+     },
+     {
+      "value": "6",
+      "count": 1
+     },
+     {
+      "value": "360",
+      "count": 1
+     },
+     {
+      "value": "-2",
+      "count": 1
+     },
+     {
+      "value": "23",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 564
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 48
+     },
+     {
+      "value": "12",
+      "count": 7
+     },
+     {
+      "value": "30",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 56
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgb(0, 0, 0) 0px 0px 0px 1px inset",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Polestar Unica"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#000000",
+      "count": 57
+     },
+     {
+      "value": "#f0f0f0",
+      "count": 2
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1379
+     },
+     {
+      "value": "11",
+      "count": 82
+     },
+     {
+      "value": "24",
+      "count": 15
+     },
+     {
+      "value": "5",
+      "count": 6
+     },
+     {
+      "value": "-5",
+      "count": 6
+     },
+     {
+      "value": "11.7",
+      "count": 4
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "32",
+      "count": 2
+     },
+     {
+      "value": "2",
+      "count": 2
+     },
+     {
+      "value": "-1.2",
+      "count": 2
+     },
+     {
+      "value": "48",
+      "count": 1
+     },
+     {
+      "value": "6",
+      "count": 1
+     },
+     {
+      "value": "-2",
+      "count": 1
+     },
+     {
+      "value": "23",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 752
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 48
+     },
+     {
+      "value": "12",
+      "count": 7
+     },
+     {
+      "value": "30",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 56
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgb(0, 0, 0) 0px 0px 0px 1px inset",
+      "count": 1
+     }
+    ]
+   },
+   "media": {
+    "count": 0,
+    "ratios": [],
+    "largest": []
+   }
+  }
+ ]
+}
