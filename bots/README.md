@@ -39,6 +39,16 @@ keeps agy's own permission flow (an `ask` answer would make headless agy refuse 
 `gh api`, commits and pushes, bot and automation changes, servers, secrets and personal memory servers. Decisions are
 logged to `~/.orca/bots/critic/memory/guard.log`. If the script fails, agy lets the call through (fail open).
 
+
+## designer-gemini (A/B trial)
+
+A second designer on Antigravity (Gemini 4 Neon XHigh) does the same task as the Claude designer, so the owner can
+compare the two results side by side. Created by the owner in Orca (agent antigravity), linked by
+`scripts/link-bots.sh` (SOUL.md and `dm-design-block`). The same global agy guard covers it with the
+`designer-gemini` profile: writes only inside `~/orca/workspaces/design-master/carshare-gemini*` and `/tmp`;
+commits and pushes its own branch and opens draft pull requests; never merges, approves, force-pushes, pushes
+main/master/dev, reads secrets or uses memory servers. Its pull requests are not merged unless the owner says so.
+
 ## Bot-specific MCP servers
 
 Added with `orca bot tools add <url> --name <name> --bot <bot>` and signed in by the owner (`orca bot tools connect`).
