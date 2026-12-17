@@ -14,3 +14,6 @@ is not here is a defect, and design-lint reports it.
 
 design-lint uses `color`, `fontFamily`, `fontSize`, `fontWeight`, `space`, `radius`, `shadow` and `gradient`. The
 other keys (`lineHeight`, `motion`, `breakpoint`, `container`, `icon`) guide the Designer and the Critic.
+
+`blur` (optional): named blur radii in px for `filter` and `backdrop-filter`, used by glass surfaces. `tokens-to-css.mjs`
+emits them as `--blur-<name>`, which gives `blur-<name>` and `backdrop-blur-<name>`; any other blur value is outside the tokens.

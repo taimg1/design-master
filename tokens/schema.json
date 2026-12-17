@@ -29,6 +29,7 @@
     "space": { "type": "array", "items": { "type": "number" }, "minItems": 6, "maxItems": 14, "description": "Spacing scale in px; 0 is always allowed" },
     "radius": { "type": "object", "additionalProperties": { "type": ["number", "string"] }, "description": "px values or \"full\"" },
     "shadow": { "type": "object", "additionalProperties": { "type": "string" }, "description": "Exact computed box-shadow strings" },
+    "blur": { "type": "object", "additionalProperties": { "type": ["number", "string"] }, "description": "Named blur radii in px for filter and backdrop-filter (glass); become blur-<name> and backdrop-blur-<name>" },
     "gradient": { "type": "array", "items": { "type": "string" }, "description": "Allowed gradient fragments; empty means no gradients" },
     "motion": {
       "type": "object",
