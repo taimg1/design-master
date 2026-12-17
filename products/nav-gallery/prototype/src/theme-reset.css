@@ -1,0 +1,5 @@
+/* Reset Tailwind default breakpoints and containers so only product tokens apply. */
+@theme {
+  --breakpoint-*: initial;
+  --container-*: initial;
+}
