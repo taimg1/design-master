@@ -28,6 +28,7 @@ L.push('  --spacing-0: 0px;');
 for (const v of t.space || []) L.push(`  --spacing-${v}: ${v}px;`);
 for (const [k, v] of Object.entries(t.radius || {})) L.push(`  --radius-${k}: ${v === 'full' ? '9999px' : px(v)};`);
 for (const [k, v] of Object.entries(t.shadow || {})) L.push(`  --shadow-${k}: ${v};`);
+for (const [k, v] of Object.entries(t.blur || {})) L.push(`  --blur-${k}: ${px(v)};`);
 for (const [k, v] of Object.entries(t.breakpoint || {})) L.push(`  --breakpoint-${k}: ${px(v)};`);
 for (const [k, v] of Object.entries(t.container || {})) L.push(`  --container-${k}: ${px(v)};`);
 for (const [k, v] of Object.entries(t.motion?.easing || {})) L.push(`  --ease-${k}: ${v};`);
