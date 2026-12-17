@@ -60,3 +60,14 @@ easing) with a few `motion-NN.jpg` frames.
 Also marked owner-etalon (filed 2026-12-15): Wander [nav](nav/wander-home/), [hero](hero/wander-home/),
 [catalog-grid](catalog-grid/wander-home/), [trust](trust/wander-home/), [footer](footer/wander-home/); Mercury
 [how-it-works](how-it-works/mercury-home/), [audience-split](audience-split/mercury-home/).
+
+## Navigation gallery
+
+Headers (`nav/`) and side navigation (`side-nav/`, a library folder, not a catalog type) for regular sites in the dark
+glass direction the owner picked on 2026-12-17. The references, the glass recipe, rail widths and the motion table are
+in [nav-gallery.md](nav-gallery.md).
+
+| Section | owner etalons (stills) | live |
+|---|---|---|
+| nav | [Hovira Energy](nav/hovira-energy-etalon/), [Sylva CRM](nav/sylva-crm-etalon/) | [Linear](nav/linear-home/), [Apple Vision Pro](nav/apple-vision-pro/), [Dia](nav/dia-home/), [Nothing](nav/nothing-home/); earlier etalons [Raycast](nav/raycast-etalon/), [Arc'teryx](nav/arcteryx-etalon/), [On](nav/on-etalon/) |
+| side-nav | [Hovira Energy](side-nav/hovira-energy-etalon/), [Sylva CRM](side-nav/sylva-crm-etalon/) | [Perplexity](side-nav/perplexity-home/), [Material Design 3](side-nav/material3-components/), [Linear Docs](side-nav/linear-docs/) |

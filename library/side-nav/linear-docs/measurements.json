@@ -1,0 +1,598 @@
+{
+ "url": "https://linear.app/docs",
+ "measuredAt": "2026-12-17",
+ "section": "side-nav",
+ "measuredAs": "side-nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Inter Variable"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#8a8f98",
+      "count": 59
+     },
+     {
+      "value": "#1c1c1f",
+      "count": 4
+     },
+     {
+      "value": "#23252a",
+      "count": 3
+     },
+     {
+      "value": "#08090a",
+      "count": 2
+     },
+     {
+      "value": "#f7f8f8",
+      "count": 2
+     },
+     {
+      "value": "#3e3e44",
+      "count": 1
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1834
+     },
+     {
+      "value": "1",
+      "count": 112
+     },
+     {
+      "value": "8",
+      "count": 58
+     },
+     {
+      "value": "11",
+      "count": 56
+     },
+     {
+      "value": "12",
+      "count": 53
+     },
+     {
+      "value": "6",
+      "count": 22
+     },
+     {
+      "value": "5",
+      "count": 8
+     },
+     {
+      "value": "20",
+      "count": 5
+     },
+     {
+      "value": "14",
+      "count": 2
+     },
+     {
+      "value": "18",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 1
+     },
+     {
+      "value": "24",
+      "count": 1
+     },
+     {
+      "value": "108.91",
+      "count": 1
+     },
+     {
+      "value": "64",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 800
+     },
+     {
+      "value": "8",
+      "count": 196
+     },
+     {
+      "value": "full",
+      "count": 12
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 49
+     },
+     {
+      "value": "12",
+      "count": 11
+     },
+     {
+      "value": "17",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "510",
+      "count": 61
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Inter Variable"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#e5e5e6",
+      "count": 5
+     },
+     {
+      "value": "#08090a",
+      "count": 2
+     },
+     {
+      "value": "#23252a",
+      "count": 1
+     },
+     {
+      "value": "#3e3e44",
+      "count": 1
+     },
+     {
+      "value": "#f7f8f8",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 136
+     },
+     {
+      "value": "12",
+      "count": 6
+     },
+     {
+      "value": "8",
+      "count": 4
+     },
+     {
+      "value": "4",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 1
+     },
+     {
+      "value": "24",
+      "count": 1
+     },
+     {
+      "value": "130.98",
+      "count": 1
+     },
+     {
+      "value": "-8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 60
+     },
+     {
+      "value": "full",
+      "count": 12
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "17",
+      "count": 1
+     },
+     {
+      "value": "13",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "510",
+      "count": 2
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0, 0.07) 0px 1px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 1px 0px",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ],
+ "motion": {
+  "capturedAt": "2026-12-17",
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "states": {
+   "top": [
+    {
+     "sel": "nav[class*=eKExYq_container]",
+     "rect": [
+      0,
+      0,
+      280,
+      900
+     ],
+     "bg": "rgb(8, 9, 10)",
+     "backdrop": "none",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "0px rgb(247, 248, 248)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "0px"
+    }
+   ],
+   "hover": [
+    {
+     "sel": "nav[class*=eKExYq_container]",
+     "rect": [
+      0,
+      0,
+      280,
+      900
+     ],
+     "bg": "rgb(8, 9, 10)",
+     "backdrop": "none",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "0px rgb(247, 248, 248)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "0px"
+    }
+   ],
+   "scrolled": [
+    {
+     "sel": "nav[class*=eKExYq_container]",
+     "rect": [
+      0,
+      0,
+      280,
+      900
+     ],
+     "bg": "rgb(8, 9, 10)",
+     "backdrop": "none",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "0px rgb(247, 248, 248)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "0px"
+    }
+   ]
+  },
+  "transitions": [
+   {
+    "example": "a.I_mUeq_root",
+    "transition": "color 0.1s",
+    "count": 5
+   },
+   {
+    "example": "button.hbnAuG_root",
+    "transition": "border 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), background-color 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), color 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "count": 4
+   },
+   {
+    "example": "rect",
+    "transition": "0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "count": 2
+   },
+   {
+    "example": "div.AWsA3W_scrollbar",
+    "transition": "width 0.12s, height 0.12s, opacity 0.12s",
+    "count": 1
+   },
+   {
+    "example": "div.AWsA3W_thumb",
+    "transition": "background 0.12s",
+    "count": 1
+   }
+  ],
+  "items": [
+   {
+    "text": "",
+    "rect": [
+     24,
+     22,
+     20,
+     20
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "0px",
+    "font": "16px/400",
+    "color": "rgb(247, 248, 248)",
+    "current": ""
+   },
+   {
+    "text": "Docs",
+    "rect": [
+     69,
+     21,
+     41,
+     20
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "0px",
+    "font": "16px/400",
+    "color": "rgb(247, 248, 248)",
+    "current": ""
+   },
+   {
+    "text": "Start Guide",
+    "rect": [
+     14,
+     118,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Triage",
+    "rect": [
+     14,
+     202,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Linear Asks",
+    "rect": [
+     14,
+     235,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Customer Requests",
+    "rect": [
+     14,
+     268,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Projects",
+    "rect": [
+     14,
+     352,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Initiatives",
+    "rect": [
+     14,
+     385,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Updates",
+    "rect": [
+     14,
+     418,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Issues",
+    "rect": [
+     14,
+     502,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Cycles",
+    "rect": [
+     14,
+     535,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Releases",
+    "rect": [
+     14,
+     568,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Reviews",
+    "rect": [
+     14,
+     652,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Linear Review Agent",
+    "rect": [
+     14,
+     685,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Coding settings",
+    "rect": [
+     14,
+     718,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Workbench",
+    "rect": [
+     14,
+     802,
+     251,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "14px/510",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   }
+  ],
+  "animations": [],
+  "mobileMenu": {
+   "url": "https://linear.app/docs",
+   "used": "button[aria-expanded=\"false\"]",
+   "anims": [
+    {
+     "at": 4673,
+     "name": "transform",
+     "target": "rect.[object SVGAnimatedString]",
+     "duration": 160,
+     "delay": 0,
+     "easing": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "kf": [
+      {
+       "easing": "linear",
+       "transform": "translateY(-3.5px)"
+      },
+      {
+       "easing": "linear",
+       "transform": "rotate(45deg)"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
