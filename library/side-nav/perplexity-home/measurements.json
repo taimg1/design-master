@@ -1,0 +1,860 @@
+{
+ "url": "https://www.perplexity.ai/",
+ "measuredAt": "2026-12-17",
+ "section": "side-nav",
+ "measuredAs": "side-nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": null,
+   "fonts": [
+    "pplxSans"
+   ],
+   "components": [],
+   "values": {
+    "color": [
+     {
+      "value": "#dbdee3",
+      "count": 10
+     },
+     {
+      "value": "#dcdfe3",
+      "count": 4
+     },
+     {
+      "value": "#dcdce3",
+      "count": 4
+     },
+     {
+      "value": "#dbdde3",
+      "count": 2
+     },
+     {
+      "value": "#15171b",
+      "count": 1
+     },
+     {
+      "value": "#1b1d21",
+      "count": 1
+     },
+     {
+      "value": "#dddddd",
+      "count": 1
+     },
+     {
+      "value": "#4e99a3",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 1352
+     },
+     {
+      "value": "4",
+      "count": 31
+     },
+     {
+      "value": "8",
+      "count": 29
+     },
+     {
+      "value": "1",
+      "count": 18
+     },
+     {
+      "value": "6",
+      "count": 17
+     },
+     {
+      "value": "12",
+      "count": 15
+     },
+     {
+      "value": "10",
+      "count": 15
+     },
+     {
+      "value": "-6",
+      "count": 12
+     },
+     {
+      "value": "-1",
+      "count": 4
+     },
+     {
+      "value": "2",
+      "count": 4
+     },
+     {
+      "value": "-8",
+      "count": 2
+     },
+     {
+      "value": "20",
+      "count": 1
+     },
+     {
+      "value": "16",
+      "count": 1
+     },
+     {
+      "value": "56",
+      "count": 1
+     },
+     {
+      "value": "80",
+      "count": 1
+     },
+     {
+      "value": "11",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 596
+     },
+     {
+      "value": "10",
+      "count": 76
+     },
+     {
+      "value": "full",
+      "count": 32
+     },
+     {
+      "value": "12",
+      "count": 12
+     },
+     {
+      "value": "20",
+      "count": 4
+     },
+     {
+      "value": "8",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "14",
+      "count": 9
+     },
+     {
+      "value": "13",
+      "count": 3
+     },
+     {
+      "value": "12",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 1
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "350",
+      "count": 10
+     },
+     {
+      "value": "450",
+      "count": 6
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "count": 1
+     }
+    ],
+    "gradient": [
+     {
+      "value": "radial-gradient(76px at calc(100% - 7px) 61px, rgba(209, 83, 170, 0.067), rgba(0, 0, 0, 0) 100%), radial-gradient(70px a",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ],
+ "motion": {
+  "capturedAt": "2026-12-17",
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "states": {
+   "expanded": [
+    {
+     "sel": "aside",
+     "rect": [
+      0,
+      0,
+      280,
+      900
+     ],
+     "bg": "color(srgb 0.0823529 0.0901961 0.105882)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0)",
+     "borderBottom": "0px rgba(0, 0, 0, 0)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "width 0.2s cubic-bezier(0.2, 0, 0, 1)",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav",
+     "rect": [
+      0,
+      0,
+      279,
+      900
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav a",
+     "rect": [
+      20,
+      19,
+      171,
+      17
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "10px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    }
+   ],
+   "hover": [
+    {
+     "sel": "aside",
+     "rect": [
+      0,
+      0,
+      280,
+      900
+     ],
+     "bg": "color(srgb 0.0823529 0.0901961 0.105882)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0)",
+     "borderBottom": "0px rgba(0, 0, 0, 0)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "width 0.2s cubic-bezier(0.2, 0, 0, 1)",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav",
+     "rect": [
+      0,
+      0,
+      279,
+      900
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav a",
+     "rect": [
+      20,
+      19,
+      171,
+      17
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "10px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    }
+   ],
+   "collapsed": [
+    {
+     "sel": "aside",
+     "rect": [
+      0,
+      0,
+      56,
+      900
+     ],
+     "bg": "color(srgb 0.0823529 0.0901961 0.105882)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0)",
+     "borderBottom": "0px rgba(0, 0, 0, 0)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "width 0.2s cubic-bezier(0.2, 0, 0, 1)",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav",
+     "rect": [
+      0,
+      0,
+      55,
+      900
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav a",
+     "rect": [
+      12,
+      19,
+      32,
+      17
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "10px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    }
+   ],
+   "rail-hover": [
+    {
+     "sel": "aside",
+     "rect": [
+      0,
+      0,
+      56,
+      900
+     ],
+     "bg": "color(srgb 0.0823529 0.0901961 0.105882)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0)",
+     "borderBottom": "0px rgba(0, 0, 0, 0)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "width 0.2s cubic-bezier(0.2, 0, 0, 1)",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav",
+     "rect": [
+      0,
+      0,
+      55,
+      900
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav a",
+     "rect": [
+      12,
+      19,
+      32,
+      17
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "10px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    }
+   ],
+   "re-expanded": [
+    {
+     "sel": "aside",
+     "rect": [
+      0,
+      0,
+      280,
+      900
+     ],
+     "bg": "color(srgb 0.0823529 0.0901961 0.105882)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0)",
+     "borderBottom": "0px rgba(0, 0, 0, 0)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "width 0.2s cubic-bezier(0.2, 0, 0, 1)",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav",
+     "rect": [
+      0,
+      0,
+      279,
+      900
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    },
+    {
+     "sel": "aside nav a",
+     "rect": [
+      20,
+      19,
+      171,
+      17
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "borderBottom": "0px color(srgb 0.858824 0.870588 0.890196 / 0.14)",
+     "radius": "10px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 350 pplxSans, ui-sans-serif, system-ui, -apple-system,",
+     "color": "rgb(219, 222, 227)",
+     "padding": "0px"
+    }
+   ]
+  },
+  "transitions": [
+   {
+    "example": "a.reset",
+    "transition": "color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "count": 6
+   },
+   {
+    "example": "span.flex",
+    "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+    "count": 6
+   },
+   {
+    "example": "button.reset",
+    "transition": "background-color 0.3s cubic-bezier(0, 0, 0.2, 1), border-color 0.3s cubic-bezier(0, 0, 0.2, 1), color 0.3s cubic-bezier(0, 0, 0.2, 1), opacity 0.3s cubic-bezier(0, 0, 0.2, 1)",
+    "count": 4
+   },
+   {
+    "example": "div.inline-flex",
+    "transition": "opacity 0.15s 0.15s",
+    "count": 4
+   },
+   {
+    "example": "div.absolute",
+    "transition": "opacity 0.15s",
+    "count": 4
+   },
+   {
+    "example": "span.flex",
+    "transition": "opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1), transform 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "count": 3
+   },
+   {
+    "example": "div.grid",
+    "transition": "grid-template-rows 0.15s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "count": 3
+   },
+   {
+    "example": "aside.relative",
+    "transition": "width 0.2s cubic-bezier(0.2, 0, 0, 1)",
+    "count": 1
+   },
+   {
+    "example": "div.transition-opacity",
+    "transition": "opacity 0.075s cubic-bezier(0, 0, 0.2, 1)",
+    "count": 1
+   },
+   {
+    "example": "div.relative",
+    "transition": "box-shadow 0.2s cubic-bezier(0, 0, 0.2, 1)",
+    "count": 1
+   },
+   {
+    "example": "span.block",
+    "transition": "transform 0.52s cubic-bezier(0.34, 1.45, 0.64, 1)",
+    "count": 1
+   },
+   {
+    "example": "span.block",
+    "transition": "transform 0.52s cubic-bezier(0.34, 1.45, 0.64, 1) 0.035s",
+    "count": 1
+   }
+  ],
+  "items": [
+   {
+    "text": "Perplexity",
+    "rect": [
+     20,
+     19,
+     171,
+     17
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "16px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Search sessions",
+    "rect": [
+     203,
+     12,
+     32,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "14px/450",
+    "color": "color(srgb 0.858824 0.870588 0.890196 / 0.65)",
+    "current": ""
+   },
+   {
+    "text": "Collapse sidebar",
+    "rect": [
+     235,
+     12,
+     32,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "14px/450",
+    "color": "color(srgb 0.858824 0.870588 0.890196 / 0.65)",
+    "current": ""
+   },
+   {
+    "text": "New session",
+    "rect": [
+     12,
+     62,
+     255,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "14px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Automations",
+    "rect": [
+     12,
+     95,
+     255,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "14px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Artifacts",
+    "rect": [
+     12,
+     128,
+     255,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "14px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Plugins",
+    "rect": [
+     12,
+     161,
+     255,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "14px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "More",
+    "rect": [
+     12,
+     194,
+     255,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "14px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Teammates",
+    "rect": [
+     20,
+     252,
+     89,
+     12
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "16px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Create new teammate",
+    "rect": [
+     20,
+     372,
+     239,
+     32
+    ],
+    "bg": "color(srgb 0.858824 0.870588 0.890196 / 0.06)",
+    "radius": "10px",
+    "font": "14px/450",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Projects",
+    "rect": [
+     20,
+     443,
+     67,
+     12
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "16px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Create project",
+    "rect": [
+     239,
+     438,
+     22,
+     22
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "8px",
+    "font": "16px/350",
+    "color": "color(srgb 0.858824 0.870588 0.890196 / 0.65)",
+    "current": ""
+   },
+   {
+    "text": "Sessions",
+    "rect": [
+     20,
+     521,
+     72,
+     12
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "16px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "Sign In",
+    "rect": [
+     12,
+     858,
+     164,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "10px",
+    "font": "14px/350",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   },
+   {
+    "text": "View plans",
+    "rect": [
+     180,
+     862,
+     81,
+     24
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "12px/450",
+    "color": "rgb(219, 222, 227)",
+    "current": ""
+   }
+  ],
+  "animations": [
+   {
+    "at": 5485,
+    "kind": "CSSTransition",
+    "name": "width",
+    "target": "aside.relative.flex",
+    "duration": 200,
+    "delay": 0,
+    "easing": "cubic-bezier(0.2, 0, 0, 1)",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "linear",
+      "width": "280px"
+     },
+     {
+      "offset": 1,
+      "easing": "linear",
+      "width": "56px"
+     }
+    ]
+   }
+  ],
+  "mobileMenu": {
+   "url": "https://www.perplexity.ai/",
+   "used": "button[aria-label*=\"sidebar\" i]",
+   "anims": [
+    {
+     "at": 4519,
+     "name": "fadeIn",
+     "target": "DIV.data-[state=open]:animate-fadeIn data-[s",
+     "duration": 150,
+     "delay": 0,
+     "easing": "linear",
+     "kf": [
+      {
+       "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+       "opacity": "0"
+      },
+      {
+       "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+       "opacity": "1"
+      }
+     ]
+    },
+    {
+     "at": 4519,
+     "name": "slideRight",
+     "target": "DIV.data-[state=open]:animate-slideRight dat",
+     "duration": 150,
+     "delay": 0,
+     "easing": "linear",
+     "kf": [
+      {
+       "easing": "ease",
+       "transform": "translateZ(0px) translate(-100%)"
+      },
+      {
+       "easing": "ease",
+       "transform": "translateZ(0px) translate(0%)"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

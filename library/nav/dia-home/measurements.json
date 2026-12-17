@@ -1,0 +1,504 @@
+{
+ "url": "https://www.diabrowser.com/",
+ "measuredAt": "2026-12-17",
+ "section": "nav",
+ "measuredAs": "nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "ABC Oracle"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 102
+     },
+     {
+      "value": "16",
+      "count": 4
+     },
+     {
+      "value": "10",
+      "count": 1
+     },
+     {
+      "value": "24",
+      "count": 1
+     },
+     {
+      "value": "6",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 48
+     },
+     {
+      "value": "16",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 7
+     },
+     {
+      "value": "#f8f8f8",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 2px 8px 0px, rgba(0, 0, 0, 0.04) 0px 0px 2px 0px",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "16",
+      "count": 3
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 3
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "ABC Oracle"
+   ],
+   "components": [],
+   "values": {
+    "space": [
+     {
+      "value": "0",
+      "count": 201
+     },
+     {
+      "value": "24",
+      "count": 7
+     },
+     {
+      "value": "10",
+      "count": 5
+     },
+     {
+      "value": "34",
+      "count": 2
+     },
+     {
+      "value": "30",
+      "count": 2
+     },
+     {
+      "value": "14",
+      "count": 2
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 92
+     },
+     {
+      "value": "20",
+      "count": 8
+     },
+     {
+      "value": "full",
+      "count": 4
+     }
+    ],
+    "color": [
+     {
+      "value": "#000000",
+      "count": 9
+     },
+     {
+      "value": "#f8f8f8",
+      "count": 2
+     },
+     {
+      "value": "#ebebeb",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 2px 8px 0px, rgba(0, 0, 0, 0.04) 0px 0px 2px 0px",
+      "count": 1
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "48",
+      "count": 3
+     },
+     {
+      "value": "16",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "300",
+      "count": 3
+     },
+     {
+      "value": "400",
+      "count": 2
+     }
+    ]
+   }
+  }
+ ],
+ "motion": {
+  "capturedAt": "2026-12-17",
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "states": {
+   "top": [
+    {
+     "sel": "header",
+     "rect": [
+      10,
+      28,
+      1420,
+      52
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0.85)",
+     "borderBottom": "0px rgba(0, 0, 0, 0.85)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "10px/15px 400 \"ABC Oracle\", Helvetica, \"sans-serif\"",
+     "color": "rgba(0, 0, 0, 0.85)",
+     "padding": "0px"
+    },
+    {
+     "sel": ".site-nav-pill",
+     "rect": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "bg": "rgb(248, 248, 248)",
+     "backdrop": "blur(24px)",
+     "border": "1px solid rgba(0, 0, 0, 0.08)",
+     "borderBottom": "1px rgba(0, 0, 0, 0.08)",
+     "radius": "30px",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 2px 8px 0px, rgba(0, 0, 0, 0.04) 0px 0px 2px 0px",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "10px/15px 400 \"ABC Oracle\", Helvetica, \"sans-serif\"",
+     "color": "rgba(0, 0, 0, 0.85)",
+     "padding": "0px 24px"
+    }
+   ],
+   "hover": [
+    {
+     "sel": "header",
+     "rect": [
+      10,
+      28,
+      1420,
+      52
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0.85)",
+     "borderBottom": "0px rgba(0, 0, 0, 0.85)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "10px/15px 400 \"ABC Oracle\", Helvetica, \"sans-serif\"",
+     "color": "rgba(0, 0, 0, 0.85)",
+     "padding": "0px"
+    },
+    {
+     "sel": ".site-nav-pill",
+     "rect": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "bg": "rgb(248, 248, 248)",
+     "backdrop": "blur(24px)",
+     "border": "1px solid rgba(0, 0, 0, 0.08)",
+     "borderBottom": "1px rgba(0, 0, 0, 0.08)",
+     "radius": "30px",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 2px 8px 0px, rgba(0, 0, 0, 0.04) 0px 0px 2px 0px",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "10px/15px 400 \"ABC Oracle\", Helvetica, \"sans-serif\"",
+     "color": "rgba(0, 0, 0, 0.85)",
+     "padding": "0px 24px"
+    }
+   ],
+   "scrolled": [
+    {
+     "sel": "header",
+     "rect": [
+      10,
+      28,
+      1420,
+      52
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0.85)",
+     "borderBottom": "0px rgba(0, 0, 0, 0.85)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "10px/15px 400 \"ABC Oracle\", Helvetica, \"sans-serif\"",
+     "color": "rgba(0, 0, 0, 0.85)",
+     "padding": "0px"
+    },
+    {
+     "sel": ".site-nav-pill",
+     "rect": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "bg": "rgb(248, 248, 248)",
+     "backdrop": "blur(24px)",
+     "border": "1px solid rgba(0, 0, 0, 0.08)",
+     "borderBottom": "1px rgba(0, 0, 0, 0.08)",
+     "radius": "30px",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 2px 8px 0px, rgba(0, 0, 0, 0.04) 0px 0px 2px 0px",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "10px/15px 400 \"ABC Oracle\", Helvetica, \"sans-serif\"",
+     "color": "rgba(0, 0, 0, 0.85)",
+     "padding": "0px 24px"
+    }
+   ],
+   "scroll-up": [
+    {
+     "sel": "header",
+     "rect": [
+      10,
+      28,
+      1420,
+      52
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px solid rgba(0, 0, 0, 0.85)",
+     "borderBottom": "0px rgba(0, 0, 0, 0.85)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "10px/15px 400 \"ABC Oracle\", Helvetica, \"sans-serif\"",
+     "color": "rgba(0, 0, 0, 0.85)",
+     "padding": "0px"
+    },
+    {
+     "sel": ".site-nav-pill",
+     "rect": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "bg": "rgb(248, 248, 248)",
+     "backdrop": "blur(24px)",
+     "border": "1px solid rgba(0, 0, 0, 0.08)",
+     "borderBottom": "1px rgba(0, 0, 0, 0.08)",
+     "radius": "30px",
+     "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.06) 0px 2px 8px 0px, rgba(0, 0, 0, 0.04) 0px 0px 2px 0px",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "10px/15px 400 \"ABC Oracle\", Helvetica, \"sans-serif\"",
+     "color": "rgba(0, 0, 0, 0.85)",
+     "padding": "0px 24px"
+    }
+   ]
+  },
+  "transitions": [
+   {
+    "example": "a.h1",
+    "transition": "opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+    "count": 7
+   },
+   {
+    "example": "button.w-full",
+    "transition": "color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), fill 0.2s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.2s cubic-bezier(0.4, 0, 0.2, 1)",
+    "count": 2
+   },
+   {
+    "example": "button.w-full",
+    "transition": "background-color 0.2s ease-in-out",
+    "count": 1
+   }
+  ],
+  "items": [
+   {
+    "text": "Dia",
+    "rect": [
+     573,
+     34,
+     40,
+     40
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "0px",
+    "font": "10px/400",
+    "color": "rgb(0, 0, 0)",
+    "current": ""
+   },
+   {
+    "text": "What's New",
+    "rect": [
+     629,
+     44,
+     87,
+     19
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "0px",
+    "font": "16px/400",
+    "color": "rgb(0, 0, 0)",
+    "current": ""
+   },
+   {
+    "text": "Apps",
+    "rect": [
+     732,
+     44,
+     38,
+     19
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "0px",
+    "font": "16px/400",
+    "color": "rgb(0, 0, 0)",
+    "current": ""
+   },
+   {
+    "text": "Security",
+    "rect": [
+     787,
+     44,
+     62,
+     19
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "0px",
+    "font": "16px/400",
+    "color": "rgb(0, 0, 0)",
+    "current": ""
+   },
+   {
+    "text": "Download Dia",
+    "rect": [
+     1254,
+     28,
+     176,
+     48
+    ],
+    "bg": "rgb(248, 248, 248)",
+    "radius": "16px",
+    "font": "16px/400",
+    "color": "rgba(0, 0, 0, 0.85)",
+    "current": ""
+   }
+  ],
+  "animations": [],
+  "mobileMenu": {
+   "url": "https://www.diabrowser.com/",
+   "used": "button[aria-label*=\"menu\" i]",
+   "anims": [
+    {
+     "at": 4642,
+     "target": "NAV.flex flex-col flex-grow justify-center",
+     "duration": 50,
+     "delay": 500,
+     "easing": "cubic-bezier(0.77, 0, 0.175, 1)",
+     "kf": [
+      {
+       "easing": "linear",
+       "opacity": "0.001"
+      },
+      {
+       "easing": "linear",
+       "opacity": "1"
+      }
+     ]
+    },
+    {
+     "at": 4642,
+     "target": "LI.",
+     "duration": 400,
+     "delay": 400,
+     "easing": "cubic-bezier(0.77, 0, 0.175, 1)",
+     "kf": [
+      {
+       "easing": "linear",
+       "opacity": "0.001"
+      },
+      {
+       "easing": "linear",
+       "opacity": "1"
+      }
+     ]
+    },
+    {
+     "at": 4642,
+     "target": "BUTTON.w-full text-center h-50 rounded-20 text-",
+     "duration": 400,
+     "delay": 600.0000000000001,
+     "easing": "cubic-bezier(0.77, 0, 0.175, 1)",
+     "kf": [
+      {
+       "easing": "linear",
+       "opacity": "0.001"
+      },
+      {
+       "easing": "linear",
+       "opacity": "1"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

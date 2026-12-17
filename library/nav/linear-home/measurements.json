@@ -1,0 +1,1009 @@
+{
+ "url": "https://linear.app/",
+ "measuredAt": "2026-12-17",
+ "section": "nav",
+ "measuredAs": "nav",
+ "viewports": [
+  {
+   "name": "desktop",
+   "width": 1280,
+   "height": 800,
+   "status": 200,
+   "fonts": [
+    "Inter Variable"
+   ],
+   "components": [],
+   "values": {
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(11, 11, 11, 0.8) 0%, oklab(0.149576 0.00000680983 0.00000298768 / 0.761905) 100%)",
+      "count": 1
+     }
+    ],
+    "color": [
+     {
+      "value": "#8a8f98",
+      "count": 7
+     },
+     {
+      "value": "#e5e5e6",
+      "count": 5
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     },
+     {
+      "value": "#23252a",
+      "count": 1
+     },
+     {
+      "value": "#08090a",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 225
+     },
+     {
+      "value": "12",
+      "count": 16
+     },
+     {
+      "value": "8",
+      "count": 10
+     },
+     {
+      "value": "41",
+      "count": 2
+     },
+     {
+      "value": "-8",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 88
+     },
+     {
+      "value": "full",
+      "count": 32
+     },
+     {
+      "value": "6",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "13",
+      "count": 8
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 7
+     },
+     {
+      "value": "510",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0, 0.07) 0px 1px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 1px 0px",
+      "count": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "status": 200,
+   "fonts": [
+    "Inter Variable"
+   ],
+   "components": [],
+   "values": {
+    "gradient": [
+     {
+      "value": "linear-gradient(rgba(11, 11, 11, 0.8) 0%, oklab(0.149576 0.00000680983 0.00000298768 / 0.761905) 100%)",
+      "count": 1
+     }
+    ],
+    "color": [
+     {
+      "value": "#e5e5e6",
+      "count": 5
+     },
+     {
+      "value": "#ffffff",
+      "count": 1
+     },
+     {
+      "value": "#8a8f98",
+      "count": 1
+     },
+     {
+      "value": "#08090a",
+      "count": 1
+     }
+    ],
+    "space": [
+     {
+      "value": "0",
+      "count": 165
+     },
+     {
+      "value": "8",
+      "count": 6
+     },
+     {
+      "value": "12",
+      "count": 4
+     },
+     {
+      "value": "23",
+      "count": 2
+     },
+     {
+      "value": "16",
+      "count": 2
+     },
+     {
+      "value": "-8",
+      "count": 1
+     },
+     {
+      "value": "-16",
+      "count": 1
+     },
+     {
+      "value": "-28",
+      "count": 1
+     }
+    ],
+    "radius": [
+     {
+      "value": "0",
+      "count": 76
+     },
+     {
+      "value": "full",
+      "count": 8
+     },
+     {
+      "value": "6",
+      "count": 4
+     }
+    ],
+    "fontSize": [
+     {
+      "value": "13",
+      "count": 2
+     }
+    ],
+    "fontWeight": [
+     {
+      "value": "400",
+      "count": 1
+     },
+     {
+      "value": "510",
+      "count": 1
+     }
+    ],
+    "shadow": [
+     {
+      "value": "rgba(0, 0, 0, 0) 0px 8px 2px 0px, rgba(0, 0, 0, 0.01) 0px 5px 2px 0px, rgba(0, 0, 0, 0.04) 0px 3px 2px 0px, rgba(0, 0, 0, 0.07) 0px 1px 1px 0px, rgba(0, 0, 0, 0.08) 0px 0px 1px 0px",
+      "count": 1
+     }
+    ]
+   }
+  }
+ ],
+ "motion": {
+  "capturedAt": "2026-12-17",
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "states": {
+   "top": [
+    {
+     "sel": "header",
+     "rect": [
+      0,
+      64,
+      1440,
+      73
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "blur(20px)",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "1px rgba(255, 255, 255, 0.08)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "opacity": "1",
+     "transition": "border-color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "0px"
+    },
+    {
+     "sel": "header button",
+     "rect": [
+      741,
+      84,
+      72,
+      32
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px none rgb(138, 143, 152)",
+     "borderBottom": "0px rgb(138, 143, 152)",
+     "radius": "9999px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "font": "13px/19.5px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(138, 143, 152)",
+     "padding": "0px 12px"
+    },
+    {
+     "sel": "[class*=vJC9Aa_frame]",
+     "rect": [
+      0,
+      0,
+      1440,
+      8819
+     ],
+     "bg": "rgb(8, 9, 10)",
+     "backdrop": "none",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "0px rgb(247, 248, 248)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "64px 0px 0px"
+    }
+   ],
+   "menu-open": [
+    {
+     "sel": "header",
+     "rect": [
+      0,
+      64,
+      1440,
+      73
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "blur(20px)",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "1px rgba(255, 255, 255, 0.08)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "opacity": "1",
+     "transition": "border-color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "0px"
+    },
+    {
+     "sel": "header button",
+     "rect": [
+      741,
+      84,
+      72,
+      32
+     ],
+     "bg": "rgba(255, 255, 255, 0.08)",
+     "backdrop": "none",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "0px rgb(247, 248, 248)",
+     "radius": "9999px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "font": "13px/19.5px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "0px 12px"
+    },
+    {
+     "sel": "[class*=vJC9Aa_frame]",
+     "rect": [
+      0,
+      0,
+      1440,
+      8819
+     ],
+     "bg": "rgb(8, 9, 10)",
+     "backdrop": "none",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "0px rgb(247, 248, 248)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "64px 0px 0px"
+    }
+   ],
+   "scrolled": [
+    {
+     "sel": "header",
+     "rect": [
+      0,
+      0,
+      1440,
+      73
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "blur(20px)",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "1px rgba(255, 255, 255, 0.08)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "opacity": "1",
+     "transition": "border-color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "0px"
+    },
+    {
+     "sel": "header button",
+     "rect": [
+      741,
+      20,
+      72,
+      32
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px none rgb(138, 143, 152)",
+     "borderBottom": "0px rgb(138, 143, 152)",
+     "radius": "9999px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "font": "13px/19.5px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(138, 143, 152)",
+     "padding": "0px 12px"
+    },
+    {
+     "sel": "[class*=vJC9Aa_frame]",
+     "rect": [
+      0,
+      -1400,
+      1440,
+      8819
+     ],
+     "bg": "rgb(8, 9, 10)",
+     "backdrop": "none",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "0px rgb(247, 248, 248)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "64px 0px 0px"
+    }
+   ],
+   "scroll-up": [
+    {
+     "sel": "header",
+     "rect": [
+      0,
+      0,
+      1440,
+      73
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "blur(20px)",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "1px rgba(255, 255, 255, 0.08)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "opacity": "1",
+     "transition": "border-color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "0px"
+    },
+    {
+     "sel": "header button",
+     "rect": [
+      741,
+      20,
+      72,
+      32
+     ],
+     "bg": "rgba(0, 0, 0, 0)",
+     "backdrop": "none",
+     "border": "0px none rgb(138, 143, 152)",
+     "borderBottom": "0px rgb(138, 143, 152)",
+     "radius": "9999px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "font": "13px/19.5px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(138, 143, 152)",
+     "padding": "0px 12px"
+    },
+    {
+     "sel": "[class*=vJC9Aa_frame]",
+     "rect": [
+      0,
+      -1100,
+      1440,
+      8819
+     ],
+     "bg": "rgb(8, 9, 10)",
+     "backdrop": "none",
+     "border": "0px none rgb(247, 248, 248)",
+     "borderBottom": "0px rgb(247, 248, 248)",
+     "radius": "0px",
+     "shadow": "none",
+     "transform": "none",
+     "opacity": "1",
+     "transition": "all",
+     "font": "16px/24px 400 \"Inter Variable\", \"SF Pro Display\", -apple-system,",
+     "color": "rgb(247, 248, 248)",
+     "padding": "64px 0px 0px"
+    }
+   ]
+  },
+  "transitions": [
+   {
+    "example": "button.TZTsQG_anchor",
+    "transition": "color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "count": 8
+   },
+   {
+    "example": "a.S36ykG_root",
+    "transition": "border 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), background-color 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), color 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "count": 2
+   },
+   {
+    "example": "rect",
+    "transition": "0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "count": 2
+   },
+   {
+    "example": "header.TZTsQG_header",
+    "transition": "border-color 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94), background 0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "count": 1
+   }
+  ],
+  "items": [
+   {
+    "text": "Navigate to home",
+    "rect": [
+     71,
+     20,
+     104,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "font": "16px/400",
+    "color": "rgb(247, 248, 248)",
+    "current": ""
+   },
+   {
+    "text": "Product",
+    "rect": [
+     741,
+     20,
+     72,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "13px/400",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Resources",
+    "rect": [
+     813,
+     20,
+     89,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "13px/400",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Customers",
+    "rect": [
+     902,
+     20,
+     91,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "13px/400",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Pricing",
+    "rect": [
+     992,
+     20,
+     67,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "13px/400",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Now",
+    "rect": [
+     1059,
+     20,
+     52,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "13px/400",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Contact",
+    "rect": [
+     1111,
+     20,
+     72,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "13px/400",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Log in",
+    "rect": [
+     1218,
+     20,
+     62,
+     32
+    ],
+    "bg": "rgba(0, 0, 0, 0)",
+    "radius": "9999px",
+    "font": "13px/400",
+    "color": "rgb(138, 143, 152)",
+    "current": ""
+   },
+   {
+    "text": "Sign up",
+    "rect": [
+     1288,
+     20,
+     73,
+     32
+    ],
+    "bg": "rgb(229, 229, 230)",
+    "radius": "9999px",
+    "font": "13px/510",
+    "color": "rgb(8, 9, 10)",
+    "current": ""
+   }
+  ],
+  "animations": [
+   {
+    "at": 322,
+    "kind": "CSSAnimation",
+    "name": "vJC9Aa_frameSettle",
+    "target": "div.vJC9Aa_frame",
+    "duration": "auto",
+    "delay": 0,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "linear",
+      "clipPath": "inset(64px 8px 0px round 12px 12px 0px 0px)"
+     },
+     {
+      "offset": 1,
+      "easing": "linear",
+      "clipPath": "inset(64px 0px 0px)"
+     }
+    ]
+   },
+   {
+    "at": 323,
+    "kind": "CSSAnimation",
+    "name": "YX15kq_introFade",
+    "target": "div.YX15kq_frameWrapper.YX15kq_introFrameWrapper",
+    "duration": 500,
+    "delay": 200,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "ease-in-out",
+      "opacity": "0"
+     },
+     {
+      "offset": 1,
+      "easing": "ease-in-out",
+      "opacity": "1"
+     }
+    ]
+   },
+   {
+    "at": 323,
+    "kind": "CSSAnimation",
+    "name": "_1pOi_G_rise",
+    "target": "div.YX15kq_frame",
+    "duration": 1600,
+    "delay": 1000,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "translate": "0px 48px",
+      "opacity": "0"
+     },
+     {
+      "offset": 1,
+      "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "translate": "none",
+      "opacity": "1"
+     }
+    ]
+   },
+   {
+    "at": 323,
+    "kind": "CSSAnimation",
+    "name": "_1pOi_G_riseBlur",
+    "target": "div.YX15kq_frame",
+    "duration": 1600,
+    "delay": 1000,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "filter": "blur(6px)"
+     },
+     {
+      "offset": 1,
+      "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+      "filter": "none"
+     }
+    ]
+   },
+   {
+    "at": 323,
+    "kind": "CSSAnimation",
+    "name": "YX15kq_introFade",
+    "target": "div.YX15kq_frameBackground.YX15kq_introFrameBackground",
+    "duration": 500,
+    "delay": 1300,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+      "opacity": "0"
+     },
+     {
+      "offset": 1,
+      "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+      "opacity": "1"
+     }
+    ]
+   },
+   {
+    "at": 323,
+    "kind": "CSSAnimation",
+    "name": "bur6nq_fadeIn",
+    "target": "div.Y9zr0W_frame.Fzcv4W_gradientBorder",
+    "duration": 600,
+    "delay": 1100,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+      "opacity": "0"
+     },
+     {
+      "offset": 1,
+      "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+      "opacity": "1"
+     }
+    ]
+   },
+   {
+    "at": 323,
+    "kind": "CSSAnimation",
+    "name": "bur6nq_fadeIn",
+    "target": "div.LA1Eta_sidebar.LA1Eta_railOnSmallScreens",
+    "duration": 800,
+    "delay": 1100,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+      "opacity": "0"
+     },
+     {
+      "offset": 1,
+      "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)",
+      "opacity": "1"
+     }
+    ]
+   },
+   {
+    "at": 4998,
+    "kind": "CSSTransition",
+    "name": "background-color",
+    "target": "button.TZTsQG_anchor.TZTsQG_trigger",
+    "duration": 100,
+    "delay": 0,
+    "easing": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "linear",
+      "backgroundColor": "rgba(0, 0, 0, 0)"
+     },
+     {
+      "offset": 1,
+      "easing": "linear",
+      "backgroundColor": "rgba(255, 255, 255, 0.08)"
+     }
+    ]
+   },
+   {
+    "at": 4998,
+    "kind": "CSSTransition",
+    "name": "background-position-x",
+    "target": "button.TZTsQG_anchor.TZTsQG_trigger",
+    "duration": 100,
+    "delay": 0,
+    "easing": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "linear",
+      "backgroundPositionX": "0px"
+     },
+     {
+      "offset": 1,
+      "easing": "linear",
+      "backgroundPositionX": "0%"
+     }
+    ]
+   },
+   {
+    "at": 4998,
+    "kind": "CSSTransition",
+    "name": "background-position-y",
+    "target": "button.TZTsQG_anchor.TZTsQG_trigger",
+    "duration": 100,
+    "delay": 0,
+    "easing": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "linear",
+      "backgroundPositionY": "0px"
+     },
+     {
+      "offset": 1,
+      "easing": "linear",
+      "backgroundPositionY": "0%"
+     }
+    ]
+   },
+   {
+    "at": 4998,
+    "kind": "CSSTransition",
+    "name": "color",
+    "target": "button.TZTsQG_anchor.TZTsQG_trigger",
+    "duration": 100,
+    "delay": 0,
+    "easing": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "linear",
+      "color": "rgb(138, 143, 152)"
+     },
+     {
+      "offset": 1,
+      "easing": "linear",
+      "color": "rgb(247, 248, 248)"
+     }
+    ]
+   },
+   {
+    "at": 4998,
+    "kind": "CSSAnimation",
+    "name": "TZTsQG_scaleIn",
+    "target": "div#base-ui-_r_77_.TZTsQG_popup.Fzcv4W_hideScrollbars",
+    "duration": 180,
+    "delay": 0,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "ease",
+      "transform": "scale(0.98)",
+      "opacity": "0"
+     },
+     {
+      "offset": 1,
+      "easing": "ease",
+      "transform": "scale(1)",
+      "opacity": "1"
+     }
+    ]
+   },
+   {
+    "at": 5824,
+    "kind": "CSSTransition",
+    "name": "background-color",
+    "target": "div.TZTsQG_inlineLink.ImRUSq_root",
+    "duration": 120,
+    "delay": 0,
+    "easing": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "linear",
+      "backgroundColor": "rgba(255, 255, 255, 0.02)"
+     },
+     {
+      "offset": 1,
+      "easing": "linear",
+      "backgroundColor": "rgba(0, 0, 0, 0)"
+     }
+    ]
+   },
+   {
+    "at": 5840,
+    "kind": "CSSTransition",
+    "name": "background-color",
+    "target": "a.TZTsQG_changelogFeature.I_mUeq_root",
+    "duration": 120,
+    "delay": 0,
+    "easing": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "linear",
+      "backgroundColor": "rgba(255, 255, 255, 0.04)"
+     },
+     {
+      "offset": 1,
+      "easing": "linear",
+      "backgroundColor": "rgba(0, 0, 0, 0)"
+     }
+    ]
+   },
+   {
+    "at": 6014,
+    "kind": "CSSAnimation",
+    "name": "TZTsQG_fadeOut",
+    "target": "div#base-ui-_r_77_.TZTsQG_popup.Fzcv4W_hideScrollbars",
+    "duration": 180,
+    "delay": 0,
+    "easing": "linear",
+    "iterations": 1,
+    "keyframes": [
+     {
+      "offset": 0,
+      "easing": "ease",
+      "opacity": "1"
+     },
+     {
+      "offset": 1,
+      "easing": "ease",
+      "opacity": "0"
+     }
+    ]
+   }
+  ],
+  "mobileMenu": {
+   "url": "https://linear.app/",
+   "used": "button[aria-expanded=\"false\"]",
+   "anims": [
+    {
+     "at": 8028,
+     "name": "transform",
+     "target": "rect.[object SVGAnimatedString]",
+     "duration": 160,
+     "delay": 0,
+     "easing": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     "kf": [
+      {
+       "easing": "linear",
+       "transform": "translateY(-3.5px)"
+      },
+      {
+       "easing": "linear",
+       "transform": "rotate(45deg)"
+      }
+     ]
+    },
+    {
+     "at": 8028,
+     "name": "TZTsQG_mobileMenuIn",
+     "target": "DIV.TZTsQG_mobileMenuContent",
+     "duration": 180,
+     "delay": 0,
+     "easing": "linear",
+     "kf": [
+      {
+       "easing": "ease",
+       "opacity": "0"
+      },
+      {
+       "easing": "ease",
+       "opacity": "1"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
