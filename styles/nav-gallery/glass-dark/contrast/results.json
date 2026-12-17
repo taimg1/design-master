@@ -1,0 +1,16186 @@
+{
+"preview": {
+"desktop": [
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+26,
+26
+],
+"contrast": 15.91,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "nav > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+54,
+55
+],
+"contrast": 11.12,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+26,
+26
+],
+"contrast": 7.87,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+24,
+24
+],
+"contrast": 8,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Про нас",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+21,
+21
+],
+"contrast": 8.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+10,
+10,
+10
+],
+"contrast": 8.77,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "⌘K",
+"where": "nav > kbd",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+40,
+40,
+39
+],
+"contrast": 6.53,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "nav > badge-dot",
+"layer": "surface-control",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+255,
+138,
+106
+],
+"contrast": 7.64,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "ОК",
+"where": "nav > avatar",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+34,
+38,
+36
+],
+"contrast": 13.71,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Весняна колекція",
+"where": "nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+40,
+80,
+82
+],
+"contrast": 7.97,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+67,
+68
+],
+"contrast": 9.6,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон, кераміка й світло, яке не сліпить.",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+36,
+44,
+24
+],
+"contrast": 12.98,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дивитися каталог",
+"where": "nav > btn.btn-primary",
+"layer": "backdrop (no glass)",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > btn.btn-secondary",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+17,
+11
+],
+"contrast": 17.03,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний стан · glass-strong, blur 20",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+45,
+55,
+28
+],
+"contrast": 11.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "42 речі",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+98,
+73,
+43
+],
+"contrast": 7.5,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Світло",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+65,
+79,
+35
+],
+"contrast": 7.94,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "9 речей",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+82,
+100,
+44
+],
+"contrast": 5.84,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+28,
+29
+],
+"contrast": 15.61,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "nav > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+56,
+56
+],
+"contrast": 10.86,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+28,
+26,
+19
+],
+"contrast": 7.71,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+32,
+26,
+18
+],
+"contrast": 7.64,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Про нас",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+32,
+26,
+17
+],
+"contrast": 7.64,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "після прокрутки · текст і плитки розмиті",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+57,
+69,
+33
+],
+"contrast": 9.18,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > tip.glass-strong",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+19,
+24,
+24
+],
+"contrast": 16.04,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo-word",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+19,
+46,
+46
+],
+"contrast": 12.89,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Огляд",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+19,
+48,
+48
+],
+"contrast": 6.23,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+49,
+49
+],
+"contrast": 6.14,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+48,
+72,
+72
+],
+"contrast": 8.76,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+32,
+54,
+54
+],
+"contrast": 11.44,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+58,
+76,
+75
+],
+"contrast": 8.12,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+17,
+37,
+37
+],
+"contrast": 7.07,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+62,
+61
+],
+"contrast": 10.04,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Ваше",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+17,
+32,
+31
+],
+"contrast": 7.44,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+16,
+29,
+28
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+45,
+55,
+54
+],
+"contrast": 10.98,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кошик",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+24,
+23
+],
+"contrast": 8.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Архів замовлень",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+14,
+19,
+18
+],
+"contrast": 3.76,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Налаштування",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+18,
+15
+],
+"contrast": 8.36,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+17,
+15
+],
+"contrast": 8.41,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+17,
+34,
+33
+],
+"contrast": 7.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Початок роботи",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+35,
+34
+],
+"contrast": 14.6,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Як замовити",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+17,
+34,
+33
+],
+"contrast": 7.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > row.current",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+61,
+60
+],
+"contrast": 10.17,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Повернення",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+17,
+33,
+32
+],
+"contrast": 7.37,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Догляд за речами",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+32,
+32
+],
+"contrast": 15.02,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+16,
+29,
+28
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+26,
+25
+],
+"contrast": 7.87,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дерево (готується)",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+15,
+24,
+22
+],
+"contrast": 3.62,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Акаунт",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+22,
+17
+],
+"contrast": 16.39,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Партнерам",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+27,
+16
+],
+"contrast": 15.74,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+47,
+38,
+26
+],
+"contrast": 13.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+95,
+72,
+44
+],
+"contrast": 7.67,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Панель із розділами: заголовки груп відк",
+"where": "side-nav > muted",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+17,
+14
+],
+"contrast": 17.01,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Почати",
+"where": "side-nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+31,
+32,
+31
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+43,
+42,
+39
+],
+"contrast": 12.85,
+"need": 3,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Кераміка",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 16.61,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Льон",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 16.78,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+19
+],
+"contrast": 16.79,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+17,
+14
+],
+"contrast": 17.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "side-nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+8,
+10,
+10
+],
+"contrast": 8.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Розділи",
+"where": "side-nav > glabel",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+19
+],
+"contrast": 8.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+19
+],
+"contrast": 8.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+48,
+44
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+18,
+14
+],
+"contrast": 8.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+16,
+13
+],
+"contrast": 8.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+46,
+43
+],
+"contrast": 12.26,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+16,
+13
+],
+"contrast": 8.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+41,
+80,
+82
+],
+"contrast": 7.95,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+32,
+61,
+61
+],
+"contrast": 10.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "фокус",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+23,
+31,
+28
+],
+"contrast": 15.05,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+64,
+50,
+32
+],
+"contrast": 11.09,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "недоступний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+76,
+58,
+37
+],
+"contrast": 9.69,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Посилання хедера",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+26,
+26
+],
+"contrast": 15.89,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+27,
+27
+],
+"contrast": 7.8,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+27,
+35,
+36
+],
+"contrast": 14.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-focus",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+17,
+18,
+16
+],
+"contrast": 8.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+55,
+51,
+45
+],
+"contrast": 11.23,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+32,
+26,
+17
+],
+"contrast": 3.46,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Пункт рейки",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+18,
+18
+],
+"contrast": 16.9,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Рядок панелі",
+"where": "content > lab",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+16,
+15
+],
+"contrast": 17.12,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+16,
+20,
+15
+],
+"contrast": 8.24,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+39,
+46,
+30
+],
+"contrast": 12.57,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+34,
+44,
+17
+],
+"contrast": 6.47,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+59,
+67,
+46
+],
+"contrast": 9.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+21,
+27,
+16
+],
+"contrast": 3.52,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "surface-glass",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+16,
+29,
+28
+],
+"contrast": 15.47,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "58 %, blur 32, saturate 1.5 · панелі",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+24,
+23
+],
+"contrast": 7.99,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-glass-strong",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+19
+],
+"contrast": 16.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "82 %, blur 20 · хедер, рейка, шухляда",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+17,
+14
+],
+"contrast": 8.41,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук",
+"where": "content > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+8,
+10,
+10
+],
+"contrast": 8.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-control",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+16,
+19,
+14
+],
+"contrast": 16.76,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "30 % чорного, blur 12",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+19,
+22,
+14
+],
+"contrast": 8.09,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > row.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+36,
+34,
+29
+],
+"contrast": 14.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-hover",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+18,
+21,
+14
+],
+"contrast": 16.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "6 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+19,
+23,
+14
+],
+"contrast": 8.04,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > row.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+55,
+51,
+45
+],
+"contrast": 11.23,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-active",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+19,
+15
+],
+"contrast": 16.64,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+16,
+19,
+14
+],
+"contrast": 8.29,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+}
+],
+"mobile": [
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+25,
+25
+],
+"contrast": 16.04,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Весняна колекція",
+"where": "nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+45,
+92,
+94
+],
+"contrast": 6.7,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон, кераміка й світло, яке не сліпить.",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+76,
+58,
+37
+],
+"contrast": 9.69,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дивитися каталог",
+"where": "nav > btn.btn-primary",
+"layer": "backdrop (no glass)",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > btn.btn-secondary",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+29,
+32,
+17
+],
+"contrast": 14.83,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний стан · glass-strong, blur 20",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+82,
+100,
+44
+],
+"contrast": 5.84,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 1.18,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+28,
+29
+],
+"contrast": 15.61,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "після прокрутки · текст і плитки розмиті",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+96,
+42
+],
+"contrast": 6.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > tip.glass-strong",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+16,
+23,
+23
+],
+"contrast": 16.25,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo-word",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+18,
+41,
+41
+],
+"contrast": 13.67,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Огляд",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+18,
+40,
+40
+],
+"contrast": 6.84,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+18,
+38,
+38
+],
+"contrast": 6.99,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+63,
+63
+],
+"contrast": 9.9,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+31,
+47,
+46
+],
+"contrast": 12.49,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+74,
+70,
+60
+],
+"contrast": 8.42,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+17,
+32,
+32
+],
+"contrast": 7.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+61,
+57,
+48
+],
+"contrast": 10.29,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Ваше",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+16,
+30,
+29
+],
+"contrast": 7.59,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+16,
+29,
+28
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+57,
+55,
+47
+],
+"contrast": 10.67,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кошик",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+27,
+26
+],
+"contrast": 7.8,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Архів замовлень",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+15,
+25,
+23
+],
+"contrast": 3.59,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Налаштування",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+19,
+24,
+16
+],
+"contrast": 7.98,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+18,
+22,
+16
+],
+"contrast": 8.1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+19,
+15
+],
+"contrast": 8.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Початок роботи",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+22,
+28,
+16
+],
+"contrast": 15.56,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Як замовити",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+24,
+30,
+17
+],
+"contrast": 7.54,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > row.current",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+56,
+64,
+46
+],
+"contrast": 9.68,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Повернення",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+25,
+32,
+17
+],
+"contrast": 7.4,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Догляд за речами",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+27,
+36,
+17
+],
+"contrast": 14.38,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+19,
+24,
+16
+],
+"contrast": 7.98,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+24,
+31,
+16
+],
+"contrast": 7.49,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дерево (готується)",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+35,
+45,
+18
+],
+"contrast": 2.89,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Акаунт",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+22,
+15
+],
+"contrast": 16.41,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Партнерам",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+22,
+28,
+16
+],
+"contrast": 15.56,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+17,
+14
+],
+"contrast": 17.01,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Почати",
+"where": "side-nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+31,
+32,
+31
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+43,
+42,
+39
+],
+"contrast": 12.85,
+"need": 3,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Кераміка",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 16.61,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Льон",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 16.78,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+19
+],
+"contrast": 16.79,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+17,
+14
+],
+"contrast": 17.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "side-nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+8,
+10,
+10
+],
+"contrast": 8.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Розділи",
+"where": "side-nav > glabel",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+19
+],
+"contrast": 8.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+19
+],
+"contrast": 8.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+48,
+44
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+18,
+14
+],
+"contrast": 8.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+16,
+13
+],
+"contrast": 8.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+46,
+43
+],
+"contrast": 12.26,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+16,
+13
+],
+"contrast": 8.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Посилання хедера",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+25,
+25
+],
+"contrast": 16.04,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+26,
+26
+],
+"contrast": 7.86,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+36,
+33,
+29
+],
+"contrast": 14.34,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-focus",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+27,
+27
+],
+"contrast": 7.8,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+50,
+45
+],
+"contrast": 11.42,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+15,
+27,
+27
+],
+"contrast": 3.53,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Пункт рейки",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+23,
+23
+],
+"contrast": 16.29,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Рядок панелі",
+"where": "content > lab",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+18,
+24,
+16
+],
+"contrast": 16.15,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+22,
+28,
+16
+],
+"contrast": 7.7,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+42,
+50,
+31
+],
+"contrast": 11.94,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+24,
+31,
+16
+],
+"contrast": 7.49,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+60,
+69,
+47
+],
+"contrast": 9.02,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+25,
+32,
+17
+],
+"contrast": 3.35,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "surface-glass",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+19,
+45,
+46
+],
+"contrast": 13.03,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "58 %, blur 32, saturate 1.5 · панелі",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+19,
+46,
+46
+],
+"contrast": 6.38,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-glass-strong",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+26,
+22,
+16
+],
+"contrast": 16.12,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "82 %, blur 20 · хедер, рейка, шухляда",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+30,
+25,
+16
+],
+"contrast": 7.74,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук",
+"where": "content > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+8,
+10,
+10
+],
+"contrast": 8.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-control",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+20,
+20
+],
+"contrast": 16.67,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "30 % чорного, blur 12",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+18,
+18
+],
+"contrast": 8.36,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > row.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+38,
+34,
+29
+],
+"contrast": 14.14,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-hover",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+22,
+19,
+15
+],
+"contrast": 16.57,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "6 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+19,
+19,
+14
+],
+"contrast": 8.25,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > row.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+46,
+43
+],
+"contrast": 12.26,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-active",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+21,
+14
+],
+"contrast": 16.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+17,
+14
+],
+"contrast": 8.4,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+}
+]
+},
+"flat amber rgb(124,92,55)": {
+"desktop": [
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "nav > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+62,
+55,
+46
+],
+"contrast": 10.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Про нас",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+11,
+11,
+10
+],
+"contrast": 8.72,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "⌘K",
+"where": "nav > kbd",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+41,
+41,
+40
+],
+"contrast": 6.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "nav > badge-dot",
+"layer": "surface-control",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+255,
+138,
+106
+],
+"contrast": 7.64,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "ОК",
+"where": "nav > avatar",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+34,
+38,
+36
+],
+"contrast": 13.71,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Весняна колекція",
+"where": "nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон, кераміка й світло, яке не сліпить.",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дивитися каталог",
+"where": "nav > btn.btn-primary",
+"layer": "backdrop (no glass)",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > btn.btn-secondary",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+87,
+64,
+38
+],
+"contrast": 8.67,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний стан · glass-strong, blur 20",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "42 речі",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+98,
+73,
+43
+],
+"contrast": 7.5,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Світло",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+65,
+79,
+35
+],
+"contrast": 7.94,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "9 речей",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+82,
+100,
+44
+],
+"contrast": 5.84,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+19,
+29,
+27
+],
+"contrast": 15.42,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "nav > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+51,
+56,
+53
+],
+"contrast": 10.69,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+33,
+28,
+19
+],
+"contrast": 7.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Про нас",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "після прокрутки · текст і плитки розмиті",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > tip.glass-strong",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+29,
+25,
+20
+],
+"contrast": 15.64,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo-word",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Огляд",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+61,
+37
+],
+"contrast": 9.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+99,
+84,
+64
+],
+"contrast": 6.54,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Ваше",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кошик",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Архів замовлень",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 2.49,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Налаштування",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Початок роботи",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Як замовити",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > row.current",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Повернення",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Догляд за речами",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дерево (готується)",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 2.49,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Акаунт",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Партнерам",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Панель із розділами: заголовки груп відк",
+"where": "side-nav > muted",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+16,
+17,
+13
+],
+"contrast": 16.96,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Почати",
+"where": "side-nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+31,
+33,
+31
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+54,
+41,
+26
+],
+"contrast": 12.62,
+"need": 3,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Кераміка",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 16.61,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Льон",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+19,
+19
+],
+"contrast": 16.74,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+19,
+19
+],
+"contrast": 16.74,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+17,
+13
+],
+"contrast": 16.94,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "side-nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+9,
+10,
+9
+],
+"contrast": 8.78,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Розділи",
+"where": "side-nav > glabel",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+15
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "фокус",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "недоступний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Посилання хедера",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+47,
+40,
+31
+],
+"contrast": 13.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-focus",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+62,
+55,
+46
+],
+"contrast": 10.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 3.41,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Пункт рейки",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Рядок панелі",
+"where": "content > lab",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+66,
+48,
+24
+],
+"contrast": 11.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+66,
+48,
+24
+],
+"contrast": 5.58,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+77,
+60,
+37
+],
+"contrast": 9.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+66,
+48,
+24
+],
+"contrast": 5.58,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+89,
+74,
+53
+],
+"contrast": 7.65,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+66,
+48,
+24
+],
+"contrast": 2.53,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "surface-glass",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "58 %, blur 32, saturate 1.5 · панелі",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-glass-strong",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "82 %, blur 20 · хедер, рейка, шухляда",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук",
+"where": "content > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+11,
+11,
+10
+],
+"contrast": 8.72,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-control",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "30 % чорного, blur 12",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > row.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+47,
+40,
+31
+],
+"contrast": 13.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-hover",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "6 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > row.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+62,
+55,
+46
+],
+"contrast": 10.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-active",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+}
+],
+"mobile": [
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Весняна колекція",
+"where": "nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон, кераміка й світло, яке не сліпить.",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дивитися каталог",
+"where": "nav > btn.btn-primary",
+"layer": "backdrop (no glass)",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > btn.btn-secondary",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+87,
+64,
+38
+],
+"contrast": 8.67,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний стан · glass-strong, blur 20",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 1.18,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+19,
+29,
+27
+],
+"contrast": 15.42,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "після прокрутки · текст і плитки розмиті",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > tip.glass-strong",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+32,
+28,
+21
+],
+"contrast": 15.18,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo-word",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Огляд",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+61,
+37
+],
+"contrast": 9.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+99,
+84,
+64
+],
+"contrast": 6.54,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Ваше",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кошик",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Архів замовлень",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 2.49,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Налаштування",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+66,
+48,
+24
+],
+"contrast": 5.58,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Початок роботи",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Як замовити",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > row.current",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Повернення",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Догляд за речами",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дерево (готується)",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 2.49,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Акаунт",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Партнерам",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+16,
+17,
+13
+],
+"contrast": 16.96,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Почати",
+"where": "side-nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+31,
+32,
+31
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+54,
+41,
+26
+],
+"contrast": 12.62,
+"need": 3,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Кераміка",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 16.61,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Льон",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+19,
+19
+],
+"contrast": 16.74,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+19,
+19
+],
+"contrast": 16.74,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+17,
+13
+],
+"contrast": 16.94,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "side-nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+9,
+10,
+9
+],
+"contrast": 8.78,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Розділи",
+"where": "side-nav > glabel",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+15
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Посилання хедера",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+47,
+40,
+31
+],
+"contrast": 13.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-focus",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+62,
+55,
+46
+],
+"contrast": 10.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 3.41,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Пункт рейки",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Рядок панелі",
+"where": "content > lab",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+66,
+48,
+24
+],
+"contrast": 11.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+61,
+37
+],
+"contrast": 9.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+90,
+74,
+53
+],
+"contrast": 7.62,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 2.49,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "surface-glass",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 11.11,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "58 %, blur 32, saturate 1.5 · панелі",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+67,
+49,
+24
+],
+"contrast": 5.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-glass-strong",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "82 %, blur 20 · хедер, рейка, шухляда",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук",
+"where": "content > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+11,
+11,
+10
+],
+"contrast": 8.72,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-control",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "30 % чорного, blur 12",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > row.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+47,
+40,
+31
+],
+"contrast": 13.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-hover",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "6 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > row.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+62,
+55,
+46
+],
+"contrast": 10.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-active",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 15.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+35,
+27,
+17
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+}
+]
+},
+"flat teal rgb(46,94,96)": {
+"desktop": [
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "nav > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+57,
+57
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Про нас",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+9,
+11,
+11
+],
+"contrast": 8.74,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "⌘K",
+"where": "nav > kbd",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+39,
+41,
+41
+],
+"contrast": 6.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "nav > badge-dot",
+"layer": "surface-control",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+255,
+138,
+106
+],
+"contrast": 7.64,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "ОК",
+"where": "nav > avatar",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+34,
+38,
+36
+],
+"contrast": 13.71,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Весняна колекція",
+"where": "nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон, кераміка й світло, яке не сліпить.",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дивитися каталог",
+"where": "nav > btn.btn-primary",
+"layer": "backdrop (no glass)",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > btn.btn-secondary",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+32,
+66,
+67
+],
+"contrast": 9.78,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний стан · glass-strong, blur 20",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "42 речі",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+98,
+73,
+43
+],
+"contrast": 7.5,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Світло",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+65,
+79,
+35
+],
+"contrast": 7.94,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "9 речей",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+82,
+100,
+44
+],
+"contrast": 5.84,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+30
+],
+"contrast": 15.47,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "nav > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+57,
+57
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+29,
+28,
+21
+],
+"contrast": 7.57,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+32,
+28,
+19
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Про нас",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+32,
+28,
+19
+],
+"contrast": 7.52,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "після прокрутки · текст і плитки розмиті",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > tip.glass-strong",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+26,
+26
+],
+"contrast": 15.84,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo-word",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Огляд",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+34,
+64,
+64
+],
+"contrast": 10.02,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+60,
+88,
+88
+],
+"contrast": 6.89,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Ваше",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кошик",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Архів замовлень",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 2.65,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Налаштування",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Початок роботи",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Як замовити",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > row.current",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Повернення",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Догляд за речами",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дерево (готується)",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 2.65,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Акаунт",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Партнерам",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Панель із розділами: заголовки груп відк",
+"where": "side-nav > muted",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+17,
+15
+],
+"contrast": 17,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Почати",
+"where": "side-nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+31,
+33,
+31
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+37,
+43,
+44
+],
+"contrast": 12.87,
+"need": 3,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Кераміка",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+21,
+19,
+15
+],
+"contrast": 16.6,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Льон",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 16.78,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 16.78,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+18,
+15
+],
+"contrast": 16.9,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "side-nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+8,
+10,
+10
+],
+"contrast": 8.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Розділи",
+"where": "side-nav > glabel",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 8.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+19,
+19
+],
+"contrast": 8.29,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+48,
+45
+],
+"contrast": 11.81,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+15
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 8.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+42,
+48,
+49
+],
+"contrast": 12.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 8.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "фокус",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "недоступний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Посилання хедера",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+29,
+42,
+42
+],
+"contrast": 13.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-focus",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+57,
+57
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 3.47,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Пункт рейки",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Рядок панелі",
+"where": "content > lab",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+52,
+52
+],
+"contrast": 11.97,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+52,
+52
+],
+"contrast": 5.92,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+34,
+64,
+64
+],
+"contrast": 10.02,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+52,
+52
+],
+"contrast": 5.92,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+77
+],
+"contrast": 8.17,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+20,
+52,
+52
+],
+"contrast": 2.68,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "surface-glass",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "58 %, blur 32, saturate 1.5 · панелі",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-glass-strong",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "82 %, blur 20 · хедер, рейка, шухляда",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук",
+"where": "content > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+9,
+11,
+11
+],
+"contrast": 8.74,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-control",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "30 % чорного, blur 12",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > row.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+29,
+42,
+42
+],
+"contrast": 13.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-hover",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "6 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > row.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+57,
+57
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-active",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+}
+],
+"mobile": [
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Весняна колекція",
+"where": "nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон, кераміка й світло, яке не сліпить.",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дивитися каталог",
+"where": "nav > btn.btn-primary",
+"layer": "backdrop (no glass)",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > btn.btn-secondary",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+32,
+66,
+67
+],
+"contrast": 9.78,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний стан · glass-strong, blur 20",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 1.18,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+30
+],
+"contrast": 15.47,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "після прокрутки · текст і плитки розмиті",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > tip.glass-strong",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+18,
+28,
+28
+],
+"contrast": 15.55,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo-word",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Огляд",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+34,
+64,
+64
+],
+"contrast": 10.02,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+60,
+88,
+88
+],
+"contrast": 6.89,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Ваше",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кошик",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Архів замовлень",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 2.65,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Налаштування",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+52,
+52
+],
+"contrast": 5.92,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Початок роботи",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Як замовити",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > row.current",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Повернення",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Догляд за речами",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дерево (готується)",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 2.65,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Акаунт",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Партнерам",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+17,
+15
+],
+"contrast": 17,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Почати",
+"where": "side-nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+31,
+33,
+31
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+37,
+43,
+44
+],
+"contrast": 12.87,
+"need": 3,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Кераміка",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+21,
+19,
+15
+],
+"contrast": 16.6,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Льон",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 16.78,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 16.78,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+14,
+18,
+15
+],
+"contrast": 16.9,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "side-nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+8,
+10,
+10
+],
+"contrast": 8.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Розділи",
+"where": "side-nav > glabel",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 8.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+19,
+19
+],
+"contrast": 8.29,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+48,
+45
+],
+"contrast": 11.81,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+14
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+21,
+19,
+15
+],
+"contrast": 8.22,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 8.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+42,
+48,
+49
+],
+"contrast": 12.01,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+13,
+19,
+20
+],
+"contrast": 8.3,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Посилання хедера",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+29,
+42,
+42
+],
+"contrast": 13.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-focus",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+57,
+57
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 3.47,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Пункт рейки",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Рядок панелі",
+"where": "content > lab",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+52,
+52
+],
+"contrast": 11.97,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+34,
+64,
+64
+],
+"contrast": 10.02,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+49,
+77,
+78
+],
+"contrast": 8.16,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 2.65,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "surface-glass",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 11.82,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "58 %, blur 32, saturate 1.5 · панелі",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+20,
+53,
+53
+],
+"contrast": 5.85,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-glass-strong",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "82 %, blur 20 · хедер, рейка, шухляда",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук",
+"where": "content > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+9,
+11,
+11
+],
+"contrast": 8.74,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-control",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "30 % чорного, blur 12",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > row.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+29,
+42,
+42
+],
+"contrast": 13.27,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-hover",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "6 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > row.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+44,
+57,
+57
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-active",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 15.48,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+15,
+29,
+29
+],
+"contrast": 7.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+}
+]
+},
+"light content rgb(241,243,238)": {
+"desktop": [
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "nav > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+79,
+78
+],
+"contrast": 7.36,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Про нас",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+15,
+15
+],
+"contrast": 8.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "⌘K",
+"where": "nav > kbd",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+43,
+44,
+44
+],
+"contrast": 6.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "nav > badge-dot",
+"layer": "surface-control",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+255,
+138,
+106
+],
+"contrast": 7.64,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "ОК",
+"where": "nav > avatar",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+34,
+38,
+36
+],
+"contrast": 13.71,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Весняна колекція",
+"where": "nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон, кераміка й світло, яке не сліпить.",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дивитися каталог",
+"where": "nav > btn.btn-primary",
+"layer": "backdrop (no glass)",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > btn.btn-secondary",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+168,
+170,
+166
+],
+"contrast": 2.1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний стан · glass-strong, blur 20",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "42 речі",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+98,
+73,
+43
+],
+"contrast": 7.5,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+124,
+92,
+55
+],
+"contrast": 5.46,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Світло",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+65,
+79,
+35
+],
+"contrast": 7.94,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "9 речей",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+82,
+100,
+44
+],
+"contrast": 5.84,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+31,
+40,
+39
+],
+"contrast": 13.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "nav > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+57,
+65,
+65
+],
+"contrast": 9.37,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+45,
+46,
+43
+],
+"contrast": 6.05,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+42,
+38,
+32
+],
+"contrast": 6.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Про нас",
+"where": "nav > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+42,
+38,
+31
+],
+"contrast": 6.66,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "після прокрутки · текст і плитки розмиті",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > tip.glass-strong",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+48,
+49,
+48
+],
+"contrast": 11.69,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo-word",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Огляд",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+118,
+121,
+117
+],
+"contrast": 3.95,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+135,
+138,
+134
+],
+"contrast": 3.13,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Ваше",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кошик",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Архів замовлень",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 1.01,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Налаштування",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Початок роботи",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Як замовити",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > row.current",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Повернення",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Догляд за речами",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дерево (готується)",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 1.01,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Акаунт",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Партнерам",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Панель із розділами: заголовки груп відк",
+"where": "side-nav > muted",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+19,
+20,
+18
+],
+"contrast": 16.54,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Почати",
+"where": "side-nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+31,
+33,
+31
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+103,
+104,
+102
+],
+"contrast": 5.01,
+"need": 3,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Кераміка",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+52,
+51,
+48
+],
+"contrast": 11.31,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+23,
+22,
+18
+],
+"contrast": 16.2,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Льон",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+22,
+22
+],
+"contrast": 16.34,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+22,
+22
+],
+"contrast": 16.34,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+21,
+19
+],
+"contrast": 16.39,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "side-nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+10,
+11,
+11
+],
+"contrast": 8.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Розділи",
+"where": "side-nav > glabel",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+30,
+31,
+30
+],
+"contrast": 7.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+29,
+31,
+30
+],
+"contrast": 7.34,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+52,
+50
+],
+"contrast": 11.13,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+22,
+19,
+15
+],
+"contrast": 8.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+23,
+21,
+18
+],
+"contrast": 8.07,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+30,
+31,
+30
+],
+"contrast": 7.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+57,
+58,
+58
+],
+"contrast": 10.21,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+30,
+31,
+30
+],
+"contrast": 7.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "фокус",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "недоступний",
+"where": "content > lab",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Посилання хедера",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+64,
+66,
+65
+],
+"contrast": 9.06,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-focus",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+79,
+78
+],
+"contrast": 7.36,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 2.41,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Пункт рейки",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+53
+],
+"contrast": 10.74,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Рядок панелі",
+"where": "content > lab",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+108,
+112,
+108
+],
+"contrast": 4.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+108,
+112,
+108
+],
+"contrast": 2.23,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+117,
+120,
+116
+],
+"contrast": 4,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+108,
+112,
+108
+],
+"contrast": 2.23,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+126,
+129,
+126
+],
+"contrast": 3.53,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+108,
+112,
+108
+],
+"contrast": 1.01,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "surface-glass",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "58 %, blur 32, saturate 1.5 · панелі",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-glass-strong",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "82 %, blur 20 · хедер, рейка, шухляда",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук",
+"where": "content > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+15,
+15
+],
+"contrast": 8.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-control",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "30 % чорного, blur 12",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > row.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+64,
+66,
+65
+],
+"contrast": 9.06,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-hover",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "6 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > row.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+79,
+78
+],
+"contrast": 7.36,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-active",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+}
+],
+"mobile": [
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Весняна колекція",
+"where": "nav > eyebrow",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 3,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон, кераміка й світло, яке не сліпить.",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дивитися каталог",
+"where": "nav > btn.btn-primary",
+"layer": "backdrop (no glass)",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "nav > btn.btn-secondary",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+168,
+170,
+166
+],
+"contrast": 2.1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "звичайний стан · glass-strong, blur 20",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 1.18,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+46,
+94,
+96
+],
+"contrast": 6.51,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+31,
+40,
+40
+],
+"contrast": 13.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Почати",
+"where": "nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "після прокрутки · текст і плитки розмиті",
+"where": "nav > state-tag",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+241,
+243,
+238
+],
+"contrast": 1,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > tip.glass-strong",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo-word",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Огляд",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+118,
+121,
+117
+],
+"contrast": 3.95,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+135,
+138,
+134
+],
+"contrast": 3.13,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "3",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Ваше",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кошик",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Архів замовлень",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 1.01,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Налаштування",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Довідка",
+"where": "side-nav > glabel",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+108,
+111,
+107
+],
+"contrast": 2.26,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Початок роботи",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+109,
+113,
+109
+],
+"contrast": 4.44,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Як замовити",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Доставка й оплата",
+"where": "side-nav > row.current",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Повернення",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Догляд за речами",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Льон",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Кераміка",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Дерево (готується)",
+"where": "side-nav > row",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 1.01,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Акаунт",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Партнерам",
+"where": "side-nav > acc-head",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+19,
+20,
+18
+],
+"contrast": 16.54,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Почати",
+"where": "side-nav > btn.btn-primary",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+31,
+33,
+31
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Речі, з якими дім стає тихішим",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+103,
+104,
+102
+],
+"contrast": 5.01,
+"need": 3,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Кераміка",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+52,
+51,
+48
+],
+"contrast": 11.31,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "18 речей",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+23,
+22,
+18
+],
+"contrast": 16.2,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "Льон",
+"where": "side-nav > ",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+22,
+22
+],
+"contrast": 16.34,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "42 речі",
+"where": "side-nav > sm",
+"layer": "backdrop (no glass)",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+17,
+22,
+22
+],
+"contrast": 16.34,
+"need": 4.5,
+"disabled": false,
+"occluded": true
+},
+{
+"text": "В",
+"where": "side-nav > logo-tile",
+"layer": "surface-glass-strong",
+"color": [
+21,
+27,
+5,
+255
+],
+"lightestBg": [
+202,
+238,
+83
+],
+"contrast": 13.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Верес",
+"where": "side-nav > logo",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+20,
+21,
+19
+],
+"contrast": 16.39,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук у каталозі",
+"where": "side-nav > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+10,
+11,
+11
+],
+"contrast": 8.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Розділи",
+"where": "side-nav > glabel",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+30,
+31,
+30
+],
+"contrast": 7.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Головна",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+29,
+31,
+30
+],
+"contrast": 7.34,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Каталог",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+52,
+50
+],
+"contrast": 11.13,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Колекції",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+22,
+19,
+15
+],
+"contrast": 8.2,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+50,
+48,
+44
+],
+"contrast": 11.79,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+23,
+21,
+18
+],
+"contrast": 8.07,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Збережене",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+30,
+31,
+30
+],
+"contrast": 7.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "4",
+"where": "side-nav > count",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+57,
+58,
+58
+],
+"contrast": 10.21,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Допомога",
+"where": "side-nav > lbl",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+30,
+31,
+30
+],
+"contrast": 7.32,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Посилання хедера",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+64,
+66,
+65
+],
+"contrast": 9.06,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.is-focus",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+79,
+78
+],
+"contrast": 7.36,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > hlink",
+"layer": "surface-glass-strong",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 2.41,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "Пункт рейки",
+"where": "content > lab",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+54,
+53
+],
+"contrast": 10.86,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Рядок панелі",
+"where": "content > lab",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+108,
+111,
+107
+],
+"contrast": 4.56,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+118,
+121,
+117
+],
+"contrast": 3.95,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+127,
+131,
+127
+],
+"contrast": 3.45,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Журнал",
+"where": "content > lbl",
+"layer": "surface-glass",
+"color": [
+108,
+113,
+107,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 1.01,
+"need": 4.5,
+"disabled": true,
+"occluded": false
+},
+{
+"text": "surface-glass",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 4.43,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "58 %, blur 32, saturate 1.5 · панелі",
+"where": "content > ",
+"layer": "surface-glass",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+110,
+113,
+109
+],
+"contrast": 2.19,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-glass-strong",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "82 %, blur 20 · хедер, рейка, шухляда",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "Пошук",
+"where": "content > ",
+"layer": "surface-control",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+14,
+15,
+15
+],
+"contrast": 8.5,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-control",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "30 % чорного, blur 12",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "наведення",
+"where": "content > row.is-hover",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+64,
+66,
+65
+],
+"contrast": 9.06,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-hover",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "6 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "поточний",
+"where": "content > row.current",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+78,
+79,
+78
+],
+"contrast": 7.36,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "surface-active",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+241,
+243,
+238,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 10.73,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+},
+{
+"text": "12 % білого",
+"where": "content > ",
+"layer": "surface-glass-strong",
+"color": [
+169,
+174,
+167,
+255
+],
+"lightestBg": [
+53,
+55,
+54
+],
+"contrast": 5.31,
+"need": 4.5,
+"disabled": false,
+"occluded": false
+}
+]
+}
+}

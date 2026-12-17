@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nav-gallery / glass-dark</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400..600&display=swap">
+<style>
+/* Values mirror tokens.json (tools/tokens/tokens-to-css.mjs names). Nothing outside them. */
+:root{
+  --color-bg:oklch(0.156 0.004 164.5);--color-surface:oklch(0.214 0.005 173.9);--color-surface-alt:oklch(0.264 0.007 164.4);
+  --color-surface-glass:rgba(16, 19, 18, 0.58);--color-surface-glass-strong:rgba(12, 14, 13, 0.82);
+  --color-surface-control:rgba(0, 0, 0, 0.3);--color-surface-hover:rgba(255, 255, 255, 0.06);--color-surface-active:rgba(255, 255, 255, 0.12);
+  --color-scrim:rgba(5, 6, 6, 0.56);
+  --color-text:oklch(0.961 0.007 124.4);--color-text-muted:oklch(0.745 0.011 136.6);--color-text-disabled:oklch(0.542 0.011 140.5);
+  --color-border:rgba(255, 255, 255, 0.08);--color-border-glass:rgba(255, 255, 255, 0.1);--color-border-strong:rgba(255, 255, 255, 0.16);
+  --color-highlight-glass:rgba(255, 255, 255, 0.14);
+  --color-accent:oklch(0.895 0.182 121.4);--color-accent-hover:oklch(0.921 0.150 120.6);--color-on-accent:oklch(0.210 0.040 122.3);
+  --color-focus:oklch(0.895 0.182 121.4);--color-danger:oklch(0.755 0.149 36.2);--color-success:oklch(0.804 0.120 155.8);
+  --color-backdrop-teal:rgb(46, 94, 96);--color-backdrop-amber:rgb(124, 92, 55);--color-backdrop-moss:rgb(82, 100, 44);
+  --font-body:'Onest', sans-serif;
+  --text-2xs:11px;--text-xs:12px;--text-sm:14px;--text-base:16px;--text-lg:20px;--text-xl:28px;--text-2xl:40px;--text-3xl:56px;
+  --leading-2xs:1.3;--leading-xs:1.35;--leading-sm:1.45;--leading-base:1.5;--leading-lg:1.4;--leading-xl:1.2;--leading-2xl:1.1;--leading-3xl:1.04;
+  --w-regular:400;--w-medium:500;--w-semibold:600;
+  --tracking-display:-0.02em;--tracking-caps:0.08em;
+  --s-4:4px;--s-8:8px;--s-12:12px;--s-16:16px;--s-20:20px;--s-24:24px;--s-32:32px;--s-40:40px;--s-48:48px;--s-64:64px;--s-96:96px;
+  --radius-sm:8px;--radius-md:12px;--radius-lg:16px;--radius-xl:24px;--radius-full:9999px;
+  --shadow-glass:rgba(0, 0, 0, 0.32) 0px 12px 32px 0px, rgba(255, 255, 255, 0.14) 0px 1px 0px 0px inset;
+  --shadow-control:rgba(255, 255, 255, 0.06) 0px 1px 0px 0px inset;
+  --blur-control:12px;--blur-bar:20px;--blur-panel:32px;
+  --backdrop:radial-gradient(60% 70% at 18% 20%, rgb(46, 94, 96) 0%, rgba(46, 94, 96, 0) 70%),radial-gradient(50% 60% at 82% 30%, rgb(124, 92, 55) 0%, rgba(124, 92, 55, 0) 70%),radial-gradient(55% 65% at 60% 95%, rgb(82, 100, 44) 0%, rgba(82, 100, 44, 0) 70%);
+  --duration-hover:150ms;--duration-press:100ms;--duration-label-fade:160ms;--duration-collapse:240ms;--duration-header:240ms;--duration-drawer-in:280ms;--duration-drawer-out:200ms;
+  --ease-out:cubic-bezier(0.2, 0, 0, 1);--ease-standard:cubic-bezier(0.4, 0, 0.2, 1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--color-bg)}
+body{font-family:var(--font-body);font-size:var(--text-base);line-height:var(--leading-base);font-weight:var(--w-regular);color:var(--color-text);background:var(--color-bg);-webkit-font-smoothing:antialiased}
+button,input{font:inherit;color:inherit;background:transparent;border:0}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.ic{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ic-sm{width:16px;height:16px}
+:focus{outline:0}
+:focus-visible,.is-focus{outline:2px solid var(--color-focus);outline-offset:2px}
+
+.page{max-width:1200px;margin:0 auto;padding:var(--s-48) 0 var(--s-96);display:flex;flex-direction:column;gap:var(--s-64)}
+.head-note{display:flex;flex-direction:column;gap:var(--s-8);max-width:760px}
+.eyebrow{font-size:var(--text-2xs);line-height:var(--leading-2xs);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--color-text-muted);font-weight:var(--w-medium)}
+h1,h2,h3{font-weight:var(--w-medium);letter-spacing:var(--tracking-display)}
+.h-title{font-size:var(--text-2xl);line-height:var(--leading-2xl)}
+.h-sec{font-size:var(--text-xl);line-height:var(--leading-xl)}
+.h-sub{font-size:var(--text-lg);line-height:var(--leading-lg)}
+.muted{color:var(--color-text-muted)}
+.sm{font-size:var(--text-sm);line-height:var(--leading-sm)}
+.xs{font-size:var(--text-xs);line-height:var(--leading-xs)}
+.sec-head{display:flex;flex-direction:column;gap:var(--s-8);margin-bottom:var(--s-24)}
+
+/* Backdrop: the glass needs something behind it */
+.stage{position:relative;overflow:hidden;border-radius:var(--radius-xl);background-color:var(--color-bg);background-image:var(--backdrop);isolation:isolate}
+
+
+/* Glass layers */
+.glass{background-color:var(--color-surface-glass);-webkit-backdrop-filter:blur(var(--blur-panel)) saturate(1.5);backdrop-filter:blur(var(--blur-panel)) saturate(1.5);border:1px solid var(--color-border-glass);box-shadow:var(--shadow-glass)}
+.glass-strong{background-color:var(--color-surface-glass-strong);-webkit-backdrop-filter:blur(var(--blur-bar)) saturate(1.5);backdrop-filter:blur(var(--blur-bar)) saturate(1.5);border:1px solid var(--color-border-glass);box-shadow:var(--shadow-glass)}
+.control{background-color:var(--color-surface-control);-webkit-backdrop-filter:blur(var(--blur-control));backdrop-filter:blur(var(--blur-control));border:1px solid var(--color-border);box-shadow:var(--shadow-control)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-8);height:40px;padding:0 var(--s-16);border-radius:var(--radius-full);font-size:var(--text-sm);line-height:var(--leading-sm);font-weight:var(--w-medium);white-space:nowrap;cursor:pointer;border:1px solid transparent;
+  transition:background-color var(--duration-hover) var(--ease-out),color var(--duration-hover) var(--ease-out),border-color var(--duration-hover) var(--ease-out),transform var(--duration-press) var(--ease-out)}
+.btn-primary{background-color:var(--color-accent);color:var(--color-on-accent)}
+.btn-primary:hover,.btn-primary.is-hover{background-color:var(--color-accent-hover)}
+.btn-secondary{background-color:var(--color-surface-control);border-color:var(--color-border-strong);color:var(--color-text);box-shadow:var(--shadow-control)}
+.btn-secondary:hover,.btn-secondary.is-hover{background-color:var(--color-surface-active)}
+.btn-ghost{color:var(--color-text-muted)}
+.btn-ghost:hover,.btn-ghost.is-hover{background-color:var(--color-surface-hover);color:var(--color-text)}
+.btn:active,.btn.is-active{transform:scale(0.97)}
+.btn[disabled],.btn[aria-disabled="true"]{background-color:var(--color-surface-hover);border-color:transparent;color:var(--color-text-disabled);cursor:not-allowed;transform:none;box-shadow:none}
+.btn-ghost[disabled]{background-color:transparent}
+.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:var(--radius-full);color:var(--color-text);cursor:pointer;
+  transition:background-color var(--duration-hover) var(--ease-out),transform var(--duration-press) var(--ease-out)}
+.icon-btn.control:hover,.icon-btn.control.is-hover{background-color:var(--color-surface-active)}
+.icon-btn:active{transform:scale(0.95)}
+.badge-dot{position:absolute;top:var(--s-4);right:var(--s-4);min-width:16px;height:16px;padding:0 var(--s-4);border-radius:var(--radius-full);background-color:var(--color-danger);color:var(--color-on-accent);font-size:var(--text-2xs);line-height:16px;font-weight:var(--w-semibold);text-align:center}
+.avatar{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:var(--radius-full);background-color:var(--color-surface-alt);border:1px solid var(--color-border-strong);font-size:var(--text-sm);line-height:var(--leading-sm);font-weight:var(--w-medium)}
+
+/* Logo */
+.logo{display:inline-flex;align-items:center;gap:var(--s-12);font-size:var(--text-lg);line-height:var(--leading-lg);font-weight:var(--w-semibold);letter-spacing:var(--tracking-display);white-space:nowrap}
+.logo-tile{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:none;border-radius:var(--radius-sm);background-color:var(--color-accent);color:var(--color-on-accent);font-size:var(--text-base);line-height:var(--leading-base);font-weight:var(--w-semibold)}
+
+/* Header */
+.hdr{position:absolute;left:var(--s-24);right:var(--s-24);top:var(--s-16);display:flex;align-items:center;gap:var(--s-24);height:72px;padding:0 var(--s-16) 0 var(--s-20);border-radius:var(--radius-xl);
+  transition:height var(--duration-header) var(--ease-out),left var(--duration-header) var(--ease-out),right var(--duration-header) var(--ease-out),top var(--duration-header) var(--ease-out),border-radius var(--duration-header) var(--ease-out)}
+.hdr-links{flex:1;display:flex;align-items:center;gap:var(--s-4)}
+.hlink{position:relative;display:inline-flex;align-items:center;gap:var(--s-8);height:36px;padding:0 var(--s-12);border-radius:var(--radius-full);font-size:var(--text-sm);line-height:var(--leading-sm);font-weight:var(--w-medium);color:var(--color-text-muted);white-space:nowrap;
+  transition:background-color var(--duration-hover) var(--ease-out),color var(--duration-hover) var(--ease-out)}
+.hlink:hover,.hlink.is-hover{background-color:var(--color-surface-hover);color:var(--color-text)}
+.hlink[aria-current="page"]{background-color:var(--color-surface-active);color:var(--color-text)}
+.hlink[aria-disabled="true"]{color:var(--color-text-disabled);background-color:transparent;cursor:not-allowed}
+.cur-dot{width:6px;height:6px;flex:none;border-radius:var(--radius-full);background-color:var(--color-accent)}
+.hdr-tools{display:flex;align-items:center;gap:var(--s-12)}
+.search{display:flex;align-items:center;gap:var(--s-8);width:264px;height:40px;padding:0 var(--s-8) 0 var(--s-16);border-radius:var(--radius-full);color:var(--color-text-muted);font-size:var(--text-sm);line-height:var(--leading-sm);cursor:text;transition:background-color var(--duration-hover) var(--ease-out)}
+.search:hover{background-color:var(--color-surface-active)}
+.search span{flex:1;white-space:nowrap}
+.kbd{font-family:inherit;display:inline-flex;align-items:center;height:24px;padding:0 var(--s-8);border-radius:var(--radius-sm);background-color:var(--color-surface-active);color:var(--color-text-muted);font-size:var(--text-xs);line-height:var(--leading-xs);font-weight:var(--w-medium)}
+.hdr.is-compact{height:56px;left:calc(50% - 440px);right:calc(50% - 440px);top:var(--s-8);border-radius:var(--radius-lg);gap:var(--s-16);padding:0 var(--s-8) 0 var(--s-16)}
+.hdr.is-compact .logo{font-size:var(--text-base);line-height:var(--leading-base)}
+.hdr.is-compact .logo-tile{width:28px;height:28px;font-size:var(--text-sm)}
+.burger{display:none}
+
+/* Fake page content behind the header */
+.spacer{height:40px}
+.page-hero{position:relative;z-index:-1;padding:var(--s-96) var(--s-48) var(--s-48);display:flex;flex-direction:column;gap:var(--s-20);max-width:760px}
+.stage .eyebrow,.stage .side-content .muted{color:var(--color-text)}
+.page-hero h2{font-size:var(--text-3xl);line-height:var(--leading-3xl)}
+.page-hero p{font-size:var(--text-lg);line-height:var(--leading-lg);max-width:520px}
+.page-hero .row{display:flex;gap:var(--s-12)}
+.tiles{position:relative;z-index:-1;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-16);padding:0 var(--s-48) var(--s-48)}
+.tile{height:180px;border-radius:var(--radius-xl);padding:var(--s-20);display:flex;flex-direction:column;justify-content:space-between;background-color:var(--color-surface-alt);border:1px solid var(--color-border)}
+.tile b{font-size:var(--text-lg);line-height:var(--leading-lg);font-weight:var(--w-medium)}
+.tile.t-a{background-color:var(--color-backdrop-teal)}
+.tile.t-b{background-color:var(--color-backdrop-amber)}
+.tile.t-c{background-color:var(--color-backdrop-moss)}
+.st-header{height:480px}
+.st-scrolled{height:280px}
+.st-scrolled .scroll-under{position:absolute;z-index:-1;left:0;right:0;top:24px}
+.st-scrolled .scroll-under h2{font-size:var(--text-3xl);line-height:var(--leading-3xl);padding:var(--s-24) var(--s-48) var(--s-24) var(--s-96)}
+.st-scrolled .tiles{padding-top:0}
+.pair{display:grid;grid-template-columns:1fr;gap:var(--s-16)}
+.state-tag{position:absolute;right:var(--s-24);bottom:var(--s-16);font-size:var(--text-xs);line-height:var(--leading-xs);color:var(--color-text)}
+
+/* Side navigation */
+.st-side{display:flex;align-items:flex-start;gap:var(--s-32);padding:var(--s-24);min-height:640px}
+.rail{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:var(--s-24)}
+.capsule{display:flex;flex-direction:column;align-items:center;gap:var(--s-4);width:64px;padding:var(--s-8) 0;border-radius:var(--radius-full)}
+.ritem{position:relative;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:var(--radius-full);color:var(--color-text-muted);cursor:pointer;
+  transition:background-color var(--duration-hover) var(--ease-out),color var(--duration-hover) var(--ease-out)}
+.ritem:hover,.ritem.is-hover{background-color:var(--color-surface-hover);color:var(--color-text)}
+.ritem[aria-current="page"]{background-color:var(--color-accent);color:var(--color-on-accent)}
+.ritem[aria-disabled="true"]{color:var(--color-text-disabled);background-color:transparent;cursor:not-allowed}
+.ritem .news{position:absolute;top:var(--s-12);right:var(--s-12);width:6px;height:6px;border-radius:var(--radius-full);background-color:var(--color-danger)}
+.tip{position:absolute;left:56px;top:50%;transform:translate(-4px,-50%);opacity:0;pointer-events:none;padding:var(--s-4) var(--s-12);border-radius:var(--radius-sm);font-size:var(--text-sm);line-height:var(--leading-sm);font-weight:var(--w-medium);color:var(--color-text);white-space:nowrap;
+  transition:opacity var(--duration-hover) var(--ease-out),transform var(--duration-hover) var(--ease-out)}
+.ritem:hover .tip,.ritem:focus-visible .tip,.ritem.is-hover .tip{opacity:1;transform:translate(0,-50%)}
+
+.panel{display:flex;flex-direction:column;gap:var(--s-20);width:264px;padding:var(--s-16) var(--s-12);border-radius:var(--radius-xl);overflow:hidden;
+  transition:width var(--duration-collapse) var(--ease-out)}
+.panel-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-8);padding:0 var(--s-4)}
+.group{display:flex;flex-direction:column;gap:var(--s-4)}
+.glabel{padding:0 var(--s-12);font-size:var(--text-2xs);line-height:var(--leading-2xs);letter-spacing:var(--tracking-caps);text-transform:uppercase;color:var(--color-text-muted);font-weight:var(--w-medium);white-space:nowrap;
+  transition:opacity var(--duration-label-fade) var(--ease-standard)}
+.row{display:flex;align-items:center;gap:var(--s-12);height:40px;padding:0 var(--s-12);border-radius:var(--radius-md);font-size:var(--text-sm);line-height:var(--leading-sm);font-weight:var(--w-medium);color:var(--color-text-muted);white-space:nowrap;cursor:pointer;
+  transition:background-color var(--duration-hover) var(--ease-out),color var(--duration-hover) var(--ease-out)}
+.row .lbl{flex:1;display:inline-flex;align-items:center;gap:var(--s-8);transition:opacity var(--duration-label-fade) var(--ease-standard)}
+.row:hover,.row.is-hover{background-color:var(--color-surface-hover);color:var(--color-text)}
+.row[aria-current="page"]{background-color:var(--color-surface-active);color:var(--color-text)}
+.row[aria-disabled="true"]{color:var(--color-text-disabled);background-color:transparent;cursor:not-allowed}
+.count{min-width:20px;height:20px;padding:0 var(--s-4);border-radius:var(--radius-full);background-color:var(--color-surface-active);color:var(--color-text);font-size:var(--text-2xs);line-height:20px;font-weight:var(--w-semibold);text-align:center;transition:opacity var(--duration-label-fade) var(--ease-standard)}
+.panel-foot{display:flex;flex-direction:column;gap:var(--s-4);padding-top:var(--s-12);border-top:1px solid var(--color-border)}
+.panel.is-collapsed{width:64px}
+.panel.is-collapsed .glabel,.panel.is-collapsed .lbl,.panel.is-collapsed .count,.panel.is-collapsed .logo-word{opacity:0}
+.logo-word{transition:opacity var(--duration-label-fade) var(--ease-standard)}
+.panel.is-collapsed .panel-top{flex-direction:column;gap:var(--s-12)}
+.panel.is-collapsed .row{padding:0 var(--s-8)}
+.fill{flex:1}
+.live{height:600px}
+
+/* Sectioned side panel (docs-style) */
+.sect{width:280px;padding:var(--s-16) var(--s-12);border-radius:var(--radius-xl);display:flex;flex-direction:column;gap:var(--s-8)}
+.acc{display:flex;flex-direction:column}
+.acc-head{display:flex;align-items:center;justify-content:space-between;height:40px;padding:0 var(--s-12);border-radius:var(--radius-md);font-size:var(--text-sm);line-height:var(--leading-sm);font-weight:var(--w-semibold);color:var(--color-text);cursor:pointer;transition:background-color var(--duration-hover) var(--ease-out)}
+.acc-head:hover{background-color:var(--color-surface-hover)}
+.acc-head .ic{transition:transform var(--duration-collapse) var(--ease-out);color:var(--color-text-muted)}
+.acc.is-closed .acc-head .ic{transform:rotate(-90deg)}
+.acc-body{display:grid;grid-template-rows:1fr;transition:grid-template-rows var(--duration-collapse) var(--ease-out),opacity var(--duration-label-fade) var(--ease-standard)}
+.acc.is-closed .acc-body{grid-template-rows:0fr;opacity:0}
+.acc-body>ul{overflow:hidden;display:flex;flex-direction:column;gap:var(--s-4);margin-left:var(--s-20);padding-left:var(--s-8);border-left:1px solid var(--color-border)}
+.acc-body .row{height:32px}
+.side-content{flex:1;align-self:stretch;display:flex;flex-direction:column;gap:var(--s-16);padding:var(--s-24) 0 0}
+.side-content h3{font-size:var(--text-2xl);line-height:var(--leading-2xl)}
+.side-labels{display:flex;gap:var(--s-32);margin-top:auto}
+.side-labels .xs{width:64px}
+
+/* Mobile drawer */
+.phone{position:relative;width:390px;height:760px;border-radius:var(--radius-xl);flex:none}
+.mhdr{position:absolute;left:var(--s-12);right:var(--s-12);top:var(--s-12);height:56px;display:flex;align-items:center;gap:var(--s-12);padding:0 var(--s-8) 0 var(--s-16);border-radius:var(--radius-lg)}
+.mhdr .logo{flex:1}
+.mpage{position:absolute;z-index:-1;left:0;right:0;top:96px;padding:var(--s-24);display:flex;flex-direction:column;gap:var(--s-16)}
+.mpage h2{font-size:var(--text-2xl);line-height:var(--leading-2xl)}
+.mpage .tile{height:140px}
+.scrim{position:absolute;inset:0;border-radius:var(--radius-xl);background-color:var(--color-scrim);transition:opacity var(--duration-drawer-in) var(--ease-standard)}
+.drawer{position:absolute;left:var(--s-8);top:var(--s-8);bottom:var(--s-8);width:312px;border-radius:var(--radius-xl);padding:var(--s-16) var(--s-12);display:flex;flex-direction:column;gap:var(--s-20);
+  transition:transform var(--duration-drawer-in) var(--ease-out),opacity var(--duration-drawer-in) var(--ease-out)}
+.drawer .row{height:48px;font-size:var(--text-base);line-height:var(--leading-base)}
+.drawer .search{width:auto}
+.phone.is-closed .drawer{transform:translateX(-104%);opacity:0;transition-duration:var(--duration-drawer-out)}
+.phone.is-closed .scrim{opacity:0;pointer-events:none;transition-duration:var(--duration-drawer-out)}
+.mob-wrap{display:flex;gap:var(--s-48);align-items:flex-start}
+.mob-notes{display:flex;flex-direction:column;gap:var(--s-16);max-width:520px}
+.mob-notes li{display:flex;gap:var(--s-12)}
+.mob-notes b{font-weight:var(--w-medium);color:var(--color-text)}
+
+/* States matrix */
+.states{padding:var(--s-24);display:flex;flex-direction:column;gap:var(--s-16)}
+.srow{display:grid;grid-template-columns:160px repeat(5,1fr);align-items:center;gap:var(--s-16);padding:var(--s-16) var(--s-20);border-radius:var(--radius-xl)}
+.srow.shead{padding-top:0;padding-bottom:0}
+.srow .lab{font-size:var(--text-sm);line-height:var(--leading-sm);color:var(--color-text)}
+.srow .rcell{display:flex;align-items:center;gap:var(--s-12)}
+.srow .row{width:100%}
+
+/* System sheet */
+.sheet{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-24)}
+.card{padding:var(--s-24);border-radius:var(--radius-xl);background-color:var(--color-surface);border:1px solid var(--color-border);display:flex;flex-direction:column;gap:var(--s-16)}
+.card.wide{grid-column:1/-1}
+.btn-grid{display:grid;grid-template-columns:120px repeat(6,1fr);gap:var(--s-12);align-items:center}
+.btn-grid .lab{font-size:var(--text-xs);line-height:var(--leading-xs);color:var(--color-text-muted)}
+.type-row{display:grid;grid-template-columns:120px 1fr;align-items:baseline;gap:var(--s-16);padding:var(--s-8) 0;border-bottom:1px solid var(--color-border)}
+.type-row:last-child{border-bottom:0}
+.sw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s-12)}
+.sw{display:flex;flex-direction:column;gap:var(--s-8)}
+.sw i{display:block;height:48px;border-radius:var(--radius-md);border:1px solid var(--color-border)}
+.sw span{font-size:var(--text-xs);line-height:var(--leading-xs);color:var(--color-text-muted)}
+.sw b{font-size:var(--text-sm);line-height:var(--leading-sm);font-weight:var(--w-medium)}
+.layers{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--s-16);padding:var(--s-24)}
+.layer{height:148px;border-radius:var(--radius-lg);padding:var(--s-16);display:flex;flex-direction:column;justify-content:flex-end;gap:var(--s-4)}
+.layer .search{width:auto}
+.layer b{font-size:var(--text-sm);line-height:var(--leading-sm);font-weight:var(--w-medium)}
+.layer span{font-size:var(--text-xs);line-height:var(--leading-xs);color:var(--color-text-muted)}
+.layer.l-hover{background-color:var(--color-surface-hover)}
+.layer.l-active{background-color:var(--color-surface-active)}
+table{width:100%;border-collapse:collapse;font-size:var(--text-sm);line-height:var(--leading-sm)}
+th{font-weight:var(--w-medium);color:var(--color-text-muted);text-align:left}
+th,td{padding:var(--s-8) var(--s-12) var(--s-8) 0;border-bottom:1px solid var(--color-border);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.demo-row{display:flex;gap:var(--s-12);flex-wrap:wrap}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{transition-duration:0ms !important;animation-duration:0ms !important}
+}
+
+@media (max-width: 767px){
+  .page{padding:var(--s-24) var(--s-12) var(--s-64);gap:var(--s-48)}
+  .h-title{font-size:var(--text-xl);line-height:var(--leading-xl)}
+  .head-note{order:-2}
+  .s-mobile{order:-1}
+  .hdr .logo{flex:1}
+  .mob-wrap{flex-direction:column;gap:var(--s-24)}
+  .phone{width:100%}
+  .hdr{left:var(--s-12);right:var(--s-12);top:var(--s-12);height:56px;border-radius:var(--radius-lg);gap:var(--s-8);padding:0 var(--s-8) 0 var(--s-16)}
+  .hdr .hdr-links,.hdr .search,.hdr .avatar,.hdr .bell{display:none}
+  .hdr .burger{display:inline-flex}
+  .hdr.is-compact{left:var(--s-12);right:var(--s-12)}
+  .spacer{display:none}
+  .page-hero{padding:var(--s-96) var(--s-20) var(--s-24)}
+  .page-hero h2,.st-scrolled .scroll-under h2{font-size:var(--text-2xl);line-height:var(--leading-2xl)}
+  .st-scrolled .scroll-under h2{padding:var(--s-24) var(--s-20)}
+  .page-hero p{font-size:var(--text-base);line-height:var(--leading-base)}
+  .tiles{grid-template-columns:1fr;padding:0 var(--s-20) var(--s-24)}
+  .tiles .tile:nth-child(n+2){display:none}
+  .st-header{height:520px}
+  .st-scrolled{height:240px}
+  .st-side{flex-wrap:wrap;gap:var(--s-16);padding:var(--s-16);min-height:0}
+  .side-content{display:none}
+  .live{height:auto}
+  .panel{width:262px}
+  .sect{width:100%}
+  .srow{grid-template-columns:1fr 1fr;padding:var(--s-16)}
+  .srow.shead{display:none}
+  .srow .lab{grid-column:1/-1}
+  .sheet{grid-template-columns:minmax(0,1fr)}
+  .btn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .btn-grid .btn{width:100%}
+  .btn-grid .lab{grid-column:1/-1}
+  .btn-grid>span:empty{display:none}
+  .btn-grid .lab.col{display:none}
+  .sw-grid{grid-template-columns:1fr 1fr}
+  .layers{grid-template-columns:1fr 1fr;padding:var(--s-16)}
+  .type-row{grid-template-columns:1fr;gap:var(--s-4)}
+  .table-wrap{overflow-x:auto}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/> <path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-circle-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/> <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/> <path d="M12 17h.01"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+<symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/> <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/> <path d="M12 16v-4"/> <path d="M12 8h.01"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-layout-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/> <rect width="7" height="7" x="14" y="3" rx="1"/> <rect width="7" height="7" x="14" y="14" rx="1"/> <rect width="7" height="7" x="3" y="14" rx="1"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/> <path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12"/> <line x1="4" x2="20" y1="6" y2="6"/> <line x1="4" x2="20" y1="18" y2="18"/></symbol>
+<symbol id="i-newspaper" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/> <path d="M18 14h-8"/> <path d="M15 18h-5"/> <path d="M10 6h8v4h-8V6Z"/></symbol>
+<symbol id="i-panel-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/> <path d="M9 3v18"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/> <path d="M12 5v14"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/> <path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/> <circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-shopping-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/> <path d="M3 6h18"/> <path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/> <path d="M20 3v4"/> <path d="M22 5h-4"/> <path d="M4 17v2"/> <path d="M5 18H3"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/> <path d="m6 6 12 12"/></symbol>
+</svg>
+<main class="page">
+
+<section data-section="content" class="head-note">
+  <p class="eyebrow">nav-gallery · стиль-пропозиція</p>
+  <h1 class="h-title">Темне скло для навігації</h1>
+  <p class="muted">Один набір токенів для галереї хедерів і бічної навігації: темні скляні панелі над фото чи градієнтом, рейка, що згортається до іконок, плаваючий хедер із пошуком і лаймовий акцент лише для головної дії та поточного пункту.</p>
+</section>
+
+<!-- 1. Floating header: default and scrolled -->
+<section data-section="nav">
+  <div class="sec-head">
+    <p class="eyebrow">Хедер</p>
+    <h2 class="h-sec">Плаваючий скляний хедер</h2>
+    <p class="muted sm">Звичайний стан: смуга 72 px з відступом 16 від краю, радіус 24. Після прокрутки: 56 px, ширина 880, радіус 16, текст сторінки й плитки розмиваються під ним; перехід 240 ms по висоті, ширині й радіусу.</p>
+  </div>
+  <div class="pair">
+    <div class="stage st-header" id="stage-default">
+      <header class="hdr glass-strong" id="hdr-demo" aria-label="Головна навігація">
+        <a href="#" class="logo" data-component="logo"><span class="logo-tile" aria-hidden="true">В</span>Верес</a>
+        <nav class="hdr-links" aria-label="Розділи">
+          <a href="#" class="hlink" data-component="nav-link" aria-current="page">Каталог<span class="cur-dot" aria-hidden="true"></span></a>
+          <a href="#" class="hlink" data-component="nav-link">Колекції</a>
+          <a href="#" class="hlink" data-component="nav-link">Журнал</a>
+          <a href="#" class="hlink" data-component="nav-link">Про нас</a>
+        </nav>
+        <div class="hdr-tools">
+          <label class="search control" data-component="search-bar"><svg class="ic"><use href="#i-search"/></svg><span>Пошук у каталозі</span><kbd class="kbd">⌘K</kbd></label>
+          <button class="icon-btn control bell" aria-label="Сповіщення, 3 нові" data-component="button"><svg class="ic"><use href="#i-bell"/></svg><span class="badge-dot" aria-hidden="true">3</span></button>
+          <a href="#" class="btn btn-primary" data-component="button"><svg class="ic ic-sm"><use href="#i-plus"/></svg>Почати</a>
+          <span class="avatar" data-component="avatar" aria-label="Олена Коваль">ОК</span>
+          <button class="icon-btn control burger" aria-label="Меню" data-component="button"><svg class="ic"><use href="#i-menu"/></svg></button>
+        </div>
+      </header>
+      <div class="spacer"></div>
+      <div class="page-hero">
+        <p class="eyebrow">Весняна колекція</p>
+        <h2>Речі, з якими дім стає тихішим</h2>
+        <p>Льон, кераміка й світло, яке не сліпить. Доставка по Україні за два дні.</p>
+        <div class="row"><a href="#" class="btn btn-primary" data-component="button">Дивитися каталог<svg class="ic ic-sm"><use href="#i-arrow-right"/></svg></a><a href="#" class="btn btn-secondary" data-component="button">Колекції</a></div>
+      </div>
+      <p class="state-tag">звичайний стан · glass-strong, blur 20</p>
+    </div>
+
+    <div class="stage st-scrolled">
+      <div class="scroll-under">
+        <div class="tiles"><div class="tile t-a"><b>Льон</b><span class="sm">42 речі</span></div><div class="tile t-b"><b>Кераміка</b><span class="sm">18 речей</span></div><div class="tile t-c"><b>Світло</b><span class="sm">9 речей</span></div></div>
+      </div>
+      <header class="hdr is-compact glass-strong" aria-label="Головна навігація, компактна">
+        <a href="#" class="logo" data-component="logo"><span class="logo-tile" aria-hidden="true">В</span>Верес</a>
+        <nav class="hdr-links" aria-label="Розділи">
+          <a href="#" class="hlink" data-component="nav-link" aria-current="page">Каталог<span class="cur-dot" aria-hidden="true"></span></a>
+          <a href="#" class="hlink" data-component="nav-link">Колекції</a>
+          <a href="#" class="hlink" data-component="nav-link">Журнал</a>
+          <a href="#" class="hlink" data-component="nav-link">Про нас</a>
+        </nav>
+        <div class="hdr-tools">
+          <button class="icon-btn control" aria-label="Пошук" data-component="button"><svg class="ic"><use href="#i-search"/></svg></button>
+          <a href="#" class="btn btn-primary" data-component="button">Почати</a>
+          <button class="icon-btn control burger" aria-label="Меню" data-component="button"><svg class="ic"><use href="#i-menu"/></svg></button>
+        </div>
+      </header>
+      <p class="state-tag">після прокрутки · текст і плитки розмиті під склом</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Side navigation -->
+<section data-section="side-nav">
+  <div class="sec-head">
+    <p class="eyebrow">Бічна навігація</p>
+    <h2 class="h-sec">Рейка: згорнута й розгорнута, і панель із розділами</h2>
+    <p class="muted sm">Один компонент у двох станах: 64 і 264 px, згортання 240 ms по ширині, підписи гаснуть за 160 ms. Кнопка в куті панелі перемикає його по-справжньому.</p>
+  </div>
+  <div class="stage st-side">
+    <nav class="rail" aria-label="Рейка, згорнута">
+      <ul class="capsule glass-strong">
+        <li><a href="#" class="ritem" data-component="nav-link" aria-label="Головна"><svg class="ic"><use href="#i-house"/></svg><span class="tip glass-strong">Головна</span></a></li>
+        <li><a href="#" class="ritem" data-component="nav-link" aria-current="page" aria-label="Каталог"><svg class="ic"><use href="#i-layout-grid"/></svg></a></li>
+        <li><a href="#" class="ritem is-hover" data-component="nav-link" aria-label="Колекції"><svg class="ic"><use href="#i-layers"/></svg><span class="tip glass-strong">Колекції</span></a></li>
+        <li><a href="#" class="ritem" data-component="nav-link" aria-label="Журнал"><svg class="ic"><use href="#i-newspaper"/></svg><span class="news"></span></a></li>
+      </ul>
+      <ul class="capsule glass-strong">
+        <li><a href="#" class="ritem" data-component="nav-link" aria-label="Збережене"><svg class="ic"><use href="#i-heart"/></svg></a></li>
+        <li><a href="#" class="ritem" data-component="nav-link" aria-label="Налаштування"><svg class="ic"><use href="#i-settings"/></svg></a></li>
+        <li><button class="ritem control" data-component="button" aria-label="Ще"><svg class="ic"><use href="#i-chevron-down"/></svg></button></li>
+      </ul>
+    </nav>
+
+    <nav class="panel glass live" id="panel-live" aria-label="Рейка, розгорнута">
+      <div class="panel-top">
+        <a href="#" class="logo" data-component="logo"><span class="logo-tile" aria-hidden="true">В</span><span class="logo-word">Верес</span></a>
+        <button class="icon-btn control" id="collapse-btn" aria-label="Згорнути панель" aria-expanded="true" data-component="button"><svg class="ic"><use href="#i-panel-left"/></svg></button>
+      </div>
+      <div class="group">
+        <p class="glabel">Огляд</p>
+        <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-house"/></svg><span class="lbl">Головна</span></a>
+        <a href="#" class="row" data-component="nav-link" aria-current="page"><svg class="ic"><use href="#i-layout-grid"/></svg><span class="lbl">Каталог<span class="cur-dot" aria-hidden="true"></span></span></a>
+        <a href="#" class="row is-hover" data-component="nav-link"><svg class="ic"><use href="#i-layers"/></svg><span class="lbl">Колекції</span><span class="count">12</span></a>
+        <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg><span class="lbl">Журнал</span><span class="count">3</span></a>
+      </div>
+      <div class="group fill">
+        <p class="glabel">Ваше</p>
+        <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-heart"/></svg><span class="lbl">Збережене</span><span class="count">4</span></a>
+        <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-shopping-bag"/></svg><span class="lbl">Кошик</span></a>
+        <a href="#" class="row" data-component="nav-link" aria-disabled="true" tabindex="-1"><svg class="ic"><use href="#i-lock"/></svg><span class="lbl">Архів замовлень</span></a>
+      </div>
+      <div class="panel-foot">
+        <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-settings"/></svg><span class="lbl">Налаштування</span></a>
+        <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-circle-help"/></svg><span class="lbl">Допомога</span></a>
+      </div>
+    </nav>
+
+    <nav class="sect glass" aria-label="Панель із розділами">
+      <p class="glabel">Довідка</p>
+      <div class="acc">
+        <button class="acc-head" aria-expanded="true">Початок роботи<svg class="ic ic-sm"><use href="#i-chevron-down"/></svg></button>
+        <div class="acc-body"><ul>
+          <li><a href="#" class="row" data-component="nav-link">Як замовити</a></li>
+          <li><a href="#" class="row" data-component="nav-link" aria-current="page">Доставка й оплата<span class="cur-dot" aria-hidden="true"></span></a></li>
+          <li><a href="#" class="row" data-component="nav-link">Повернення</a></li>
+        </ul></div>
+      </div>
+      <div class="acc">
+        <button class="acc-head" aria-expanded="true">Догляд за речами<svg class="ic ic-sm"><use href="#i-chevron-down"/></svg></button>
+        <div class="acc-body"><ul>
+          <li><a href="#" class="row" data-component="nav-link">Льон</a></li>
+          <li><a href="#" class="row" data-component="nav-link">Кераміка</a></li>
+          <li><a href="#" class="row" data-component="nav-link" aria-disabled="true" tabindex="-1">Дерево (готується)</a></li>
+        </ul></div>
+      </div>
+      <div class="acc is-closed">
+        <button class="acc-head" aria-expanded="false">Акаунт<svg class="ic ic-sm"><use href="#i-chevron-down"/></svg></button>
+        <div class="acc-body"><ul>
+          <li><a href="#" class="row" data-component="nav-link">Профіль</a></li>
+          <li><a href="#" class="row" data-component="nav-link">Адреси</a></li>
+        </ul></div>
+      </div>
+      <div class="acc is-closed">
+        <button class="acc-head" aria-expanded="false">Партнерам<svg class="ic ic-sm"><use href="#i-chevron-down"/></svg></button>
+        <div class="acc-body"><ul>
+          <li><a href="#" class="row" data-component="nav-link">Опт</a></li>
+        </ul></div>
+      </div>
+    </nav>
+
+    <div class="side-content">
+      <p class="eyebrow">Довідка</p>
+      <h3>Доставка й оплата</h3>
+      <p class="muted">Панель із розділами: заголовки груп відкривають і закривають список за 240 ms, поточна сторінка — світліший рядок із лаймовою крапкою.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Mobile drawer -->
+<section data-section="side-nav" class="s-mobile">
+  <div class="sec-head">
+    <p class="eyebrow">Мобільна версія</p>
+    <h2 class="h-sec">Відкрита шухляда</h2>
+  </div>
+  <div class="mob-wrap">
+    <div class="phone stage" id="phone">
+      <header class="mhdr glass-strong" aria-label="Мобільна навігація">
+        <a href="#" class="logo" data-component="logo"><span class="logo-tile" aria-hidden="true">В</span>Верес</a>
+        <a href="#" class="btn btn-primary" data-component="button">Почати</a>
+        <button class="icon-btn control" id="drawer-btn" aria-label="Відкрити меню" aria-expanded="true" data-component="button"><svg class="ic"><use href="#i-menu"/></svg></button>
+      </header>
+      <div class="mpage">
+        <h2>Речі, з якими дім стає тихішим</h2>
+        <div class="tile t-b"><b>Кераміка</b><span class="sm">18 речей</span></div>
+        <div class="tile t-a"><b>Льон</b><span class="sm">42 речі</span></div>
+      </div>
+      <div class="scrim" id="scrim"></div>
+      <nav class="drawer glass-strong" aria-label="Меню" data-component="menu">
+        <div class="panel-top">
+          <a href="#" class="logo" data-component="logo"><span class="logo-tile" aria-hidden="true">В</span>Верес</a>
+          <button class="icon-btn control" id="drawer-close" aria-label="Закрити меню" data-component="button"><svg class="ic"><use href="#i-x"/></svg></button>
+        </div>
+        <label class="search control" data-component="search-bar"><svg class="ic"><use href="#i-search"/></svg><span>Пошук у каталозі</span></label>
+        <div class="group fill">
+          <p class="glabel">Розділи</p>
+          <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-house"/></svg><span class="lbl">Головна</span></a>
+          <a href="#" class="row" data-component="nav-link" aria-current="page"><svg class="ic"><use href="#i-layout-grid"/></svg><span class="lbl">Каталог<span class="cur-dot" aria-hidden="true"></span></span></a>
+          <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-layers"/></svg><span class="lbl">Колекції</span><span class="count">12</span></a>
+          <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg><span class="lbl">Журнал</span></a>
+        </div>
+        <div class="panel-foot">
+          <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-heart"/></svg><span class="lbl">Збережене</span><span class="count">4</span></a>
+          <a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-circle-help"/></svg><span class="lbl">Допомога</span></a>
+        </div>
+      </nav>
+    </div>
+    <ul class="mob-notes sm muted">
+      <li><span><b>Шухляда</b> виїжджає зліва за 280 ms (ease-out), закривається за 200 ms; затемнення — scrim 56 %.</span></li>
+      <li><span><b>Рядки 48 px</b> для пальця замість 40 на десктопі; та сама скляна панель, радіус 24, відступ 8 від краю екрана.</span></li>
+      <li><span><b>Хедер</b> на телефоні одразу компактний: 56 px, лого, лаймова кнопка й кнопка меню.</span></li>
+      <li><span><b>Без анімації</b> за prefers-reduced-motion: шухляда з'являється одразу.</span></li>
+      <li><button class="btn btn-secondary" id="drawer-toggle" data-component="button">Закрити й відкрити шухляду</button></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4. Nav items in all states -->
+<section data-section="content">
+  <div class="sec-head">
+    <p class="eyebrow">Стани</p>
+    <h2 class="h-sec">Пункти навігації в усіх станах</h2>
+    <p class="muted sm">На склі над найяскравішою частиною тла. Наведення 150 ms; фокус з клавіатури — лаймове кільце 2 px з відступом 2.</p>
+  </div>
+  <div class="stage states">
+    <div class="srow shead"><span></span><span class="lab">звичайний</span><span class="lab">наведення</span><span class="lab">фокус</span><span class="lab">поточний</span><span class="lab">недоступний</span></div>
+    <div class="srow glass-strong">
+      <span class="lab">Посилання хедера</span>
+      <span class="rcell"><a href="#" class="hlink" data-component="nav-link">Журнал</a></span>
+      <span class="rcell"><a href="#" class="hlink is-hover" data-component="nav-link">Журнал</a></span>
+      <span class="rcell"><a href="#" class="hlink is-focus" data-component="nav-link">Журнал</a></span>
+      <span class="rcell"><a href="#" class="hlink" aria-current="page" data-component="nav-link">Журнал<span class="cur-dot" aria-hidden="true"></span></a></span>
+      <span class="rcell"><a href="#" class="hlink" aria-disabled="true" tabindex="-1" data-component="nav-link">Журнал</a></span>
+    </div>
+    <div class="srow glass-strong">
+      <span class="lab">Пункт рейки</span>
+      <span class="rcell"><a href="#" class="ritem" aria-label="Журнал" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg></a></span>
+      <span class="rcell"><a href="#" class="ritem is-hover" aria-label="Журнал" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg></a></span>
+      <span class="rcell"><a href="#" class="ritem is-focus" aria-label="Журнал" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg></a></span>
+      <span class="rcell"><a href="#" class="ritem" aria-current="page" aria-label="Журнал" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg></a></span>
+      <span class="rcell"><a href="#" class="ritem" aria-disabled="true" tabindex="-1" aria-label="Журнал" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg></a></span>
+    </div>
+    <div class="srow glass">
+      <span class="lab">Рядок панелі</span>
+      <span class="rcell"><a href="#" class="row" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg><span class="lbl">Журнал</span></a></span>
+      <span class="rcell"><a href="#" class="row is-hover" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg><span class="lbl">Журнал</span></a></span>
+      <span class="rcell"><a href="#" class="row is-focus" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg><span class="lbl">Журнал</span></a></span>
+      <span class="rcell"><a href="#" class="row" aria-current="page" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg><span class="lbl">Журнал<span class="cur-dot" aria-hidden="true"></span></span></a></span>
+      <span class="rcell"><a href="#" class="row" aria-disabled="true" tabindex="-1" data-component="nav-link"><svg class="ic"><use href="#i-newspaper"/></svg><span class="lbl">Журнал</span></a></span>
+    </div>
+  </div>
+</section>
+
+<!-- 5. System sheet -->
+<section data-section="content">
+  <div class="sec-head">
+    <p class="eyebrow">Система</p>
+    <h2 class="h-sec">Кнопки, шрифт, кольори, шари скла, рух</h2>
+  </div>
+  <div class="sheet">
+    <div class="card wide">
+      <h3 class="h-sub">Кнопки</h3>
+      <div class="btn-grid">
+        <span></span><span class="lab col">звичайна</span><span class="lab col">наведення</span><span class="lab col">фокус</span><span class="lab col">натиснута</span><span class="lab col">недоступна</span><span class="lab col">з іконкою</span>
+        <span class="lab">Головна (лайм)</span>
+        <button class="btn btn-primary" data-component="button">Почати</button>
+        <button class="btn btn-primary is-hover" data-component="button">Почати</button>
+        <button class="btn btn-primary is-focus" data-component="button">Почати</button>
+        <button class="btn btn-primary is-active" data-component="button">Почати</button>
+        <button class="btn btn-primary" disabled data-component="button">Почати</button>
+        <button class="btn btn-primary" data-component="button"><svg class="ic ic-sm"><use href="#i-plus"/></svg>Нове</button>
+        <span class="lab">Друга (скло)</span>
+        <button class="btn btn-secondary" data-component="button">Колекції</button>
+        <button class="btn btn-secondary is-hover" data-component="button">Колекції</button>
+        <button class="btn btn-secondary is-focus" data-component="button">Колекції</button>
+        <button class="btn btn-secondary is-active" data-component="button">Колекції</button>
+        <button class="btn btn-secondary" disabled data-component="button">Колекції</button>
+        <button class="btn btn-secondary" data-component="button"><svg class="ic ic-sm"><use href="#i-sparkles"/></svg>Підбір</button>
+        <span class="lab">Прозора</span>
+        <button class="btn btn-ghost" data-component="button">Скасувати</button>
+        <button class="btn btn-ghost is-hover" data-component="button">Скасувати</button>
+        <button class="btn btn-ghost is-focus" data-component="button">Скасувати</button>
+        <button class="btn btn-ghost is-active" data-component="button">Скасувати</button>
+        <button class="btn btn-ghost" disabled data-component="button">Скасувати</button>
+        <button class="btn btn-ghost" data-component="button">Усі<svg class="ic ic-sm"><use href="#i-arrow-right"/></svg></button>
+        <span class="lab">Іконка</span>
+        <span><button class="icon-btn control" aria-label="Пошук" data-component="button"><svg class="ic"><use href="#i-search"/></svg></button></span>
+        <span><button class="icon-btn control is-hover" aria-label="Пошук" data-component="button"><svg class="ic"><use href="#i-search"/></svg></button></span>
+        <span><button class="icon-btn control is-focus" aria-label="Пошук" data-component="button"><svg class="ic"><use href="#i-search"/></svg></button></span>
+        <span><button class="icon-btn control" aria-label="Сповіщення" data-component="button"><svg class="ic"><use href="#i-bell"/></svg><span class="badge-dot" aria-hidden="true">3</span></button></span>
+        <span></span><span></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="h-sub">Шрифт: Onest</h3>
+      <div>
+        <div class="type-row"><span class="xs muted">3xl 56/1.04 · 500</span><span style="font-size:var(--text-3xl);line-height:var(--leading-3xl);font-weight:var(--w-medium);letter-spacing:var(--tracking-display)">Ґанок</span></div>
+        <div class="type-row"><span class="xs muted">2xl 40/1.1 · 500</span><span style="font-size:var(--text-2xl);line-height:var(--leading-2xl);font-weight:var(--w-medium);letter-spacing:var(--tracking-display)">Їжак і Єва</span></div>
+        <div class="type-row"><span class="xs muted">xl 28/1.2 · 500</span><span style="font-size:var(--text-xl);line-height:var(--leading-xl);font-weight:var(--w-medium)">Доставка й оплата</span></div>
+        <div class="type-row"><span class="xs muted">lg 20/1.4 · 500</span><span style="font-size:var(--text-lg);line-height:var(--leading-lg);font-weight:var(--w-medium)">Верес — каталог</span></div>
+        <div class="type-row"><span class="xs muted">base 16/1.5 · 400</span><span>Ґудзик, їжа, єнот, Іван — текст сторінки</span></div>
+        <div class="type-row"><span class="xs muted">sm 14/1.45 · 500</span><span class="sm" style="font-weight:var(--w-medium)">Пункт меню, кнопка, посилання</span></div>
+        <div class="type-row"><span class="xs muted">xs 12/1.35 · 400</span><span class="xs">Підпис, клавіша ⌘K</span></div>
+        <div class="type-row"><span class="xs muted">2xs 11/1.3 · 500 caps</span><span class="eyebrow">Назва групи</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="h-sub">Кольори</h3>
+      <div class="sw-grid">
+        <div class="sw"><i style="background-color:var(--color-bg)"></i><b>bg</b><span>#0b0d0c</span></div>
+        <div class="sw"><i style="background-color:var(--color-surface)"></i><b>surface</b><span>#171a19</span></div>
+        <div class="sw"><i style="background-color:var(--color-surface-alt)"></i><b>surface-alt</b><span>#222624</span></div>
+        <div class="sw"><i style="background-color:var(--color-text)"></i><b>text</b><span>#f1f3ee</span></div>
+        <div class="sw"><i style="background-color:var(--color-text-muted)"></i><b>text-muted</b><span>#a9aea7</span></div>
+        <div class="sw"><i style="background-color:var(--color-text-disabled)"></i><b>text-disabled</b><span>#6c716b</span></div>
+        <div class="sw"><i style="background-color:var(--color-accent)"></i><b>accent</b><span>#caee52</span></div>
+        <div class="sw"><i style="background-color:var(--color-accent-hover)"></i><b>accent-hover</b><span>#d7f47c</span></div>
+        <div class="sw"><i style="background-color:var(--color-on-accent)"></i><b>on-accent</b><span>#151b05</span></div>
+        <div class="sw"><i style="background-color:var(--color-danger)"></i><b>danger</b><span>#ff8a6a</span></div>
+        <div class="sw"><i style="background-color:var(--color-success)"></i><b>success</b><span>#7ad69e</span></div>
+        <div class="sw"><i style="background-color:var(--color-backdrop-teal)"></i><b>backdrop-teal</b><span>тло, шар 1</span></div>
+        <div class="sw"><i style="background-color:var(--color-backdrop-amber)"></i><b>backdrop-amber</b><span>тло, шар 2</span></div>
+        <div class="sw"><i style="background-color:var(--color-backdrop-moss)"></i><b>backdrop-moss</b><span>тло, шар 3</span></div>
+      </div>
+    </div>
+
+    <div class="card wide">
+      <h3 class="h-sub">Шари скла над тлом</h3>
+      <div class="stage layers">
+        <div class="layer glass"><b>surface-glass</b><span>58 %, blur 32, saturate 1.5 · панелі</span></div>
+        <div class="layer glass-strong"><b>surface-glass-strong</b><span>82 %, blur 20 · хедер, рейка, шухляда</span></div>
+        <div class="layer glass-strong"><span class="search control" data-component="search-bar"><svg class="ic"><use href="#i-search"/></svg><span>Пошук</span></span><b>surface-control</b><span>30 % чорного, blur 12</span></div>
+        <div class="layer glass-strong"><span class="row is-hover" data-component="nav-link">наведення</span><b>surface-hover</b><span>6 % білого</span></div>
+        <div class="layer glass-strong"><span class="row" aria-current="page" data-component="nav-link">поточний<span class="cur-dot" aria-hidden="true"></span></span><b>surface-active</b><span>12 % білого</span></div>
+      </div>
+      <p class="sm muted">Край: 1 px border-glass (10 % білого) і внутрішній відблиск зверху 1 px 14 % білого в тіні glass. Тло: bg і три радіальні градієнти (teal зліва вгорі, amber справа, moss знизу); замість них можна поставити фото, яке не світліше за amber у будь-якій точці.</p>
+    </div>
+
+    <div class="card wide">
+      <h3 class="h-sub">Рух</h3>
+      <div class="table-wrap">
+      <table>
+        <tr><th>Що</th><th>Тривалість</th><th>Крива</th><th>Властивості</th><th>Звідки</th></tr>
+        <tr><td>Наведення на пункт, кнопку, поле</td><td>150 ms</td><td>ease-out (0.2, 0, 0, 1)</td><td>background-color, color</td><td>Perplexity 150, Linear 100–160, Raycast 200</td></tr>
+        <tr><td>Натискання кнопки</td><td>100 ms</td><td>ease-out</td><td>transform scale 0.97</td><td>Linear 160 (transform)</td></tr>
+        <tr><td>Згортання рейки 264 ↔ 64</td><td>240 ms</td><td>ease-out (0.2, 0, 0, 1)</td><td>width</td><td>Perplexity 200, Apple 254</td></tr>
+        <tr><td>Підписи гаснуть разом зі згортанням</td><td>160 ms</td><td>standard (0.4, 0, 0.2, 1)</td><td>opacity</td><td>Perplexity 200</td></tr>
+        <tr><td>Хедер стає компактним</td><td>240 ms</td><td>ease-out</td><td>height, left / right, border-radius, top</td><td>Apple 240–254</td></tr>
+        <tr><td>Шухляда відкривається / закривається</td><td>280 / 200 ms</td><td>ease-out; scrim standard</td><td>transform translateX, opacity</td><td>Raycast 300, Perplexity 150</td></tr>
+        <tr><td>Підказка в рейці</td><td>150 ms</td><td>ease-out</td><td>opacity, translateX 4 px</td><td>Perplexity hover labels</td></tr>
+        <tr><td>prefers-reduced-motion</td><td>0 ms</td><td>—</td><td>усе вимкнено</td><td>бриф</td></tr>
+      </table>
+      </div>
+      <div class="demo-row">
+        <button class="btn btn-secondary" id="demo-collapse" data-component="button"><svg class="ic ic-sm"><use href="#i-panel-left"/></svg>Згорнути рейку</button>
+        <button class="btn btn-secondary" id="demo-header" data-component="button">Хедер: компактний ↔ звичайний</button>
+        <button class="btn btn-secondary" id="demo-drawer" data-component="button">Шухляда: закрити ↔ відкрити</button>
+      </div>
+    </div>
+
+    <div class="card wide">
+      <h3 class="h-sub">Контраст над найяскравішим місцем тла</h3>
+      <p class="sm muted">Найнижчий контраст серед усіх активних підписів шару, виміряний на відрендерених пікселях: текст ховається, знімається екран, і кожен підпис порівнюється з найсвітлішим пікселем під ним (скло вже змішане з тлом, з blur і saturate). Потім те саме на тлі, залитому найсвітлішим кольором градієнта, і на світлому вмісті сторінки. Поріг AA — 4.5.</p>
+<div class="table-wrap">
+<table>
+  <tr><th>Шар</th><th>Де</th><th>Це прев'ю</th><th>Тло amber</th><th>Тло teal</th><th>Світлий вміст під склом</th></tr>
+  <tr><td>surface-glass-strong</td><td>хедер, рейка, шухляда</td><td>7.64</td><td>7.50</td><td>7.52</td><td>5.31</td></tr>
+  <tr><td>surface-glass</td><td>панелі біля вмісту</td><td>6.15</td><td>5.50</td><td>5.85</td><td>2.19 — не можна</td></tr>
+  <tr><td>surface-control</td><td>пошук, кнопки-іконки</td><td>6.53</td><td>6.45</td><td>6.48</td><td>6.20</td></tr>
+  <tr><td>Текст просто на тлі</td><td>лише колір text</td><td>5.46</td><td>5.46</td><td>6.51</td><td>—</td></tr>
+  <tr><td>on-accent на лаймі</td><td>головна кнопка</td><td>13.32 (наведення 14.38)</td><td colspan="3">не залежить від тла</td></tr>
+</table>
+</div>
+<p class="sm muted">Звідси два правила: панельне скло лежить лише над тлом, а все, під чим прокручується сторінка, — це surface-glass-strong; text-muted ніколи не ставиться просто на тло (на amber лише 2.70). Недоступні пункти (text-disabled, 2.9–3.5) за WCAG вимогу не мають.</p>
+
+    </div>
+  </div>
+</section>
+
+</main>
+<script>
+(function(){
+  const panel=document.getElementById('panel-live');
+  const cb=document.getElementById('collapse-btn');
+  function togglePanel(){const c=panel.classList.toggle('is-collapsed');cb.setAttribute('aria-expanded',String(!c));cb.setAttribute('aria-label',c?'Розгорнути панель':'Згорнути панель');}
+  cb.addEventListener('click',togglePanel);
+  document.getElementById('demo-collapse').addEventListener('click',togglePanel);
+  const hdr=document.getElementById('hdr-demo');
+  document.getElementById('demo-header').addEventListener('click',()=>hdr.classList.toggle('is-compact'));
+  const phone=document.getElementById('phone');
+  const db=document.getElementById('drawer-btn');
+  function toggleDrawer(){const c=phone.classList.toggle('is-closed');db.setAttribute('aria-expanded',String(!c));}
+  ['demo-drawer','drawer-toggle','drawer-btn','drawer-close','scrim'].forEach(id=>document.getElementById(id).addEventListener('click',toggleDrawer));
+  document.querySelectorAll('.acc-head').forEach(b=>b.addEventListener('click',()=>{const a=b.parentElement;const c=a.classList.toggle('is-closed');b.setAttribute('aria-expanded',String(!c));}));
+  document.querySelectorAll('a[href="#"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
+})();
+</script>
+</body>
+</html>
