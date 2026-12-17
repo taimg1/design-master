@@ -6,8 +6,15 @@
       "type": "nav",
       "purpose": "Top navigation: brand, primary links, one primary action.",
       "mustHave": ["logo links home", "at most 5-6 primary links", "one primary action at most", "mobile menu with a visible trigger and focus trap", "current page indicated"],
-      "judge": ["brand and action balance the bar", "height and padding match the space scale", "sticky only if the page is long, and then compact"],
-      "slop": ["three equal-weight buttons on the right", "glassmorphism blur bar over busy content", "hamburger on desktop"]
+      "judge": ["brand and action balance the bar", "height and padding match the space scale", "sticky only if the page is long, and then compact", "a translucent bar keeps AA text contrast over every part of the page that scrolls under it (measured, not assumed)"],
+      "slop": ["three equal-weight buttons on the right", "translucent or blurred bar whose text falls below AA contrast over the busiest content that scrolls behind it", "hamburger on desktop"]
+    },
+    {
+      "type": "side-nav",
+      "purpose": "Side navigation for sites with many sections: a vertical panel or icon rail beside the content, collapsible, with a drawer on mobile.",
+      "mustHave": ["brand or home link at the top", "items grouped under labelled sections when there are more than 7", "current item indicated by more than colour alone", "collapse and expand control with aria-expanded, and a visible label or tooltip for every icon-only item", "collapsed rail keeps icons recognisable and reachable; expanded panel shows labels", "mobile: off-canvas drawer with a visible trigger, focus trap, Escape to close and a scrim", "keyboard path through every item in reading order"],
+      "judge": ["rail and panel widths come from the space scale and the content column reflows without a jump", "collapse and expand motion is 150-300ms, eases out, animates width or transform only, and is off under prefers-reduced-motion", "item height, icon size and gap are consistent across sections", "translucent panels keep AA contrast for labels over whatever is behind them"],
+      "slop": ["icon-only rail with no labels or tooltips", "more than one competing accent for the active item", "panel that overlays content on desktop without a reason", "decorative gradients or glows behind every item", "nested menus deeper than two levels"]
     },
     {
       "type": "hero",
