@@ -27,10 +27,10 @@ export function H1Page() {
         variantCode="H1"
         variantTitle="Плаваючий скляний хедер"
         activeSectionLabel={activeLabel}
-        heroNote="Прокрутіть сторінку або натисніть кнопку праворуч: на десктопі смуга 72 px (радіус 24) плавно стискається до 56 px, ширини 880 px і радіуса 16 за 240 ms (ease-out); на мобільному хедер одразу компактний із шухлядою."
+        heroNote="Прокрутіть сторінку або натисніть кнопку праворуч: на десктопі смуга 72 px (радіус 24) плавно стискається до 56 px, ширини 880 px і радіуса 16 за 240 ms (ease-out); на планшеті й мобільному хедер компактний із шухлядою."
         demoControls={
           <>
-            <span className="hidden tablet:inline-flex items-center gap-12">
+            <span className="hidden desktop:inline-flex items-center gap-12">
               <Button
                 variant="secondary"
                 onClick={() => setForcedCompact((prev) => (prev === true ? false : true))}
@@ -43,9 +43,9 @@ export function H1Page() {
                 </Button>
               )}
             </span>
-            <span className="inline-flex tablet:hidden">
+            <span className="inline-flex desktop:hidden">
               <Button variant="secondary" onClick={() => setDrawerOpen(true)}>
-                Відкрити мобільне меню
+                Відкрити меню
               </Button>
             </span>
           </>

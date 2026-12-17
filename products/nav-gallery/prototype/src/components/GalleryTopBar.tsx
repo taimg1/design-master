@@ -41,16 +41,16 @@ export function GalleryTopBar({ current }: GalleryTopBarProps) {
     <header
       data-section="nav"
       aria-label="Навігація галереї"
-      className="sticky top-0 z-30 pt-12 tablet:pt-16"
+      className="sticky top-0 z-30 pt-12 desktop:pt-16"
     >
       <a href="#main-content" className="skip-link">
         Перейти до вмісту
       </a>
 
-      <div className="glass-strong flex h-[56px] w-full items-center justify-between gap-16 rounded-lg tablet:rounded-xl pl-12 pr-4 tablet:pl-16 tablet:pr-8">
+      <div className="glass-strong flex h-[56px] w-full items-center justify-between gap-16 rounded-lg desktop:rounded-xl pl-12 pr-4 tablet:pr-8 desktop:pl-16">
         <BrandLogo href="./index.html" compact subtitle="Галерея" />
 
-        <nav aria-label="Розділи галереї" className="hidden tablet:flex flex-1 items-center gap-4">
+        <nav aria-label="Розділи галереї" className="hidden desktop:flex flex-1 items-center gap-4">
           <a
             href="./index.html"
             data-component="nav-link"
@@ -77,7 +77,7 @@ export function GalleryTopBar({ current }: GalleryTopBarProps) {
           </a>
         </nav>
 
-        <div className="hidden tablet:flex items-center gap-8">
+        <div className="hidden desktop:flex items-center gap-8">
           {current === 'INDEX' ? (
             <Button href="./h1.html" variant="primary">
               Почати з H1
@@ -91,7 +91,7 @@ export function GalleryTopBar({ current }: GalleryTopBarProps) {
           )}
         </div>
 
-        <div className="flex tablet:hidden items-center gap-8">
+        <div className="flex desktop:hidden items-center gap-8">
           <Button
             href={current === 'INDEX' ? './states.html' : './index.html'}
             variant="primary"

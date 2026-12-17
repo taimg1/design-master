@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { RefObject } from 'react';
 import { BrandLogo } from './BrandLogo';
 import { Button } from './Button';
@@ -26,6 +26,7 @@ interface MobileDrawerProps {
   onSelect?: (id: string) => void;
   contained?: boolean;
   autoFocus?: boolean;
+  trapFocus?: boolean;
   ariaLabel?: string;
 }
 
@@ -40,19 +41,35 @@ export function MobileDrawer({
   onSelect,
   contained = false,
   autoFocus = true,
+  trapFocus = !contained,
   ariaLabel = 'Мобільне меню',
 }: MobileDrawerProps) {
   const drawerRef = useRef<HTMLDivElement>(null);
   const [query, setQuery] = useState('');
 
   useFocusTrap({
-    active: open,
+    active: open && trapFocus,
     containerRef: drawerRef,
     onEscape: onClose,
     returnFocusRef: triggerRef,
     autoFocus,
     lockScroll: !contained,
   });
+
+  // For non-modal contained preview drawers, allow Escape to close when focus is inside the drawer.
+  useEffect(() => {
+    if (!open || trapFocus) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      if (drawerRef.current && drawerRef.current.contains(document.activeElement)) {
+        event.preventDefault();
+        onClose();
+        triggerRef?.current?.focus();
+      }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [open, trapFocus, onClose, triggerRef]);
 
   const normalized = query.trim().toLowerCase();
   const filteredGroups = groups
@@ -77,8 +94,8 @@ export function MobileDrawer({
       <div
         ref={drawerRef}
         id={id}
-        role="dialog"
-        aria-modal="true"
+        role={contained ? 'region' : 'dialog'}
+        aria-modal={contained ? undefined : 'true'}
         aria-label={ariaLabel}
         aria-hidden={!open}
         data-component="menu"

@@ -52,7 +52,8 @@
   }
 
   :focus-visible,
-  [data-force~="focus-visible"] {
+  [data-force~="focus-visible"],
+  [data-component="search-bar"]:has(input:focus-visible) {
     outline: 2px solid var(--color-focus);
     outline-offset: 2px;
   }
@@ -455,8 +456,8 @@
       visibility 0ms linear var(--duration-drawer-out);
   }
 
-  /* Mobile touch target enforcement (< 768px) */
-  @media (max-width: 767px) {
+  /* Below desktop (< 1280px): H1 stays compact 56px bar with drawer trigger */
+  @media (max-width: 1279px) {
     .h1-shell,
     .h1-shell[data-compact="true"] {
       min-height: 68px;
@@ -466,6 +467,14 @@
     .h1-bar[data-compact="true"] {
       height: 56px;
       border-radius: var(--radius-lg);
+      padding: 0 var(--spacing-8) 0 var(--spacing-12);
+    }
+  }
+
+  /* Mobile touch target enforcement (< 768px) */
+  @media (max-width: 767px) {
+    .h1-bar,
+    .h1-bar[data-compact="true"] {
       padding: 0 var(--spacing-4) 0 var(--spacing-12);
     }
     .nav-pill-link {

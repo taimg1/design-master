@@ -32,10 +32,10 @@ export function H2Page() {
         variantCode="H2"
         variantTitle="Хедер із мегаменю"
         activeSectionLabel={LABELS[activeId] ?? 'Каталог'}
-        heroNote="Натисніть «Каталог» або «Колекції» в хедері: на десктопі під смугою з відступом 8 px відкривається відокремлена скляна панель (surface-glass-strong, blur 20) із розмитою завісою; на мобільному меню відкривається скляною шухлядою."
+        heroNote="Натисніть «Каталог» або «Колекції» в хедері: на десктопі під смугою з відступом 8 px відкривається відокремлена скляна панель (surface-glass-strong, blur 20) із розмитою завісою; на планшеті й мобільному меню відкривається скляною шухлядою."
         demoControls={
           <>
-            <span className="hidden tablet:inline-flex items-center gap-12">
+            <span className="hidden desktop:inline-flex items-center gap-12">
               <Button
                 variant="secondary"
                 onClick={() => setOpenMenu((m) => (m === 'catalog' ? null : 'catalog'))}
@@ -49,9 +49,9 @@ export function H2Page() {
                 Мегаменю «Колекції»
               </Button>
             </span>
-            <span className="inline-flex tablet:hidden">
+            <span className="inline-flex desktop:hidden">
               <Button variant="secondary" onClick={() => setDrawerOpen(true)}>
-                Відкрити мобільне меню
+                Відкрити меню
               </Button>
             </span>
           </>

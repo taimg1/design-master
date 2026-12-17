@@ -58,7 +58,7 @@ export function H1FloatingBar({
       >
         <BrandLogo href="./index.html" compact={isCompact} />
 
-        <nav aria-label="Розділи каталогу" className="hidden tablet:flex flex-1 items-center gap-4">
+        <nav aria-label="Розділи каталогу" className="hidden desktop:flex flex-1 items-center gap-4">
           {PRIMARY_HEADER_LINKS.map((item) => {
             const isCurrent = item.id === activeId;
             if (item.disabled) {
@@ -96,7 +96,7 @@ export function H1FloatingBar({
         </nav>
 
         {/* Desktop utilities: full cluster at rest, trimmed cluster when compact */}
-        <div className="hidden tablet:flex items-center gap-12">
+        <div className="hidden desktop:flex items-center gap-12">
           {isCompact ? (
             <Button
               variant="icon"
@@ -116,7 +116,7 @@ export function H1FloatingBar({
                 placeholder="Пошук у каталозі"
                 shortcut="⌘K"
                 enableGlobalShortcut
-                className="hidden desktop:flex w-[240px]"
+                className="w-[240px]"
               />
               <Button
                 variant="icon"
@@ -145,8 +145,8 @@ export function H1FloatingBar({
           )}
         </div>
 
-        {/* Mobile right controls (>= 44px touch targets) */}
-        <div className="flex tablet:hidden flex-1 items-center justify-end gap-8">
+        {/* Mobile & tablet compact right controls (>= 44px touch targets) */}
+        <div className="flex desktop:hidden flex-1 items-center justify-end gap-8">
           <Button href="#catalog" variant="primary">
             Почати
           </Button>

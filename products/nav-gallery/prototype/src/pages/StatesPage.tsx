@@ -180,36 +180,36 @@ export function StatesPage() {
           </div>
 
           <div className="flex flex-col gap-20 rounded-xl border border-border bg-surface p-20 tablet:p-24">
-            <div className="grid grid-cols-2 tablet:grid-cols-[140px_repeat(5,1fr)] items-center gap-12">
-              <span className="hidden tablet:block" />
-              <span className="hidden tablet:block text-xs text-text-muted">звичайна</span>
-              <span className="hidden tablet:block text-xs text-text-muted">наведення</span>
-              <span className="hidden tablet:block text-xs text-text-muted">фокус</span>
-              <span className="hidden tablet:block text-xs text-text-muted">натиснута</span>
-              <span className="hidden tablet:block text-xs text-text-muted">недоступна</span>
+            <div className="grid grid-cols-2 desktop:grid-cols-[140px_repeat(5,1fr)] items-center gap-12">
+              <span className="hidden desktop:block" />
+              <span className="hidden desktop:block text-xs text-text-muted">звичайна</span>
+              <span className="hidden desktop:block text-xs text-text-muted">наведення</span>
+              <span className="hidden desktop:block text-xs text-text-muted">фокус</span>
+              <span className="hidden desktop:block text-xs text-text-muted">натиснута</span>
+              <span className="hidden desktop:block text-xs text-text-muted">недоступна</span>
 
-              <span className="col-span-2 tablet:col-span-1 text-xs text-text-muted">Головна (лайм)</span>
+              <span className="col-span-2 desktop:col-span-1 text-xs text-text-muted">Головна (лайм)</span>
               <Button variant="primary">Почати</Button>
               <Button variant="primary" forceState="hover">Почати</Button>
               <Button variant="primary" forceState="focus-visible">Почати</Button>
               <Button variant="primary" forceState="active">Почати</Button>
               <Button variant="primary" disabled>Почати</Button>
 
-              <span className="col-span-2 tablet:col-span-1 text-xs text-text-muted">Друга (скло)</span>
+              <span className="col-span-2 desktop:col-span-1 text-xs text-text-muted">Друга (скло)</span>
               <Button variant="secondary">Колекції</Button>
               <Button variant="secondary" forceState="hover">Колекції</Button>
               <Button variant="secondary" forceState="focus-visible">Колекції</Button>
               <Button variant="secondary" forceState="active">Колекції</Button>
               <Button variant="secondary" disabled>Колекції</Button>
 
-              <span className="col-span-2 tablet:col-span-1 text-xs text-text-muted">Прозора</span>
+              <span className="col-span-2 desktop:col-span-1 text-xs text-text-muted">Прозора</span>
               <Button variant="ghost">Скасувати</Button>
               <Button variant="ghost" forceState="hover">Скасувати</Button>
               <Button variant="ghost" forceState="focus-visible">Скасувати</Button>
               <Button variant="ghost" forceState="active">Скасувати</Button>
               <Button variant="ghost" disabled>Скасувати</Button>
 
-              <span className="col-span-2 tablet:col-span-1 text-xs text-text-muted">Іконка</span>
+              <span className="col-span-2 desktop:col-span-1 text-xs text-text-muted">Іконка</span>
               <span>
                 <Button variant="icon" aria-label="Пошук">
                   <Icon name="search" size={18} />
@@ -316,7 +316,7 @@ export function StatesPage() {
           <div className="glass-stage rounded-xl border border-border-glass p-16 tablet:p-24">
             <div
               data-component="menu"
-              className="glass-strong grid grid-cols-1 gap-24 rounded-xl p-20 desktop:grid-cols-[200px_1fr_1fr_264px]"
+              className="glass-strong grid grid-cols-1 gap-24 rounded-xl p-20 desktop:grid-cols-[248px_1fr_1fr_264px]"
             >
               <div className="flex flex-col gap-4 desktop:border-r desktop:border-border desktop:pr-16">
                 <p className="px-12 pb-4 text-2xs font-medium uppercase tracking-caps text-text-muted">

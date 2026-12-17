@@ -64,7 +64,7 @@ export function H2MegaMenuBar({
     <header
       data-section="nav"
       aria-label="Головна навігація H2 з мегаменю"
-      className="sticky top-0 z-40 pt-12 tablet:pt-16"
+      className="sticky top-0 z-40 pt-12 desktop:pt-16"
     >
       <a href="#main-content" className="skip-link">
         Перейти до вмісту
@@ -77,16 +77,16 @@ export function H2MegaMenuBar({
           onOpenMenuChange(null);
           lastTriggerRef.current?.focus();
         }}
-        className={`glass-curtain fixed inset-0 z-30 hidden tablet:block ${
+        className={`glass-curtain fixed inset-0 z-30 hidden desktop:block ${
           isOpen ? 'opacity-100 visible' : 'opacity-0 invisible pointer-events-none'
         }`}
       />
 
       {/* Top floating bar */}
-      <div className="glass-strong relative z-40 flex h-[56px] tablet:h-[72px] w-full items-center gap-16 desktop:gap-24 rounded-lg tablet:rounded-xl pl-12 pr-4 tablet:pl-20 tablet:pr-16">
+      <div className="glass-strong relative z-40 flex h-[56px] desktop:h-[72px] w-full items-center gap-16 desktop:gap-24 rounded-lg desktop:rounded-xl pl-12 pr-4 tablet:pr-8 desktop:pl-20 desktop:pr-16">
         <BrandLogo href="./index.html" />
 
-        <nav aria-label="Основні розділи" className="hidden tablet:flex flex-1 items-center gap-4">
+        <nav aria-label="Основні розділи" className="hidden desktop:flex flex-1 items-center gap-4">
           <button
             ref={catalogBtnRef}
             type="button"
@@ -171,7 +171,7 @@ export function H2MegaMenuBar({
           </span>
         </nav>
 
-        <div className="hidden tablet:flex items-center gap-12">
+        <div className="hidden desktop:flex items-center gap-12">
           {isOpen ? (
             <Button
               variant="icon"
@@ -197,7 +197,7 @@ export function H2MegaMenuBar({
           </Button>
         </div>
 
-        <div className="flex tablet:hidden flex-1 items-center justify-end gap-8">
+        <div className="flex desktop:hidden flex-1 items-center justify-end gap-8">
           <Button href="#catalog" variant="primary">
             Підібрати
           </Button>
@@ -215,7 +215,7 @@ export function H2MegaMenuBar({
       </div>
 
       {/* Detached mega menu glass sheet (8px below header bar — Nothing + Arc'teryx + Linear) */}
-      <div className="pointer-events-none absolute inset-x-0 top-[96px] z-40 hidden tablet:block">
+      <div className="pointer-events-none absolute inset-x-0 top-[96px] z-40 hidden desktop:block">
         <div
           id="h2-mega-panel"
           role="region"
@@ -223,7 +223,7 @@ export function H2MegaMenuBar({
           aria-hidden={!isOpen}
           data-component="menu"
           data-open={isOpen ? 'true' : 'false'}
-          className="mega-panel glass-strong pointer-events-auto grid w-full grid-cols-[200px_1fr_1fr_264px] gap-24 rounded-xl p-24"
+          className="mega-panel glass-strong pointer-events-auto grid w-full grid-cols-[248px_1fr_1fr_264px] gap-24 rounded-xl p-24"
         >
           <div className="flex flex-col gap-4 border-r border-border pr-16">
             <p className="px-12 pb-4 text-2xs font-medium uppercase tracking-caps text-text-muted">
@@ -261,7 +261,7 @@ export function H2MegaMenuBar({
                   {entry.badge && (
                     <span
                       data-component="badge"
-                      className="inline-flex h-20 min-w-20 items-center justify-center rounded-full bg-surface-active px-8 text-2xs font-semibold text-text"
+                      className="inline-flex h-20 min-w-20 shrink-0 items-center justify-center rounded-full bg-surface-active px-8 text-2xs font-semibold text-text"
                     >
                       {entry.badge}
                     </span>

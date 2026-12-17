@@ -45,10 +45,10 @@ export function DemoPageContent({
         </div>
 
         <div className="flex max-w-[760px] flex-col gap-20">
-          <h1 className="text-2xl tablet:text-3xl font-medium tracking-display text-text">
+          <h1 className="text-2xl desktop:text-3xl font-medium tracking-display text-text">
             Речі, з якими дім стає тихішим
           </h1>
-          <p className="max-w-[56ch] text-base tablet:text-lg text-text">
+          <p className="max-w-[56ch] text-base desktop:text-lg text-text">
             Льон, камʼяна кераміка й тепле світло 2700 К із майстерень Львова та Полтави. Доставка по Україні за два дні.
           </p>
           <div className="flex flex-wrap items-center gap-12">
@@ -65,7 +65,7 @@ export function DemoPageContent({
         {/* Quiet variant control card using surface-glass over backdrop */}
         <div
           data-component="card"
-          className="glass-panel flex flex-col gap-16 rounded-xl p-20 tablet:flex-row tablet:items-center tablet:justify-between"
+          className="glass-panel flex flex-col gap-16 rounded-xl p-20 desktop:flex-row desktop:items-center desktop:justify-between"
         >
           <p className="max-w-[64ch] text-sm text-text-muted">{heroNote}</p>
           {demoControls && <div className="flex flex-wrap items-center gap-12">{demoControls}</div>}
@@ -79,18 +79,18 @@ export function DemoPageContent({
           <h2 className="text-xl font-medium text-text">Три фактури для щоденного простору</h2>
         </div>
 
-        <div className="grid grid-cols-1 gap-16 tablet:grid-cols-3">
+        <div className="grid grid-cols-1 gap-16 desktop:grid-cols-3">
           {DEMO_TILES.map((tile) => (
             <article
               key={tile.id}
               data-component="card"
-              className={`${TILE_TONE_CLASS[tile.tone]} flex min-h-[200px] flex-col justify-between gap-24 rounded-xl border border-border-glass p-24 text-text`}
+              className={`${TILE_TONE_CLASS[tile.tone]} flex min-h-[180px] flex-col justify-between gap-24 rounded-xl border border-border-glass p-24 text-text`}
             >
-              <div className="flex items-start justify-between gap-12">
+              <div className="flex flex-wrap items-start justify-between gap-8">
                 <h3 className="text-lg font-medium text-text">{tile.title}</h3>
                 <span
                   data-component="badge"
-                  className="glass-control inline-flex items-center rounded-full px-12 py-4 text-xs font-medium text-text"
+                  className="glass-control inline-flex shrink-0 items-center rounded-full px-12 py-4 text-xs font-medium text-text"
                 >
                   {tile.count}
                 </span>
@@ -108,12 +108,12 @@ export function DemoPageContent({
           <h2 className="text-xl font-medium text-text">Записки про простір, ремесло й світло</h2>
         </div>
 
-        <div className="grid grid-cols-1 gap-16 tablet:grid-cols-3">
+        <div className="grid grid-cols-1 gap-16 desktop:grid-cols-3">
           {JOURNAL_STORIES.map((story) => (
             <article
               key={story.id}
               data-component="card"
-              className="glass-panel flex flex-col justify-between gap-16 rounded-xl p-24"
+              className="glass-panel flex min-w-0 flex-col justify-between gap-16 rounded-xl p-24"
             >
               <div className="flex flex-col gap-12">
                 <p className="text-xs font-medium text-text-muted">{story.tag}</p>
@@ -135,7 +135,7 @@ export function DemoPageContent({
 
       {/* Showrooms block */}
       <section data-section="content" id="showrooms" className="flex flex-col gap-24">
-        <div className="grid grid-cols-1 gap-16 tablet:grid-cols-2" id="collections">
+        <div className="grid grid-cols-1 gap-16 desktop:grid-cols-2" id="collections">
           <article data-component="card" className="glass-panel flex flex-col gap-12 rounded-xl p-24">
             <p className="text-2xs font-medium uppercase tracking-caps text-text-muted">Київ · Поділ</p>
             <h3 className="text-lg font-medium text-text">Вул. Воздвиженська, 24</h3>
