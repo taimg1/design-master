@@ -1,0 +1,184 @@
+{
+  "touch-targets": {
+    "before": {
+      "commit": "cc5310e",
+      "total": 30,
+      "small": [
+        "Блог 31.7×44.3",
+        "0 800 33 52 17 201.6×31.2",
+        "Viber 34.3×44.3",
+        "Умови користування 119.4×40.8",
+        "Конфіденційність 98.5×40.8",
+        "Правила страхування 125.1×40.8"
+      ]
+    },
+    "after": {
+      "commit": "3b70a03",
+      "total": 30,
+      "small": []
+    }
+  },
+  "focus-visible-live": {
+    "before": {
+      "commit": "4a6dfd9",
+      "found": true,
+      "focusVisible": true,
+      "inputOutline": "2px none",
+      "labelOutline": "3px none oklch(0.961 0.007 124.4)"
+    },
+    "after": {
+      "commit": "d078eaa",
+      "found": true,
+      "focusVisible": true,
+      "inputOutline": "2px none",
+      "labelOutline": "2px solid oklch(0.895 0.182 121.4)"
+    }
+  },
+  "tablet-layout": {
+    "before": {
+      "commit": "4a6dfd9",
+      "overflowX": 129
+    },
+    "after": {
+      "commit": "d078eaa",
+      "overflowX": 0
+    }
+  },
+  "one-component-one-look": {
+    "before": {
+      "commit": "cc5310e",
+      "selectRight": 222,
+      "chevronRight": 358,
+      "chevronInside": false
+    },
+    "after": {
+      "commit": "3b70a03",
+      "selectRight": 222,
+      "chevronRight": 206,
+      "chevronInside": true
+    }
+  },
+  "disabled-loading-hover": {
+    "before": {
+      "0": "primary disabled: bg oklch(0.961 0 0), border 0px oklch(0.5 0 0), tray oklch(0.961 0 0)",
+      "1": "secondary disabled: bg oklch(0.961 0 0), border 0px oklch(0.5 0 0), tray oklch(0.961 0 0)",
+      "2": "ghost disabled: bg oklch(0.961 0 0), border 1px oklch(0.961 0 0), tray oklch(0.961 0 0)",
+      "commit": "cc5310e"
+    },
+    "after": {
+      "0": "primary disabled: bg oklch(0.961 0 0), border 1px oklch(0.916 0.01 87.5), tray oklch(0.978 0.004 106.5)",
+      "1": "secondary disabled: bg oklch(0.961 0 0), border 1px oklch(0.916 0.01 87.5), tray oklch(0.978 0.004 106.5)",
+      "2": "ghost disabled: bg oklch(0.961 0 0), border 1px oklch(0.916 0.01 87.5), tray oklch(0.978 0.004 106.5)",
+      "commit": "3b70a03"
+    }
+  },
+  "no-conflicting-utilities": {
+    "before": {
+      "commit": "cc5310e",
+      "title": "VW Golf Variant, 2015",
+      "decorationLine": "underline",
+      "decorationColor": "rgba(0, 0, 0, 0)",
+      "classes": "underline decoration-transparent underline-offset-4 outline-none transition duration-(--duration-fast) ease-out after:absolute after:inset-0 group-hover:decoration-current decoration-current"
+    },
+    "after": {
+      "commit": "3b70a03",
+      "title": "VW Golf Variant, 2015",
+      "decorationLine": "underline",
+      "decorationColor": "oklch(0.231 0 0)",
+      "classes": "underline underline-offset-4 outline-none transition duration-(--duration-fast) ease-out after:absolute after:inset-0 decoration-current group-hover:decoration-current"
+    }
+  },
+  "overlay-in-landmark": {
+    "before": {
+      "commit": "298ec5b",
+      "ariaControls": null,
+      "panelInsideNav": false,
+      "panelOpenAfterOutsideClick": true
+    },
+    "after": {
+      "commit": "2e1bab7",
+      "ariaControls": "_r_0_",
+      "panelInsideNav": true,
+      "panelOpenAfterOutsideClick": false
+    }
+  },
+  "crop-keeps-subject": {
+    "before": {
+      "commit": "596a004",
+      "alt": "Дорога через хвойний ліс у тумані, Карпати",
+      "objectPosition": "50% 50%"
+    },
+    "after": {
+      "commit": "9a7a219",
+      "alt": "Дорога через хвойний ліс у тумані, Карпати",
+      "objectPosition": "50% 100%"
+    }
+  },
+  "error-in-flow": {
+    "before": {
+      "commit": "298ec5b",
+      "alert": "Оберіть дату повернення",
+      "alertTop": 698,
+      "alertBottom": 736,
+      "proofStripTop": 715,
+      "gapPx": -21
+    },
+    "after": {
+      "commit": "2e1bab7",
+      "alert": "Оберіть дату повернення",
+      "alertTop": 626,
+      "alertBottom": 664,
+      "proofStripTop": 688,
+      "gapPx": 24
+    }
+  },
+  "keyboard-reachable": {
+    "before": {
+      "commit": "4a6dfd9",
+      "tabsInsideDrawer": "16/16",
+      "reached": [
+        "ВВерес",
+        "Закрити меню",
+        "Пошук у меню",
+        "Головна",
+        "Каталог",
+        "Колекції12",
+        "Журнал3",
+        "Збережене4",
+        "Кошик",
+        "Налаштування",
+        "Допомога"
+      ],
+      "last": {
+        "text": "Каталог",
+        "insideDrawer": true,
+        "path": "div. > ul. > li > a.drawer-row"
+      }
+    },
+    "after": {
+      "commit": "d078eaa",
+      "tabsInsideDrawer": "11/16",
+      "reached": [
+        "Перейти до вмісту",
+        "ВВерес",
+        "Почати",
+        "Закрити меню",
+        "Пошук у меню",
+        "Головна",
+        "Каталог",
+        "Колекції12",
+        "Журнал3",
+        "Збережене4",
+        "Кошик",
+        "Налаштування",
+        "Допомога",
+        "Закрити шухляду"
+      ],
+      "last": {
+        "text": "Закрити шухляду",
+        "insideDrawer": false,
+        "path": "div. > div. > div. > button."
+      }
+    }
+  }
+}
