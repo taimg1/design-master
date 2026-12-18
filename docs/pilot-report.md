@@ -11,7 +11,7 @@ where it lives, and where the work deviated from the plan. The owner gives feedb
 | 2 | Catalog with rubrics, token schema, ≥3 measured references per landing section type | Done | `catalog/`, `tokens/`, `library/`, PRs #2, #10, #18, #20, #26 |
 | 3 | Model-free PR checks: tokens, AA contrast, markers | Done, green on every merged PR | `tools/design-lint`, workflow `design-lint`, PR #1 |
 | 4 | Landing through the full loop, ported, critic confirms the match | Done | PRs #12-#16, #22; `taimg1/carshare-demo` PR #1 (critic MATCH 10/10 + 15/15) |
-| 5 | At least one rule batch reviewed by the owner | Open: batch 1 (10 proposals) waits for the owner's yes/no per rule | PR #32 |
+| 5 | At least one rule batch reviewed by the owner | Done: batch 1, all 10 rules approved 2026-12-18; rubric lines in `catalog/`, design-lint checks pending | PRs #32, #34, `rules/approved/` |
 | 6 | Owner verdict "not generic AI output" without manual rework | Open | owner |
 
 Four-role trial: not failed. The first port took one rework round (critic DIFF, then MATCH); the re-port after the
@@ -99,7 +99,7 @@ and on the prototype.
 
 ## Open
 
-1. Owner review of rule batch 1, PR #32 (criterion 5).
+1. design-lint checks for the approved rules (each rule's `Check:` line).
 2. Owner verdict on the landing (criterion 6).
 3. Owner verdict on the blind A/B, then reveal and close #25 and its branch.
 4. Next product step, not yet decided: navigation (H1/S1) on the carshare landing.
