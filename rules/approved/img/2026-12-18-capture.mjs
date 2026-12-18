@@ -1,4 +1,4 @@
-// Capture script for rules/proposed/2026-12-18-*.md (rule batch 1). Kept for reproducibility, not a tool.
+// Capture script for rules/approved/2026-12-18-*.md (rule batch 1). Kept for reproducibility, not a tool.
 // Each design PR's first and final heads were checked out as detached worktrees under one folder, built with
 // `vite build`, and served over http on 127.0.0.1:8765 (python3 -m http.server). Shot names in this script use two
 // earlier slugs: component-consistency = one-component-one-look, disabled-states = disabled-loading-hover.

@@ -19,14 +19,14 @@
     {
       "type": "hero",
       "purpose": "First screen: what it is, for whom, the main action.",
-      "mustHave": ["one headline that names the offer concretely", "one primary action; a secondary action is visibly weaker", "real product context (photo, screenshot or working input), not decoration", "fits the first viewport on desktop and mobile"],
+      "mustHave": ["one headline that names the offer concretely", "one primary action; a secondary action is visibly weaker", "real product context (photo, screenshot or working input), not decoration", "fits the first viewport on desktop and mobile", "a form in the hero shows errors under their field, in flow, never over the headline or neighbours"],
       "judge": ["headline is the single strongest element", "line length of the subheadline 45-75 characters", "visual weight is not centred on an abstract illustration"],
       "slop": ["purple-to-pink gradient background", "abstract 3D blobs or glowing orbs", "generic headline like 'Unlock your potential'", "two buttons of equal weight", "centred everything with no anchor"]
     },
     {
       "type": "search",
       "purpose": "A search or booking form as a block of its own (where, when, what).",
-      "mustHave": ["labels or accessible names for every field", "sensible defaults (location, dates)", "one submit action", "errors shown next to the field", "keyboard path through all fields"],
+      "mustHave": ["labels or accessible names for every field", "sensible defaults (location, dates)", "one submit action", "errors shown under their field, in flow, never absolute over neighbours", "keyboard path through all fields"],
       "judge": ["fields read as one unit", "touch targets at least 44px on mobile", "mobile stacks fields without losing the action"],
       "slop": ["placeholder used as the only label", "giant pill input with a gradient button"]
     },
